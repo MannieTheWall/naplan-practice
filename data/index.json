@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "generated": "2026-11-25",
+  "sets": [
+    {
+      "id": "r-001",
+      "strand": "reading",
+      "title": "The Rainy Final",
+      "level": 1,
+      "topic": "Soccer story",
+      "added": "2026-11-25",
+      "count": 9,
+      "file": "sets/reading/r-001-rainy-final.json"
+    },
+    {
+      "id": "r-002",
+      "strand": "reading",
+      "title": "Echidnas: Spiky Diggers",
+      "level": 2,
+      "topic": "Information text",
+      "added": "2026-11-25",
+      "count": 10,
+      "file": "sets/reading/r-002-echidnas.json"
+    },
+    {
+      "id": "r-003",
+      "strand": "reading",
+      "title": "A Letter About a Garden",
+      "level": 3,
+      "topic": "Persuasive letter",
+      "added": "2026-11-25",
+      "count": 9,
+      "file": "sets/reading/r-003-garden-letter.json"
+    },
+    {
+      "id": "c-001",
+      "strand": "conventions",
+      "title": "Spelling Mix 1",
+      "level": 1,
+      "topic": "Spelling",
+      "added": "2026-11-25",
+      "count": 12,
+      "file": "sets/conventions/c-001-spelling.json"
+    },
+    {
+      "id": "c-002",
+      "strand": "conventions",
+      "title": "Full Stops, Capitals & Grammar",
+      "level": 2,
+      "topic": "Punctuation and grammar",
+      "added": "2026-11-25",
+      "count": 12,
+      "file": "sets/conventions/c-002-punctuation-grammar.json"
+    },
+    {
+      "id": "n-001",
+      "strand": "numeracy",
+      "title": "Number Power 1",
+      "level": 1,
+      "topic": "Number and operations",
+      "added": "2026-11-25",
+      "count": 12,
+      "file": "sets/numeracy/n-001-number.json"
+    },
+    {
+      "id": "n-002",
+      "strand": "numeracy",
+      "title": "Time, Shapes & Graphs",
+      "level": 2,
+      "topic": "Measurement, geometry, data",
+      "added": "2026-11-25",
+      "count": 12,
+      "file": "sets/numeracy/n-002-measure-shape-data.json"
+    }
+  ]
+}

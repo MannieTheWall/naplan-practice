@@ -1,0 +1,20 @@
+# Quiz Quest
+
+NAPLAN-style practice quizzes for Year 3: reading, spelling & grammar, and numeracy. Designed for a tablet.
+
+- Works offline after the first visit. Add it to the home screen: **Share → Add to Home Screen** on iPad, or **⋮ → Install app** on Android/Chrome.
+- Question types: multiple choice, tap-the-sentence (find the evidence in the text), put in order, typed answers, and spelling read aloud.
+- Tap a blue word in a reading passage to hear it and see what it means. "Show full stops" highlights where each sentence ends.
+- **Grown-ups** (top right, behind a times-tables question) shows accuracy by skill, recent quizzes, and lets you download or reset progress.
+- Progress is stored only on the device. No accounts, no tracking.
+
+## Run locally
+```
+python3 -m http.server 8000
+```
+Then open http://localhost:8000.
+
+## Add quizzes
+Add a JSON file under `data/sets/…`, then run `node tools/build-index.mjs`. See [CLAUDE.md](CLAUDE.md) for the format.
+
+Practice material only. Not affiliated with ACARA or NAPLAN.

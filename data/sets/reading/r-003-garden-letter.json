@@ -1,0 +1,111 @@
+{
+  "id": "r-003",
+  "strand": "reading",
+  "title": "A Letter About a Garden",
+  "topic": "Persuasive letter",
+  "level": 3,
+  "added": "2026-11-25",
+  "passage": {
+    "title": "Our School Needs a Vegetable Garden",
+    "type": "Persuasive letter",
+    "paragraphs": [
+      [
+        "Dear Ms Nguyen,"
+      ],
+      [
+        "I think our school should build a vegetable garden next to the library.",
+        "There is an empty patch of grass there that nobody uses."
+      ],
+      [
+        "Firstly, a garden would help us learn.",
+        "We could measure how fast the plants grow in maths and write about them in English.",
+        "We could even learn about insects and soil in science."
+      ],
+      [
+        "Secondly, it would help us eat healthier food.",
+        "Many kids say they hate vegetables, but most people enjoy food more when they have grown it themselves.",
+        "The canteen could use our tomatoes, lettuce and herbs."
+      ],
+      [
+        "Some people might say a garden is too much work.",
+        "However, each class could take turns to water and weed it, so no one would have to do it all.",
+        "Please think about my idea.",
+        "I am sure that a vegetable garden would make our school an even better place."
+      ],
+      [
+        "Yours sincerely,",
+        "Ruby (Year 3)"
+      ]
+    ],
+    "glossary": {
+      "patch": "a small area of ground",
+      "measure": "find out how big, long or heavy something is",
+      "healthier": "better for your body",
+      "herbs": "plants used to add flavour to food, like basil or mint",
+      "weed": "pull out plants growing where you don't want them",
+      "sincerely": "honestly and truly. People use it to finish a letter."
+    }
+  },
+  "questions": [
+    {
+      "id": "q1", "type": "mc", "skill": "reading.literal",
+      "prompt": "Who is the letter written to?",
+      "options": ["Ruby", "Ms Nguyen", "The canteen staff", "Year 3 parents"],
+      "answer": 1,
+      "explain": "A letter starts with <i>Dear</i> and the name of the person it is for."
+    },
+    {
+      "id": "q2", "type": "mc", "skill": "reading.purpose",
+      "prompt": "Why did Ruby write this letter?",
+      "options": ["To say thank you", "To convince someone to build a vegetable garden", "To complain about the canteen food", "To explain how to grow tomatoes"],
+      "answer": 1,
+      "explain": "Ruby gives reasons to make Ms Nguyen agree with her idea. That is called a persuasive text."
+    },
+    {
+      "id": "q3", "type": "tap-sentence", "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you <b>where</b> Ruby wants the garden.",
+      "answer": [1],
+      "explain": "“…next to the library.”"
+    },
+    {
+      "id": "q4", "type": "mc", "skill": "reading.purpose",
+      "prompt": "Why does Ruby use the words <b>Firstly</b> and <b>Secondly</b>?",
+      "options": ["To show the order of her reasons", "To show what time it is", "To show who is speaking", "To ask a question"],
+      "answer": 0,
+      "explain": "They help the reader keep track of each reason, one after the other."
+    },
+    {
+      "id": "q5", "type": "tap-sentence", "skill": "reading.evidence",
+      "prompt": "Ruby thinks kids would eat more vegetables. Tap the sentence that gives her reason.",
+      "answer": [7],
+      "explain": "People enjoy food more when they have grown it themselves."
+    },
+    {
+      "id": "q6", "type": "mc", "skill": "reading.inference",
+      "prompt": "Ruby writes that “some people might say a garden is too much work”. Why does she write this?",
+      "options": ["To show she agrees with them", "To answer a problem before the reader thinks of it", "To make the letter longer", "To change the topic"],
+      "answer": 1,
+      "explain": "Good persuasive writers answer the other side. Ruby says the work could be shared between classes."
+    },
+    {
+      "id": "q7", "type": "mc", "skill": "reading.vocab",
+      "prompt": "“<b>However</b>, each class could take turns…” Which word means almost the same as <b>However</b> here?",
+      "options": ["Because", "But", "So", "Also"],
+      "answer": 1,
+      "explain": "<i>However</i> shows the writer is about to say something different, just like <i>but</i>."
+    },
+    {
+      "id": "q8", "type": "mc", "skill": "reading.inference",
+      "prompt": "Which of these is a <b>fact</b>, not an opinion?",
+      "options": ["A garden would make our school a better place.", "There is an empty patch of grass next to the library.", "Our school should build a garden.", "A garden is too much work."],
+      "answer": 1,
+      "explain": "A fact can be checked. You could walk to the library and see the grass. The others are what someone <i>thinks</i>."
+    },
+    {
+      "id": "q9", "type": "tap-sentence", "skill": "reading.evidence",
+      "prompt": "Tap the sentence that explains how the garden work could be shared.",
+      "answer": [10],
+      "explain": "Each class could take turns, so no one has to do it all."
+    }
+  ]
+}

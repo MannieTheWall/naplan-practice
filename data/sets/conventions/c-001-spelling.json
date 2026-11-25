@@ -1,0 +1,22 @@
+{
+  "id": "c-001",
+  "strand": "conventions",
+  "title": "Spelling Mix 1",
+  "topic": "Spelling",
+  "level": 1,
+  "added": "2026-11-25",
+  "questions": [
+    { "id": "q1", "type": "spell", "skill": "conv.spelling", "prompt": "Listen, then type the word.", "word": "because", "sentence": "We stayed inside because it was raining.", "explain": "be-<b>cau</b>-se. The tricky part is <b>au</b>." },
+    { "id": "q2", "type": "spell", "skill": "conv.spelling", "prompt": "Listen, then type the word.", "word": "friend", "sentence": "My best friend sits next to me.", "explain": "Remember: a <b>fri</b>end is there to the <b>end</b>." },
+    { "id": "q3", "type": "mc", "skill": "conv.spelling", "prompt": "Which word is spelt correctly?", "options": ["tomorow", "tommorrow", "tomorrow", "tommorow"], "answer": 2, "explain": "to-mor-row: one <b>m</b>, two <b>r</b>s." },
+    { "id": "q4", "type": "short", "skill": "conv.spelling", "prompt": "The underlined word is spelt wrong. Type it correctly.", "stem": "The <u>peeple</u> at the park were friendly.", "accept": ["people"], "explain": "<b>people</b> has an <b>eo</b> in the middle." },
+    { "id": "q5", "type": "spell", "skill": "conv.spelling", "prompt": "Listen, then type the word.", "word": "laughed", "sentence": "Everyone laughed at the funny joke.", "explain": "<b>laugh</b> + <b>ed</b>. The <i>f</i> sound is spelt <b>gh</b>." },
+    { "id": "q6", "type": "short", "skill": "conv.spelling", "prompt": "The underlined word is spelt wrong. Type it correctly.", "stem": "We went <u>swiming</u> at the beach.", "accept": ["swimming"], "explain": "swim → swi<b>mm</b>ing. Short vowel sound, so double the last letter before adding <b>ing</b>." },
+    { "id": "q7", "type": "spell", "skill": "conv.spelling", "prompt": "Listen, then type the word.", "word": "thought", "sentence": "I thought the test would be hard.", "explain": "th-<b>ough</b>-t, like <i>bought</i> and <i>brought</i>." },
+    { "id": "q8", "type": "mc", "skill": "conv.spelling", "prompt": "Which word is spelt correctly?", "options": ["beutiful", "beautiful", "beautyful", "butiful"], "answer": 1, "explain": "b-<b>eau</b>-ti-ful. <b>Big Elephants Are Useful</b> helps you remember b-e-a-u." },
+    { "id": "q9", "type": "short", "skill": "conv.spelling", "prompt": "The underlined word is spelt wrong. Type it correctly.", "stem": "The <u>monkies</u> were swinging in the trees.", "accept": ["monkeys"], "explain": "When a word ends in a vowel + <b>y</b> (like monk<b>ey</b>), just add <b>s</b>: monkey→monkey<b>s</b>." },
+    { "id": "q10", "type": "spell", "skill": "conv.spelling", "prompt": "Listen, then type the word.", "word": "different", "sentence": "Each shell on the beach was a different colour.", "explain": "dif-<b>fer</b>-ent: double <b>f</b>, and don't forget the middle <b>e</b>." },
+    { "id": "q11", "type": "spell", "skill": "conv.spelling", "prompt": "Listen, then type the word.", "word": "knew", "sentence": "She knew the answer straight away.", "explain": "<b>knew</b> (from <i>know</i>) has a silent <b>k</b>. <b>new</b> means not old." },
+    { "id": "q12", "type": "spell", "skill": "conv.spelling", "prompt": "Listen, then type the word.", "word": "surprise", "sentence": "We planned a surprise party for Mum.", "explain": "s<b>ur</b>-p<b>r</b>ise. There is an <b>r</b> in both parts." }
+  ]
+}

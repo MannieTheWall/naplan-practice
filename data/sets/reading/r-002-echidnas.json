@@ -1,0 +1,119 @@
+{
+  "id": "r-002",
+  "strand": "reading",
+  "title": "Echidnas: Spiky Diggers",
+  "topic": "Information text",
+  "level": 2,
+  "added": "2026-11-25",
+  "passage": {
+    "title": "Echidnas: Australia's Spiky Diggers",
+    "type": "Information text",
+    "paragraphs": [
+      [
+        "The echidna is one of only a few mammals in the world that lay eggs.",
+        "It lives all over Australia, from snowy mountains to hot, dry deserts."
+      ],
+      [
+        "An echidna's back is covered in sharp spines.",
+        "When it feels scared, it digs straight down into the soil or curls up into a tight, spiky ball.",
+        "Very few animals will try to eat an echidna that is protecting itself this way."
+      ],
+      [
+        "Echidnas do not have teeth.",
+        "Instead, they use their long, sticky tongue to catch ants and termites.",
+        "Their strong claws help them break open logs and ant nests."
+      ],
+      [
+        "A mother echidna lays one soft egg and keeps it in a pouch on her belly.",
+        "After about ten days, a tiny baby called a puggle hatches.",
+        "The puggle stays in the pouch until its spines start to grow, because then they would prick its mother."
+      ],
+      [
+        "If you ever see an echidna in the wild, stay quiet and keep your distance.",
+        "That way, it will not feel frightened, and you might see it searching for food."
+      ]
+    ],
+    "glossary": {
+      "mammals": "animals that have hair or fur and feed their babies milk",
+      "spines": "sharp, pointy spikes",
+      "termites": "small insects, a bit like ants, that eat wood",
+      "pouch": "a pocket of skin on an animal's body",
+      "hatches": "breaks out of its egg",
+      "prick": "poke with something sharp",
+      "distance": "the space between two things. ‘Keep your distance’ means stay well back."
+    }
+  },
+  "questions": [
+    {
+      "id": "q1", "type": "mc", "skill": "reading.purpose",
+      "prompt": "What is the main purpose of this text?",
+      "options": ["To tell a funny story about an echidna", "To give facts about echidnas", "To convince people to keep echidnas as pets", "To explain how to draw an echidna"],
+      "answer": 1,
+      "explain": "It is an information text. It gives true facts about where echidnas live, what they eat and how they grow."
+    },
+    {
+      "id": "q2", "type": "mc", "skill": "reading.literal",
+      "prompt": "What do echidnas eat?",
+      "options": ["Leaves and grass", "Ants and termites", "Small fish", "Berries"],
+      "answer": 1,
+      "explain": "Paragraph 3 says they catch ants and termites with their sticky tongue."
+    },
+    {
+      "id": "q3", "type": "tap-sentence", "skill": "reading.evidence",
+      "prompt": "How does an echidna protect itself? Tap the sentence that tells you.",
+      "answer": [3],
+      "explain": "It digs straight down or curls into a spiky ball."
+    },
+    {
+      "id": "q4", "type": "mc", "skill": "reading.vocab",
+      "prompt": "What is a <b>puggle</b>?",
+      "options": ["A baby echidna", "An echidna's egg", "A type of ant", "The echidna's pouch"],
+      "answer": 0,
+      "explain": "“A tiny baby called a puggle hatches.”"
+    },
+    {
+      "id": "q5", "type": "mc", "skill": "reading.inference",
+      "prompt": "Why must the puggle leave the pouch when its spines grow?",
+      "options": ["It gets too hungry", "Its spines would hurt its mother", "It wants to find ants", "The pouch falls off"],
+      "answer": 1,
+      "explain": "The spines would <b>prick</b> (poke) the mother."
+    },
+    {
+      "id": "q6", "type": "tap-sentence", "skill": "reading.evidence",
+      "prompt": "Echidnas have no teeth. Tap the sentence that tells you how they catch their food instead.",
+      "answer": [6],
+      "explain": "“Instead, they use their long, sticky tongue to catch ants and termites.” The word <i>instead</i> is a clue!"
+    },
+    {
+      "id": "q7", "type": "short", "skill": "reading.literal",
+      "prompt": "How many eggs does a mother echidna lay at one time?",
+      "hint": "Type a number.",
+      "accept": ["1", "one"],
+      "explain": "“A mother echidna lays <b>one</b> soft egg.”"
+    },
+    {
+      "id": "q8", "type": "mc", "skill": "reading.inference",
+      "prompt": "Echidnas live “from snowy mountains to hot, dry deserts”. What does this tell you?",
+      "options": ["Echidnas only live in cold places", "Echidnas can live in many different kinds of places", "Echidnas move house every winter", "Echidnas don't like deserts"],
+      "answer": 1,
+      "explain": "Snowy mountains and hot deserts are very different. If echidnas live in both, they can live in lots of places."
+    },
+    {
+      "id": "q9", "type": "order", "skill": "reading.sequence",
+      "prompt": "Put a baby echidna's life in order.",
+      "items": [
+        "The mother lays one soft egg.",
+        "The puggle hatches.",
+        "The puggle's spines start to grow.",
+        "The young echidna leaves the pouch."
+      ],
+      "explain": "Paragraph 4 tells the steps in order."
+    },
+    {
+      "id": "q10", "type": "tap-sentence", "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you what to do if you see an echidna in the wild.",
+      "answer": [11],
+      "explain": "Stay quiet and keep your distance."
+    }
+  ]
+}

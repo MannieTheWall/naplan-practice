@@ -1,0 +1,22 @@
+{
+  "id": "c-002",
+  "strand": "conventions",
+  "title": "Full Stops, Capitals & Grammar",
+  "topic": "Punctuation and grammar",
+  "level": 2,
+  "added": "2026-11-25",
+  "questions": [
+    { "id": "q1", "type": "mc", "skill": "conv.punctuation", "prompt": "Which sentence is correct?", "options": ["where is my hat?", "Where is my hat?", "Where is my hat.", "where is my hat."], "answer": 1, "shuffle": false, "explain": "A sentence starts with a capital letter. A question ends with a question mark." },
+    { "id": "q2", "type": "mc", "skill": "conv.punctuation", "prompt": "These words need a full stop to make <b>two</b> sentences. Which one is correct?", "stem": "The bell rang the children ran inside", "options": ["The bell rang. The children ran inside.", "The bell. Rang the children ran inside.", "The bell rang the children. Ran inside.", "The bell rang the. Children ran inside."], "answer": 0, "explain": "Each sentence must make sense on its own: <i>The bell rang.</i> <i>The children ran inside.</i>" },
+    { "id": "q3", "type": "mc", "skill": "conv.grammar", "prompt": "Which word goes in the gap?", "stem": "Yesterday, Sam ___ to the shops.", "options": ["go", "goes", "went", "going"], "answer": 2, "explain": "<i>Yesterday</i> means it already happened, so we use the past tense: <b>went</b>." },
+    { "id": "q4", "type": "mc", "skill": "conv.punctuation", "prompt": "Which word in this sentence needs a capital letter?", "stem": "We play soccer every saturday morning.", "options": ["play", "soccer", "saturday", "morning"], "answer": 2, "explain": "Days of the week always start with a capital: <b>Saturday</b>." },
+    { "id": "q5", "type": "mc", "skill": "conv.grammar", "prompt": "Which word goes in the gap?", "stem": "I wanted to play outside, ___ it was raining.", "options": ["and", "but", "so", "because"], "answer": 1, "explain": "<b>but</b> joins two ideas that go against each other: you wanted to play, but the rain stopped you." },
+    { "id": "q6", "type": "mc", "skill": "conv.punctuation", "prompt": "Which sentence is correct?", "options": ["The dogs bone is under the table.", "The dog's bone is under the table.", "The dog,s bone is under the table.", "The do'gs bone is under the table."], "answer": 1, "explain": "The bone belongs to the dog, so we add <b>'s</b>: the dog<b>'s</b> bone." },
+    { "id": "q7", "type": "mc", "skill": "conv.punctuation", "prompt": "These words need a full stop to make <b>two</b> sentences. Which one is correct?", "stem": "Mia found a shell it was pink and white", "options": ["Mia found. A shell it was pink and white.", "Mia found a shell it. Was pink and white.", "Mia found a shell. It was pink and white.", "Mia found a shell it was. Pink and white."], "answer": 2, "explain": "<i>Mia found a shell.</i> <i>It was pink and white.</i> Each part makes sense on its own." },
+    { "id": "q8", "type": "mc", "skill": "conv.grammar", "prompt": "Which word goes in the gap?", "stem": "The birds ___ singing in the tree.", "options": ["is", "are", "was", "be"], "answer": 1, "explain": "There is more than one bird, so we use <b>are</b>." },
+    { "id": "q9", "type": "mc", "skill": "conv.punctuation", "prompt": "Which sentence uses speech marks correctly?", "options": ["“Come inside,” said Mum.", "“Come inside, said Mum.”", "Come “inside,” said Mum.", "“Come” inside, said Mum."], "answer": 0, "explain": "Speech marks go around the words that are spoken, <i>Come inside,</i> but not around <i>said Mum</i>." },
+    { "id": "q10", "type": "mc", "skill": "conv.grammar", "prompt": "Which word is an <b>adjective</b> (a describing word)?", "stem": "The fluffy cat slept on the mat.", "options": ["cat", "slept", "fluffy", "on"], "answer": 2, "explain": "<b>fluffy</b> describes the cat." },
+    { "id": "q11", "type": "mc", "skill": "conv.punctuation", "prompt": "Which sentence uses commas correctly?", "options": ["I packed a hat, sunscreen and a towel.", "I packed, a hat sunscreen and a towel.", "I packed a hat sunscreen, and, a towel.", "I, packed a hat sunscreen and a towel."], "answer": 0, "explain": "Use a comma between things in a list. Before the last item, use <b>and</b> instead of a comma." },
+    { "id": "q12", "type": "mc", "skill": "conv.grammar", "prompt": "Which word goes in the gap?", "stem": "Tomorrow we ___ visit Grandma.", "options": ["will", "did", "was", "have"], "answer": 0, "explain": "<i>Tomorrow</i> is in the future, so we use <b>will</b>." }
+  ]
+}

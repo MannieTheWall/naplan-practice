@@ -1,0 +1,117 @@
+{
+  "id": "r-001",
+  "strand": "reading",
+  "title": "The Rainy Final",
+  "topic": "Soccer story",
+  "level": 1,
+  "added": "2026-11-25",
+  "passage": {
+    "title": "The Rainy Final",
+    "type": "Narrative",
+    "paragraphs": [
+      [
+        "Arjun had been waiting all season for the under-9s grand final.",
+        "On Saturday morning, he pulled back the curtains and groaned.",
+        "Grey clouds hung low over the oval, and a cold drizzle was falling."
+      ],
+      [
+        "“Do you think they'll cancel it?” he asked Dad.",
+        "Dad checked his phone and smiled.",
+        "“The coach says we play, rain or shine.”"
+      ],
+      [
+        "By half-time, Arjun's socks were soaked and his boots were heavy with mud.",
+        "His team was losing one goal to nil.",
+        "Coach Lena gathered them under the big umbrella and spoke quietly.",
+        "“Pass the ball early,” she said.",
+        "“The ground is too slippery for long runs.”"
+      ],
+      [
+        "In the second half, Arjun did exactly what she asked.",
+        "He tapped the ball to Mia, who passed it straight back.",
+        "With one quick kick, he sent it skidding past the goalkeeper.",
+        "The score was one all!"
+      ],
+      [
+        "When the final whistle blew, neither team had scored again.",
+        "The two teams shared the trophy, and Arjun didn't mind one bit.",
+        "He was too busy grinning, even though he was shivering from head to toe."
+      ]
+    ],
+    "glossary": {
+      "groaned": "made a low, unhappy sound",
+      "drizzle": "light, fine rain",
+      "gathered": "brought everyone together in one place",
+      "slippery": "wet and smooth, so it is easy to slide or fall",
+      "skidding": "sliding fast along the ground",
+      "shivering": "shaking because you are cold"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1", "type": "mc", "skill": "reading.literal",
+      "prompt": "What was the weather like on the day of the final?",
+      "options": ["Hot and sunny", "Cold and rainy", "Windy but dry", "Snowing"],
+      "answer": 1,
+      "explain": "Paragraph 1 says there were grey clouds and a cold drizzle."
+    },
+    {
+      "id": "q2", "type": "tap-sentence", "skill": "reading.evidence",
+      "prompt": "Arjun was <u>not</u> happy when he first saw the weather. Tap the sentence that shows this.",
+      "answer": [1],
+      "explain": "He <b>groaned</b> when he opened the curtains. A groan is an unhappy sound."
+    },
+    {
+      "id": "q3", "type": "mc", "skill": "reading.vocab",
+      "prompt": "“Arjun's socks were <b>soaked</b>.” What does <b>soaked</b> mean?",
+      "options": ["Very wet", "Very dirty", "Torn", "Too small"],
+      "answer": 0,
+      "explain": "It had been raining for the whole first half, so his socks were very wet."
+    },
+    {
+      "id": "q4", "type": "mc", "skill": "reading.inference",
+      "prompt": "Why did the coach tell the team to pass the ball early?",
+      "options": ["Because the players were tired", "Because the wet ground made long runs hard", "Because the other team was faster", "Because it was nearly time to go home"],
+      "answer": 1,
+      "explain": "She said the ground was too slippery for long runs."
+    },
+    {
+      "id": "q5", "type": "tap-sentence", "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you <b>how</b> Arjun scored the goal.",
+      "answer": [13],
+      "explain": "“With one quick kick, he sent it skidding past the goalkeeper.”"
+    },
+    {
+      "id": "q6", "type": "order", "skill": "reading.sequence",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Arjun saw the grey clouds.",
+        "Dad checked his phone.",
+        "Coach Lena talked to the team.",
+        "Arjun scored a goal.",
+        "The teams shared the trophy."
+      ],
+      "explain": "Stories usually tell events in time order. Look for clue words like <i>morning</i>, <i>half-time</i> and <i>second half</i>."
+    },
+    {
+      "id": "q7", "type": "tap-sentence", "skill": "reading.inference",
+      "prompt": "Arjun listened to his coach. Tap the sentence that proves it.",
+      "answer": [11, 12],
+      "explain": "“In the second half, Arjun did exactly what she asked.” He passed early, just like she said."
+    },
+    {
+      "id": "q8", "type": "mc", "skill": "reading.literal",
+      "prompt": "What was the final score?",
+      "options": ["1–0 to the other team", "1–1", "2–1 to Arjun's team", "0–0"],
+      "answer": 1,
+      "explain": "The score was one all, and nobody scored again before the final whistle."
+    },
+    {
+      "id": "q9", "type": "mc", "skill": "reading.inference",
+      "prompt": "How did Arjun feel at the end of the game?",
+      "options": ["Upset because they didn't win", "Happy, even though he was cold", "Angry with the coach", "Bored"],
+      "answer": 1,
+      "explain": "He was <b>grinning</b> (happy) even though he was <b>shivering</b> (cold)."
+    }
+  ]
+}
