@@ -1,0 +1,166 @@
+{
+  "id": "n-003",
+  "strand": "numeracy",
+  "title": "Maths Mix 3",
+  "topic": "Mixed: number, money, time, shapes, data",
+  "level": 3,
+  "added": "2026-11-29",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "num.number",
+      "prompt": "What is the value of the <b>6</b> in this number?",
+      "stem": "4618",
+      "options": [
+        "6",
+        "60",
+        "600",
+        "6000"
+      ],
+      "answer": 2,
+      "shuffle": false,
+      "explain": "4618 = 4 thousands, <b>6 hundreds</b>, 1 ten and 8 ones. So the 6 is worth <b>600</b>."
+    },
+    {
+      "id": "q2",
+      "type": "short",
+      "skill": "num.operations",
+      "prompt": "135 + 247 = ?",
+      "accept": [
+        "382"
+      ],
+      "explain": "100 + 200 = 300, 30 + 40 = 70, 5 + 7 = 12. 300 + 70 + 12 = <b>382</b>."
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "skill": "num.operations",
+      "prompt": "502 − 168 = ?",
+      "accept": [
+        "334"
+      ],
+      "explain": "Count up from 168: +2 → 170, +30 → 200, +302 → 502. 2 + 30 + 302 = <b>334</b>."
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "skill": "num.problem",
+      "prompt": "Sam builds this wall from blocks. Then he builds another wall exactly the same. How many blocks does he use altogether?",
+      "figure": "<svg width='220' height='140' viewBox='0 0 220 140'><rect x='10' y='10' width='50' height='40' fill='#6aa84f' stroke='#1f2a27' stroke-width='3'/><rect x='60' y='10' width='50' height='40' fill='#6aa84f' stroke='#1f2a27' stroke-width='3'/><rect x='110' y='10' width='50' height='40' fill='#6aa84f' stroke='#1f2a27' stroke-width='3'/><rect x='160' y='10' width='50' height='40' fill='#6aa84f' stroke='#1f2a27' stroke-width='3'/><rect x='10' y='50' width='50' height='40' fill='#8b5a2b' stroke='#1f2a27' stroke-width='3'/><rect x='60' y='50' width='50' height='40' fill='#8b5a2b' stroke='#1f2a27' stroke-width='3'/><rect x='110' y='50' width='50' height='40' fill='#8b5a2b' stroke='#1f2a27' stroke-width='3'/><rect x='160' y='50' width='50' height='40' fill='#8b5a2b' stroke='#1f2a27' stroke-width='3'/><rect x='10' y='90' width='50' height='40' fill='#8b5a2b' stroke='#1f2a27' stroke-width='3'/><rect x='60' y='90' width='50' height='40' fill='#8b5a2b' stroke='#1f2a27' stroke-width='3'/><rect x='110' y='90' width='50' height='40' fill='#8b5a2b' stroke='#1f2a27' stroke-width='3'/><rect x='160' y='90' width='50' height='40' fill='#8b5a2b' stroke='#1f2a27' stroke-width='3'/></svg>",
+      "accept": [
+        "24"
+      ],
+      "suffix": "blocks",
+      "explain": "One wall has 3 rows of 4 = 12 blocks. Two walls: 12 + 12 = <b>24</b>."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "num.fractions",
+      "prompt": "What fraction of the strip is shaded?",
+      "figure": "<svg width='340' height='80' viewBox='0 0 340 80'><rect x='10' y='15' width='40' height='50' fill='#f5c542' stroke='#1f2a27' stroke-width='3'/><rect x='50' y='15' width='40' height='50' fill='#f5c542' stroke='#1f2a27' stroke-width='3'/><rect x='90' y='15' width='40' height='50' fill='#fff' stroke='#1f2a27' stroke-width='3'/><rect x='130' y='15' width='40' height='50' fill='#fff' stroke='#1f2a27' stroke-width='3'/><rect x='170' y='15' width='40' height='50' fill='#fff' stroke='#1f2a27' stroke-width='3'/><rect x='210' y='15' width='40' height='50' fill='#fff' stroke='#1f2a27' stroke-width='3'/><rect x='250' y='15' width='40' height='50' fill='#fff' stroke='#1f2a27' stroke-width='3'/><rect x='290' y='15' width='40' height='50' fill='#fff' stroke='#1f2a27' stroke-width='3'/></svg>",
+      "options": [
+        "one quarter",
+        "one half",
+        "one third",
+        "two thirds"
+      ],
+      "answer": 0,
+      "explain": "2 out of 8 parts are shaded. 8 parts make 4 groups of 2, and 1 group is shaded, so it is <b>one quarter</b> (¼)."
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "skill": "num.money",
+      "prompt": "Ravi buys a juice for $2.50 and a sandwich for $4.20. He pays with a $10 note. How much change does he get?",
+      "prefix": "$",
+      "accept": [
+        "3.30",
+        "3.3"
+      ],
+      "explain": "$2.50 + $4.20 = $6.70. Count up to $10: $6.70 + 30c = $7, then + $3 = $10. Change = <b>$3.30</b>."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "num.measure",
+      "prompt": "What time does the clock show?",
+      "figure": "<svg width='200' height='200' viewBox='0 0 200 200'><circle cx='100' cy='100' r='88' fill='#fff' stroke='#1f2a27' stroke-width='5'/><g font-size='18' font-weight='700' text-anchor='middle' fill='#1f2a27' font-family='sans-serif'><text x='135' y='45'>1</text><text x='161' y='71'>2</text><text x='170' y='106'>3</text><text x='161' y='141'>4</text><text x='135' y='167'>5</text><text x='100' y='176'>6</text><text x='65' y='167'>7</text><text x='39' y='141'>8</text><text x='30' y='106'>9</text><text x='39' y='71'>10</text><text x='65' y='45'>11</text><text x='100' y='36'>12</text></g><line x1='100' y1='100' x2='124.4' y2='131.7' stroke='#1f2a27' stroke-width='8' stroke-linecap='round'/><line x1='100' y1='100' x2='42.0' y2='100.0' stroke='#2f6db5' stroke-width='5' stroke-linecap='round'/><circle cx='100' cy='100' r='6' fill='#1f2a27'/></svg>",
+      "options": [
+        "quarter to 5",
+        "quarter past 9",
+        "quarter to 4",
+        "9:20"
+      ],
+      "answer": 0,
+      "explain": "The long hand is on the 9, which means 45 minutes past (or quarter to the next hour). The short hand is almost at 5, so it is <b>quarter to 5</b> (4:45)."
+    },
+    {
+      "id": "q8",
+      "type": "short",
+      "skill": "num.measure",
+      "prompt": "A soccer game started at 9:15 am and finished at 10:05 am. How long did it last?",
+      "accept": [
+        "50"
+      ],
+      "suffix": "minutes",
+      "explain": "9:15 to 10:00 is 45 minutes. 10:00 to 10:05 is 5 more. 45 + 5 = <b>50 minutes</b>."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "num.geometry",
+      "prompt": "The robot is on the ★. It moves <b>2 squares east</b>, then <b>1 square north</b>. Where does it end up?",
+      "figure": "<svg width='380' height='290' viewBox='0 0 380 290' font-family='sans-serif'><line x1='30' y1='30' x2='30' y2='280' stroke='#c9c3b5' stroke-width='2'/><line x1='30' y1='30' x2='280' y2='30' stroke='#c9c3b5' stroke-width='2'/><line x1='80' y1='30' x2='80' y2='280' stroke='#c9c3b5' stroke-width='2'/><line x1='30' y1='80' x2='280' y2='80' stroke='#c9c3b5' stroke-width='2'/><line x1='130' y1='30' x2='130' y2='280' stroke='#c9c3b5' stroke-width='2'/><line x1='30' y1='130' x2='280' y2='130' stroke='#c9c3b5' stroke-width='2'/><line x1='180' y1='30' x2='180' y2='280' stroke='#c9c3b5' stroke-width='2'/><line x1='30' y1='180' x2='280' y2='180' stroke='#c9c3b5' stroke-width='2'/><line x1='230' y1='30' x2='230' y2='280' stroke='#c9c3b5' stroke-width='2'/><line x1='30' y1='230' x2='280' y2='230' stroke='#c9c3b5' stroke-width='2'/><line x1='280' y1='30' x2='280' y2='280' stroke='#c9c3b5' stroke-width='2'/><line x1='30' y1='280' x2='280' y2='280' stroke='#c9c3b5' stroke-width='2'/><circle cx='205' cy='205' r='16' fill='#dbe8f7' stroke='#2f6db5' stroke-width='3'/><text x='205' y='212' font-size='20' font-weight='700' text-anchor='middle' fill='#1f2a27'>A</text><circle cx='105' cy='205' r='16' fill='#dbe8f7' stroke='#2f6db5' stroke-width='3'/><text x='105' y='212' font-size='20' font-weight='700' text-anchor='middle' fill='#1f2a27'>B</text><circle cx='205' cy='255' r='16' fill='#dbe8f7' stroke='#2f6db5' stroke-width='3'/><text x='205' y='262' font-size='20' font-weight='700' text-anchor='middle' fill='#1f2a27'>C</text><circle cx='155' cy='155' r='16' fill='#dbe8f7' stroke='#2f6db5' stroke-width='3'/><text x='155' y='162' font-size='20' font-weight='700' text-anchor='middle' fill='#1f2a27'>D</text><polygon points='105.0,237.0 109.7,248.5 122.1,249.4 112.6,257.5 115.6,269.6 105.0,263.0 94.4,269.6 97.4,257.5 87.9,249.4 100.3,248.5' fill='#f5c542' stroke='#1f2a27' stroke-width='2'/><g font-size='18' font-weight='700' fill='#1f2a27' text-anchor='middle'><line x1='330' y1='140' x2='330' y2='80' stroke='#1f2a27' stroke-width='4'/><polygon points='330,66 321,84 339,84' fill='#1f2a27'/><text x='330' y='60'>N</text><text x='330' y='165'>S</text><text x='305' y='118'>W</text><text x='357' y='118'>E</text></g></svg>",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "East is to the right: 2 squares right. North is up: 1 square up. That lands on <b>A</b>."
+    },
+    {
+      "id": "q10",
+      "type": "short",
+      "skill": "num.data",
+      "prompt": "Four friends played cricket. How many runs did they score <b>altogether</b>?",
+      "figure": "<svg width='360' height='250' viewBox='0 0 360 250' font-family='sans-serif'><text x='195' y='22' font-size='16' font-weight='700' text-anchor='middle' fill='#1f2a27'>Runs scored</text><g stroke='#e2ddd1'><line x1='40' y1='210' x2='350' y2='210'/><line x1='40' y1='190' x2='350' y2='190'/><line x1='40' y1='170' x2='350' y2='170'/><line x1='40' y1='150' x2='350' y2='150'/><line x1='40' y1='130' x2='350' y2='130'/><line x1='40' y1='110' x2='350' y2='110'/><line x1='40' y1='90' x2='350' y2='90'/><line x1='40' y1='70' x2='350' y2='70'/></g><g font-size='14' fill='#5d6b66' text-anchor='end'><text x='32' y='215'>0</text><text x='32' y='195'>5</text><text x='32' y='175'>10</text><text x='32' y='155'>15</text><text x='32' y='135'>20</text><text x='32' y='115'>25</text><text x='32' y='95'>30</text><text x='32' y='75'>35</text></g><g fill='#2f6db5'><rect x='55' y='110' width='52' height='100'/><rect x='130' y='150' width='52' height='60'/><rect x='205' y='90' width='52' height='120'/><rect x='280' y='130' width='52' height='80'/></g><g font-size='15' fill='#1f2a27' text-anchor='middle'><text x='81' y='232'>Priya</text><text x='156' y='232'>Josh</text><text x='231' y='232'>Mei</text><text x='306' y='232'>Dev</text></g></svg>",
+      "accept": [
+        "90"
+      ],
+      "suffix": "runs",
+      "explain": "Priya 25 + Josh 15 + Mei 30 + Dev 20. 25 + 15 = 40, 30 + 20 = 50, 40 + 50 = <b>90</b>."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "num.data",
+      "prompt": "Which colour is the spinner <b>most likely</b> to land on?",
+      "figure": "<svg width='200' height='210' viewBox='0 0 200 210'><path d='M100 110 L100 30 A80 80 0 0 0 100 190 Z' fill='#5b8fd6' stroke='#1f2a27' stroke-width='4'/><path d='M100 110 L100 30 A80 80 0 0 1 180 110 Z' fill='#e06666' stroke='#1f2a27' stroke-width='4'/><path d='M100 110 L180 110 A80 80 0 0 1 100 190 Z' fill='#f5c542' stroke='#1f2a27' stroke-width='4'/><line x1='100' y1='110' x2='130' y2='80' stroke='#1f2a27' stroke-width='5' stroke-linecap='round'/><polygon points='138,72 122,78 132,88' fill='#1f2a27'/><circle cx='100' cy='110' r='6' fill='#1f2a27'/></svg>",
+      "options": [
+        "Blue",
+        "Red",
+        "Yellow",
+        "They are all equally likely"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "Blue covers half the spinner. Red and yellow each cover only a quarter. The biggest part is the most likely: <b>blue</b>."
+    },
+    {
+      "id": "q12",
+      "type": "short",
+      "skill": "num.patterns",
+      "prompt": "What number comes next?",
+      "stem": "84, 77, 70, 63, ___",
+      "accept": [
+        "56"
+      ],
+      "explain": "The pattern counts back by 7s: 63 − 7 = <b>56</b>."
+    }
+  ]
+}
