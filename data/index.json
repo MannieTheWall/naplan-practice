@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-25",
+  "generated": "2026-11-29",
   "sets": [
     {
       "id": "r-001",
@@ -23,6 +23,16 @@
       "file": "sets/reading/r-002-echidnas.json"
     },
     {
+      "id": "r-004",
+      "strand": "reading",
+      "title": "Nani's Diyas",
+      "level": 2,
+      "topic": "Diwali story",
+      "added": "2026-11-29",
+      "count": 10,
+      "file": "sets/reading/r-004-nanis-diyas.json"
+    },
+    {
       "id": "r-003",
       "strand": "reading",
       "title": "A Letter About a Garden",
@@ -31,6 +41,16 @@
       "added": "2026-11-25",
       "count": 9,
       "file": "sets/reading/r-003-garden-letter.json"
+    },
+    {
+      "id": "r-005",
+      "strand": "reading",
+      "title": "Robot Explorers on Mars",
+      "level": 3,
+      "topic": "Information text (space)",
+      "added": "2026-11-29",
+      "count": 10,
+      "file": "sets/reading/r-005-mars-rovers.json"
     },
     {
       "id": "c-001",
@@ -53,6 +73,16 @@
       "file": "sets/conventions/c-002-punctuation-grammar.json"
     },
     {
+      "id": "c-003",
+      "strand": "conventions",
+      "title": "Spelling & Punctuation Mix 3",
+      "level": 3,
+      "topic": "Spelling, punctuation and grammar",
+      "added": "2026-11-29",
+      "count": 12,
+      "file": "sets/conventions/c-003-spelling-punctuation-mix.json"
+    },
+    {
       "id": "n-001",
       "strand": "numeracy",
       "title": "Number Power 1",
@@ -71,6 +101,16 @@
       "added": "2026-11-25",
       "count": 12,
       "file": "sets/numeracy/n-002-measure-shape-data.json"
+    },
+    {
+      "id": "n-003",
+      "strand": "numeracy",
+      "title": "Maths Mix 3",
+      "level": 3,
+      "topic": "Mixed: number, money, time, shapes, data",
+      "added": "2026-11-29",
+      "count": 12,
+      "file": "sets/numeracy/n-003-maths-mix.json"
     }
   ]
 }

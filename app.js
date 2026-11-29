@@ -298,7 +298,6 @@
       $q.innerHTML = `<div class="qcard">
         <div class="prompt-row">
           <p class="prompt">${q.prompt}${q.hint ? `<span class="hint">${esc(q.hint)}</span>` : ""}</p>
-          <button type="button" class="icon-btn" id="sayBtn" aria-label="Read the question aloud">🔊</button>
         </div>
         ${q.figure ? `<div class="figure">${q.figure}</div>` : ""}
         ${q.stem ? `<p class="stem">${q.stem.replace(/___/g, '<span class="blank"></span>')}</p>` : ""}
@@ -312,12 +311,7 @@
         setReady: (ok) => { $check.disabled = !ok; },
         submit: () => { if (!$check.disabled) $check.click(); },
       });
-      document.getElementById("sayBtn").addEventListener("click", () => {
-        const parts = [plain(q.prompt)];
-        if (q.stem) parts.push(plain(q.stem).replace(/___/g, " blank "));
-        if (handler.sayExtra) parts.push(...handler.sayExtra(q));
-        speak(parts);
-      });
+      // No read-aloud for questions: he should read them himself. Only spelling dictation speaks.
       if (q.type === "spell") setTimeout(() => speak(TYPES.spell.sayExtra(q)), 300);
 
       $check.addEventListener("click", () => {
@@ -400,7 +394,6 @@
           },
         };
       },
-      sayExtra: (q) => q.options.map(plain),
     },
 
     // Tap the sentence in the passage. answer = array of acceptable sentence indexes (0-based, across the whole passage).
@@ -476,7 +469,6 @@
         };
       },
       answerText: (q) => q.items.map((t, n) => `${n + 1}. ${plain(t)}`).join("  "),
-      sayExtra: (q) => q.items.map(plain),
     },
 
     // Typed answer. accept = list of acceptable answers. exact:true keeps case (e.g. capital letters questions).

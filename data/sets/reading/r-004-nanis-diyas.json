@@ -1,0 +1,181 @@
+{
+  "id": "r-004",
+  "strand": "reading",
+  "title": "Nani's Diyas",
+  "topic": "Diwali story",
+  "level": 2,
+  "added": "2026-11-29",
+  "passage": {
+    "title": "Nani's Diyas",
+    "type": "Narrative",
+    "paragraphs": [
+      [
+        "Two days before Diwali, Kabir and his little sister Tara sat at the kitchen table with Nani.",
+        "In front of them were twenty small clay lamps called diyas.",
+        "Nani had bought them plain and brown from the market, so the children could paint them."
+      ],
+      [
+        "Kabir chose bright orange and gold.",
+        "He painted swirls around the edge of each lamp, slowly and carefully, with his tongue poking out.",
+        "Tara grabbed the purple paint and splashed it everywhere, even on the cat.",
+        "Nani just laughed and wiped the cat's tail with a cloth."
+      ],
+      [
+        "On Diwali night, the whole family went outside to light the diyas along the front wall.",
+        "Suddenly, a strong gust of wind swept down the street.",
+        "One by one, the tiny flames flickered and went out.",
+        "Tara's bottom lip began to wobble."
+      ],
+      [
+        "Kabir looked at the empty jam jars waiting by the recycling bin.",
+        "“Wait here,” he said, and he ran to fetch them.",
+        "He placed a diya carefully inside each jar, and Nani lit them again.",
+        "This time, the glass kept the wind away, and the flames stood tall and still."
+      ],
+      [
+        "Nani put her arm around Kabir's shoulders.",
+        "“You have your grandfather's clever ideas,” she whispered.",
+        "Kabir felt warm all over, and it wasn't only because of the lamps."
+      ]
+    ],
+    "glossary": {
+      "clay": "soft, sticky earth that goes hard when it is dried or baked",
+      "diyas": "small lamps with a flame, lit at Diwali, the festival of lights",
+      "swirls": "curly, twisting lines",
+      "flickered": "shook and wobbled, getting brighter and dimmer",
+      "recycling": "things like glass and paper that can be made into something new",
+      "fetch": "go and get something and bring it back",
+      "whispered": "spoke very softly and quietly"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "reading.literal",
+      "prompt": "What were the diyas made of?",
+      "options": [
+        "Clay",
+        "Glass",
+        "Paper",
+        "Plastic"
+      ],
+      "answer": 0,
+      "explain": "Paragraph 1 says they were “small <b>clay</b> lamps”."
+    },
+    {
+      "id": "q2",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Kabir took his time when he painted. Tap the sentence that shows this.",
+      "answer": [
+        4
+      ],
+      "explain": "He painted “slowly and carefully, with his tongue poking out”. That shows he was concentrating hard."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "How did Tara feel when the flames went out?",
+      "options": [
+        "Upset, as if she might cry",
+        "Excited and happy",
+        "Bored",
+        "Angry with Kabir"
+      ],
+      "answer": 0,
+      "explain": "The story doesn't say “sad”, but a wobbling lip is a sign someone is about to cry."
+    },
+    {
+      "id": "q4",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that gave you the clue about how Tara felt.",
+      "answer": [
+        10
+      ],
+      "explain": "“Tara's bottom lip began to wobble.” Your lip wobbles when you are trying not to cry."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "reading.vocab",
+      "prompt": "“Suddenly, a strong <b>gust</b> of wind swept down the street.” What is a <b>gust</b>?",
+      "options": [
+        "A sudden rush of wind",
+        "A loud bang",
+        "A kind of lamp",
+        "A heavy shower of rain"
+      ],
+      "answer": 0,
+      "explain": "The words <i>suddenly</i>, <i>strong</i> and <i>wind</i> are clues. A gust is a short, strong rush of wind."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why did Kabir put the diyas inside the jars?",
+      "options": [
+        "To stop the wind blowing the flames out",
+        "To keep the paint from smudging",
+        "To stop the cat touching them",
+        "To make them easier to carry"
+      ],
+      "answer": 0,
+      "explain": "The wind had blown the flames out. The glass jars kept the wind away."
+    },
+    {
+      "id": "q7",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Kabir's idea worked. Tap the sentence that proves it.",
+      "answer": [
+        14
+      ],
+      "explain": "“This time, the glass kept the wind away, and the flames stood tall and still.”"
+    },
+    {
+      "id": "q8",
+      "type": "order",
+      "skill": "reading.sequence",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Kabir painted orange and gold swirls.",
+        "A gust of wind blew the flames out.",
+        "Kabir ran to get the jam jars.",
+        "Nani lit the diyas again.",
+        "Nani whispered to Kabir."
+      ],
+      "explain": "Clue words like <i>Two days before</i>, <i>On Diwali night</i>, <i>Suddenly</i> and <i>This time</i> help you follow the order."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "“Kabir felt warm all over, and it wasn't only because of the lamps.” What else made him feel warm?",
+      "options": [
+        "Feeling proud and loved after what Nani said",
+        "Wearing a thick jumper",
+        "Standing too close to the stove",
+        "Running to get the jars"
+      ],
+      "answer": 0,
+      "explain": "Nani hugged him and praised his clever idea. That gave him a warm, happy feeling inside."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "What does Nani's comment tell you about Kabir's grandfather?",
+      "options": [
+        "He was good at solving problems",
+        "He sold diyas at the market",
+        "He lived next door",
+        "He didn't like Diwali"
+      ],
+      "answer": 0,
+      "explain": "Nani says Kabir has his grandfather's <b>clever ideas</b>, so his grandfather must have been good at thinking of solutions too."
+    }
+  ]
+}

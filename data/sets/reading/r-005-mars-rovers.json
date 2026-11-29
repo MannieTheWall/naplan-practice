@@ -1,0 +1,173 @@
+{
+  "id": "r-005",
+  "strand": "reading",
+  "title": "Robot Explorers on Mars",
+  "topic": "Information text (space)",
+  "level": 3,
+  "added": "2026-11-29",
+  "passage": {
+    "title": "Robot Explorers on Mars",
+    "type": "Information text",
+    "paragraphs": [
+      [
+        "Mars is called the Red Planet because its soil is full of rusty, red dust.",
+        "No person has ever been to Mars, but robots have been exploring it for many years."
+      ],
+      [
+        "These robots are called rovers.",
+        "A rover is like a robot car with six wheels, cameras and tools for testing rocks.",
+        "One rover, named Curiosity, is about the same size as a family car.",
+        "It has a long arm with a drill at the end, so it can make holes in rocks and study the powder inside."
+      ],
+      [
+        "Driving a rover is not like playing with a remote-control car.",
+        "Mars is so far away that a message from Earth can take more than ten minutes to arrive.",
+        "If the rover drove too fast, it might crash into a rock before the drivers even saw the danger.",
+        "For this reason, rovers move very slowly and can also make some decisions on their own."
+      ],
+      [
+        "Scientists send rovers to Mars to answer a big question.",
+        "Was there ever life on the Red Planet?",
+        "Rovers have found smooth, rounded pebbles and rocks that formed in water.",
+        "This tells scientists that rivers and lakes once covered parts of Mars, long ago."
+      ],
+      [
+        "One day, astronauts may travel to Mars themselves.",
+        "When they do, they will follow the tracks of the robot explorers that went first."
+      ]
+    ],
+    "glossary": {
+      "rusty": "covered in rust, the red-brown coating that forms on old iron",
+      "exploring": "travelling around a place to find out about it",
+      "drill": "a tool that spins very fast to make holes",
+      "remote-control": "controlled from far away, using buttons",
+      "decisions": "choices about what to do",
+      "pebbles": "small, smooth stones",
+      "astronauts": "people who are trained to travel into space"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "reading.purpose",
+      "prompt": "What is the main purpose of this text?",
+      "options": [
+        "To tell a made-up adventure story",
+        "To give information about robots that explore Mars",
+        "To persuade people to buy a toy rover",
+        "To explain how to build a robot"
+      ],
+      "answer": 1,
+      "explain": "It is an information text. It gives facts about rovers and what they have found on Mars."
+    },
+    {
+      "id": "q2",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that explains why Mars is called the Red Planet.",
+      "answer": [
+        0
+      ],
+      "explain": "The word <b>because</b> gives the reason: its soil is full of rusty, red dust."
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "skill": "reading.literal",
+      "prompt": "How many wheels does a rover have?",
+      "hint": "Type a number.",
+      "accept": [
+        "6",
+        "six"
+      ],
+      "explain": "“A rover is like a robot car with <b>six</b> wheels…”"
+    },
+    {
+      "id": "q4",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you what Curiosity's drill is used for.",
+      "answer": [
+        5
+      ],
+      "explain": "The drill makes holes in rocks so the rover can study the powder inside."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why is driving a rover “not like playing with a remote-control car”?",
+      "options": [
+        "Messages take a long time to reach Mars, so drivers can't react quickly",
+        "Rovers are much smaller than toy cars",
+        "Rovers do not have any wheels",
+        "Only scientists are allowed to touch the buttons"
+      ],
+      "answer": 0,
+      "explain": "With a toy car, it moves the moment you press a button. A message to Mars can take more than ten minutes, so drivers can't steer away from danger in time."
+    },
+    {
+      "id": "q6",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Rovers move slowly to stay safe. Tap the sentence that tells you what could happen if a rover went too fast.",
+      "answer": [
+        8
+      ],
+      "explain": "“If the rover drove too fast, it might crash into a rock before the drivers even saw the danger.”"
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "reading.vocab",
+      "prompt": "“…rocks that <b>formed</b> in water.” Which words mean the same as <b>formed</b> here?",
+      "options": [
+        "were made",
+        "were broken",
+        "were painted",
+        "were lost"
+      ],
+      "answer": 0,
+      "explain": "<i>Formed</i> means <b>made</b>. These rocks were made in water a long time ago."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why is finding signs of old rivers and lakes exciting for scientists?",
+      "options": [
+        "Living things need water, so Mars might once have had life",
+        "Rivers would be fun for astronauts to swim in",
+        "Water is what makes the soil red",
+        "It means rovers could float"
+      ],
+      "answer": 0,
+      "explain": "The big question is whether there was ever life on Mars. Life needs water, so signs of water are an important clue."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "The writer says astronauts “will follow the tracks” of the robots. What does this mean?",
+      "options": [
+        "The robots explored first and showed the way",
+        "The astronauts will drive the same rovers home",
+        "The tracks are painted lines on the ground",
+        "The robots will come back to Earth"
+      ],
+      "answer": 0,
+      "explain": "Following someone's tracks means going where they have already been. The rovers explored first, so astronauts will build on what they found."
+    },
+    {
+      "id": "q10",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you nobody has visited Mars yet.",
+      "answer": [
+        1
+      ],
+      "explain": "“No person has ever been to Mars…”"
+    }
+  ]
+}

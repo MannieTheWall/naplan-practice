@@ -1,0 +1,158 @@
+{
+  "id": "c-003",
+  "strand": "conventions",
+  "title": "Spelling & Punctuation Mix 3",
+  "topic": "Spelling, punctuation and grammar",
+  "level": 3,
+  "added": "2026-11-29",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "island",
+      "sentence": "We sailed to a small island.",
+      "explain": "is-land has a silent <b>s</b>. Think: an <b>is</b>land <b>is land</b> with water all around it."
+    },
+    {
+      "id": "q2",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "whole",
+      "sentence": "Dad ate the whole pizza by himself.",
+      "explain": "<b>whole</b> (all of it) has a silent <b>w</b>. A <b>hole</b> is something you dig."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "excited",
+      "sentence": "The fans were excited when the team scored.",
+      "explain": "e<b>xc</b>-it-ed. The <b>x</b> and <b>c</b> sit together, then drop the <b>e</b> from <i>excite</i> before adding <b>ed</b>."
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "The <u>wether</u> was perfect for cricket.",
+      "accept": [
+        "weather"
+      ],
+      "explain": "<b>weather</b> (sun, rain, wind) has <b>ea</b>. <i>Whether</i> is a different word."
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "The robot <u>stoped</u> at the edge of the table.",
+      "accept": [
+        "stopped"
+      ],
+      "explain": "stop → sto<b>pp</b>ed. Short vowel sound, so double the last letter before adding <b>ed</b>."
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is wrong. Type the correct word.",
+      "stem": "We have <u>to</u> many blocks to fit in the box.",
+      "accept": [
+        "too"
+      ],
+      "explain": "<b>too</b> with two o's means <i>more than enough</i> or <i>also</i>. <b>to</b> is used for going somewhere: <i>to the park</i>."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses speech marks correctly?",
+      "options": [
+        "“Can we build a rocket?” asked Leo.",
+        "“Can we build a rocket” asked Leo?",
+        "Can we build a rocket? “asked Leo.”",
+        "“Can we build a rocket?” Asked Leo."
+      ],
+      "answer": 0,
+      "explain": "The spoken words and their question mark go inside the speech marks. <i>asked Leo</i> stays outside, with a small <b>a</b>."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses an apostrophe correctly?",
+      "options": [
+        "We cant find the ball.",
+        "We can't find the ball.",
+        "We ca'nt find the ball.",
+        "We cant' find the ball."
+      ],
+      "answer": 1,
+      "explain": "<b>can't</b> is short for <i>cannot</i>. The apostrophe goes where the missing letters were: ca<b>n't</b>."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence has capital letters in all the right places?",
+      "options": [
+        "On friday, Priya and I went to melbourne Zoo.",
+        "On Friday, priya and I went to Melbourne Zoo.",
+        "On Friday, Priya and I went to Melbourne Zoo.",
+        "on Friday, Priya and i went to Melbourne Zoo."
+      ],
+      "answer": 2,
+      "explain": "Capitals go at the start of a sentence, for days (<b>F</b>riday), names of people and places (<b>P</b>riya, <b>M</b>elbourne <b>Z</b>oo) and the word <b>I</b>."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "These words should be <b>three</b> sentences. Which one has the full stops in the right places?",
+      "stem": "The rocket blasted off it zoomed past the moon the astronauts cheered",
+      "options": [
+        "The rocket blasted off. It zoomed past the moon. The astronauts cheered.",
+        "The rocket blasted. Off it zoomed past the moon. The astronauts cheered.",
+        "The rocket blasted off it zoomed. Past the moon the astronauts. Cheered.",
+        "The rocket. Blasted off it zoomed past the moon the astronauts cheered."
+      ],
+      "answer": 0,
+      "explain": "Each sentence must make sense on its own: <i>The rocket blasted off.</i> <i>It zoomed past the moon.</i> <i>The astronauts cheered.</i>"
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word goes in the gap?",
+      "stem": "Yesterday the bowler ___ the ball very fast.",
+      "options": [
+        "throwed",
+        "threw",
+        "thrown",
+        "throwing"
+      ],
+      "answer": 1,
+      "explain": "<i>Yesterday</i> means past tense. <i>Throw</i> is a tricky verb: the past tense is <b>threw</b>, not <i>throwed</i>."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word is a <b>verb</b> (a doing word)?",
+      "stem": "The tiny robot rolled across the floor.",
+      "options": [
+        "tiny",
+        "robot",
+        "rolled",
+        "floor"
+      ],
+      "answer": 2,
+      "shuffle": false,
+      "explain": "<b>rolled</b> is what the robot did. <i>tiny</i> is an adjective, and <i>robot</i> and <i>floor</i> are nouns."
+    }
+  ]
+}
