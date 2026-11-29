@@ -5,6 +5,7 @@ A tablet-friendly web app for practising Year 3 NAPLAN-style questions: reading,
 ## Principles
 - **Supplement, not replacement.** Reading practice is mainly done on paper. This app is for test format familiarity, conventions, spelling and numeracy.
 - **Privacy.** The repo is public. Never put the child's name, school or any personal details in code or data. The app asks for a name on first launch and stores it in `localStorage` only.
+- **He reads the questions himself.** There is no read-aloud button for questions (removed on purpose). The only speech is spelling dictation and single glossary words.
 - **Keep it simple.** Vanilla JS, a single `app.js`. Don't add frameworks, bundlers or tracking.
 
 ## Layout
