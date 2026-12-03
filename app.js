@@ -6,6 +6,8 @@
   "use strict";
 
   const STORE_KEY = "quizquest.v1";
+  // Where "report a mistake" goes. Change this if the repo moves.
+  const REPORT_URL = "https://github.com/MannieTheWall/naplan-practice/issues/new";
   const STRANDS = {
     reading: { label: "Reading", emoji: "📖", blurb: "Read a story or article, then find the clues." },
     conventions: { label: "Spelling & Grammar", emoji: "✏️", blurb: "Spelling, punctuation and grammar." },
@@ -124,13 +126,14 @@
     [/^#\/quiz\/([\w-]+)$/, viewQuiz],
     [/^#\/parent$/, viewParentGate],
     [/^#\/progress$/, viewProgress],
+    [/^#\/about$/, viewAbout],
   ];
   let parentUnlocked = false;
   async function route() {
     if ("speechSynthesis" in window) speechSynthesis.cancel();
     $popup.hidden = true;
     const h = location.hash || "#/";
-    if (!state.player && !/^#\/(parent|progress)/.test(h)) return viewWelcome();
+    if (!state.player && !/^#\/(parent|progress|about)/.test(h)) return viewWelcome();
     for (const [re, fn] of routes) {
       const m = h.match(re);
       if (m) {
@@ -149,12 +152,13 @@
       <div class="welcome">
         <div style="font-size:56px">👋</div>
         <h1>Welcome to Quiz Quest!</h1>
+        <p class="tagline">Year 3 NAPLAN-style practice</p>
         <p class="sub">What's your name?</p>
         <form id="nameForm">
           <input class="text-input" id="nameInput" autocomplete="off" autocapitalize="words" maxlength="24" placeholder="Type your name" required>
           <div class="actions" style="justify-content:center"><button class="btn" type="submit">Let's go!</button></div>
         </form>
-        <p class="muted" style="font-size:14px;margin-top:18px">Your name stays on this tablet only.</p>
+        <p class="muted" style="font-size:14px;margin-top:18px">Your name stays on this device only. <a href="#/about">About &amp; privacy</a></p>
       </div>`;
     const input = document.getElementById("nameInput");
     input.focus();
@@ -184,6 +188,7 @@
       </a>`;
     }).join("");
     $app.innerHTML = `
+      <p class="tagline">Year 3 NAPLAN-style practice</p>
       <h1>Hi ${esc(name)}! 🌟</h1>
       <p class="sub">${today ? `You've done ${today} quiz${today > 1 ? "zes" : ""} today. Great work!` : "Pick something to practise today."}</p>
       <div class="strands">${cards}</div>`;
@@ -524,6 +529,33 @@
     },
   };
 
+  // ---------- about ----------
+  function viewAbout() {
+    $app.innerHTML = `
+      <a href="#/" class="btn secondary small">← Home</a>
+      <h1 style="margin-top:14px">About Quiz Quest</h1>
+      <p class="sub">Free practice quizzes in the style of the Year 3 NAPLAN tests: reading, spelling &amp; grammar, and numbers &amp; maths.</p>
+      <div class="panel"><h2 style="margin-top:0">🔒 Privacy</h2>
+        <ul class="about-list">
+          <li>No accounts, no ads and no tracking.</li>
+          <li>Your name and quiz results are saved only in this browser on this device. They are never sent anywhere.</li>
+          <li>Clearing your browser data removes them. Grown-ups can download a copy from the Grown-ups page.</li>
+        </ul>
+      </div>
+      <div class="panel"><h2 style="margin-top:0">📝 About the questions</h2>
+        <ul class="about-list">
+          <li>Questions are written with the help of AI and checked before they are published. New quizzes are added regularly.</li>
+          <li>This is unofficial practice material. It is not NAPLAN, and it is not affiliated with or endorsed by ACARA.</li>
+          <li>For official NAPLAN information, visit <a href="https://www.nap.edu.au" target="_blank" rel="noopener noreferrer">nap.edu.au</a>.</li>
+        </ul>
+      </div>
+      <div class="panel"><h2 style="margin-top:0">🐞 Found a mistake?</h2>
+        <p style="margin-top:0">Wrong answer, typo or something confusing? Tell us so it can be fixed.</p>
+        <a class="btn secondary small" href="${REPORT_URL}" target="_blank" rel="noopener noreferrer">Report a mistake</a>
+        <p class="muted" style="font-size:14px">Opens GitHub. You'll need a free GitHub account to post.</p>
+      </div>`;
+  }
+
   // ---------- parent area ----------
   function viewParentGate() {
     if (parentUnlocked) { location.hash = "#/progress"; return; }
@@ -583,7 +615,7 @@
           <button class="btn secondary small" id="renameBtn">Change name</button>
           <button class="btn danger small" id="resetBtn">Reset all progress</button>
         </div>
-        <p class="muted" style="font-size:14px">Progress is saved in this browser on this tablet only. Clearing browser data removes it, so download a copy now and then.</p>
+        <p class="muted" style="font-size:14px">Progress is saved in this browser on this device only. Clearing browser data removes it, so download a copy now and then.</p>
       </div>`;
     document.getElementById("exportBtn").addEventListener("click", () => {
       const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });

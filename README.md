@@ -1,6 +1,6 @@
 # Quiz Quest
 
-NAPLAN-style practice quizzes for Year 3: reading, spelling & grammar, and numeracy. Designed for a tablet.
+NAPLAN-style practice quizzes for Year 3: reading, spelling & grammar, and numeracy. Works on tablets, phones and laptops.
 
 - Works offline after the first visit. Add it to the home screen: **Share → Add to Home Screen** on iPad, or **⋮ → Install app** on Android/Chrome.
 - Question types: multiple choice, tap-the-sentence (find the evidence in the text), put in order, typed answers, and spelling read aloud.

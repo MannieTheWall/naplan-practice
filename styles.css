@@ -212,3 +212,10 @@ th { color: var(--muted); font-weight: 600; }
   .options.grid2 { grid-template-columns: 1fr; }
   .passage .text { font-size: 19px; }
 }
+
+/* Tagline, footer, about */
+.tagline { margin: 0; font-size: 15px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--brand); }
+.foot { max-width: 1100px; margin: 0 auto; padding: 0 18px 28px; text-align: center; font-size: 15px; }
+.foot a { color: var(--muted); }
+.about-list { margin: 0; padding-left: 22px; }
+.about-list li { margin-bottom: 6px; }
