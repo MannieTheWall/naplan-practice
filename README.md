@@ -18,3 +18,8 @@ Then open http://localhost:8000.
 Add a JSON file under `data/sets/…`, then run `node tools/build-index.mjs`. See [CLAUDE.md](CLAUDE.md) for the format.
 
 Practice material only. Not affiliated with ACARA or NAPLAN.
+
+## Licence
+Code: [MIT](LICENSE). Quiz content in `data/`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You're welcome to fork it and adapt it for your own family or class.
+
+Questions are written with AI help and reviewed before publishing, but mistakes can happen. If you find one, please open an issue.

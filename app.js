@@ -311,7 +311,7 @@
         setReady: (ok) => { $check.disabled = !ok; },
         submit: () => { if (!$check.disabled) $check.click(); },
       });
-      // No read-aloud for questions: he should read them himself. Only spelling dictation speaks.
+      // No read-aloud for questions, by design: players read them. Only spelling dictation speaks.
       if (q.type === "spell") setTimeout(() => speak(TYPES.spell.sayExtra(q)), 300);
 
       $check.addEventListener("click", () => {
