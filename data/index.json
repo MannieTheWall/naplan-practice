@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-29",
+  "generated": "2026-12-04",
   "sets": [
     {
       "id": "r-001",
@@ -53,6 +53,26 @@
       "file": "sets/reading/r-005-mars-rovers.json"
     },
     {
+      "id": "r-006",
+      "strand": "reading",
+      "title": "Ironbark and the Broken Bridge",
+      "level": 3,
+      "topic": "Superhero story",
+      "added": "2026-12-04",
+      "count": 10,
+      "file": "sets/reading/r-006-ironbark-bridge.json"
+    },
+    {
+      "id": "r-007",
+      "strand": "reading",
+      "title": "Sea Turtle Nests",
+      "level": 3,
+      "topic": "Information text (animals)",
+      "added": "2026-12-04",
+      "count": 10,
+      "file": "sets/reading/r-007-sea-turtle-nests.json"
+    },
+    {
       "id": "c-001",
       "strand": "conventions",
       "title": "Spelling Mix 1",
@@ -83,6 +103,36 @@
       "file": "sets/conventions/c-003-spelling-punctuation-mix.json"
     },
     {
+      "id": "c-004",
+      "strand": "conventions",
+      "title": "Sun-Safe Summer",
+      "level": 3,
+      "topic": "Spelling, punctuation and grammar (summer and beach safety)",
+      "added": "2026-12-04",
+      "count": 12,
+      "file": "sets/conventions/c-004-sun-safe-summer.json"
+    },
+    {
+      "id": "c-005",
+      "strand": "conventions",
+      "title": "Super Sentences",
+      "level": 3,
+      "topic": "Spelling, punctuation and grammar (superheroes)",
+      "added": "2026-12-04",
+      "count": 12,
+      "file": "sets/conventions/c-005-super-sentences.json"
+    },
+    {
+      "id": "c-006",
+      "strand": "conventions",
+      "title": "Building & Beaches Mix",
+      "level": 3,
+      "topic": "Spelling, punctuation and grammar (block building and sea turtles)",
+      "added": "2026-12-04",
+      "count": 12,
+      "file": "sets/conventions/c-006-building-beaches.json"
+    },
+    {
       "id": "n-001",
       "strand": "numeracy",
       "title": "Number Power 1",
@@ -111,6 +161,36 @@
       "added": "2026-11-29",
       "count": 12,
       "file": "sets/numeracy/n-003-maths-mix.json"
+    },
+    {
+      "id": "n-004",
+      "strand": "numeracy",
+      "title": "Block City Maths",
+      "level": 3,
+      "topic": "Mixed (block building)",
+      "added": "2026-12-04",
+      "count": 12,
+      "file": "sets/numeracy/n-004-block-city.json"
+    },
+    {
+      "id": "n-005",
+      "strand": "numeracy",
+      "title": "Superhero Maths",
+      "level": 3,
+      "topic": "Mixed (superheroes)",
+      "added": "2026-12-04",
+      "count": 12,
+      "file": "sets/numeracy/n-005-superhero-maths.json"
+    },
+    {
+      "id": "n-006",
+      "strand": "numeracy",
+      "title": "Beach Day Maths",
+      "level": 3,
+      "topic": "Mixed (summer at the beach)",
+      "added": "2026-12-04",
+      "count": 12,
+      "file": "sets/numeracy/n-006-beach-day.json"
     }
   ]
 }

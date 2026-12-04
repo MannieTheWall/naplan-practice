@@ -1,0 +1,159 @@
+{
+  "id": "c-005",
+  "strand": "conventions",
+  "title": "Super Sentences",
+  "topic": "Spelling, punctuation and grammar (superheroes)",
+  "level": 3,
+  "added": "2026-12-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "rescue",
+      "sentence": "The hero flew down to rescue the kitten.",
+      "explain": "res-<b>cue</b>. The end sounds like <i>queue</i> and is spelt <b>cue</b>."
+    },
+    {
+      "id": "q2",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "strength",
+      "sentence": "She used all her strength to lift the car.",
+      "explain": "stre-<b>ng</b>-<b>th</b>. It comes from <i>strong</i>. Listen for <b>ng</b> and then <b>th</b> at the end."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "would",
+      "sentence": "I would love to fly like a superhero.",
+      "explain": "w-<b>oul</b>-d. Like <i>could</i> and <i>should</i>, it has a silent <b>l</b>."
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "The hero <u>jumpt</u> over the wall.",
+      "accept": [
+        "jumped"
+      ],
+      "explain": "jump + <b>ed</b>. The end can sound like <i>t</i>, but the past tense is spelt <b>ed</b>."
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "Her cape was <u>brite</u> red.",
+      "accept": [
+        "bright"
+      ],
+      "explain": "br-<b>igh</b>-t. The long <i>i</i> sound here is spelt <b>igh</b>, like in <i>night</i> and <i>light</i>."
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "Superheroes keep many <u>citys</u> safe.",
+      "accept": [
+        "cities"
+      ],
+      "explain": "city → cit<b>ies</b>. When a word ends in a consonant + <b>y</b>, change the <b>y</b> to <b>i</b> and add <b>es</b>."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses apostrophes correctly?",
+      "options": [
+        "Don't worry, I'll save you!",
+        "Dont worry, Ill save you!",
+        "Don't worry, Il'l save you!",
+        "Do'nt worry, I'll save you!"
+      ],
+      "answer": 0,
+      "explain": "<b>Don't</b> is short for <i>do not</i> and <b>I'll</b> is short for <i>I will</i>. The apostrophe goes where letters are missing."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses speech marks correctly?",
+      "options": [
+        "The hero said, “I am here to help.”",
+        "The hero said, I am here “to help.”",
+        "“The hero said, I am here to help.”",
+        "The hero “said, I am here to help.”"
+      ],
+      "answer": 0,
+      "explain": "The speech marks go around the exact words the hero said: <b>“I am here to help.”</b>"
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which mark should go at the end of this sentence?",
+      "stem": "How did the hero climb so high___",
+      "options": [
+        "?",
+        ".",
+        ",",
+        "'"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "The sentence asks a question, so it ends with a <b>question mark</b>."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "These words should be <b>three</b> sentences. Which one has the full stops and capitals in the right places?",
+      "stem": "the alarm rang the hero grabbed her cape she raced out the door",
+      "options": [
+        "The alarm rang. The hero grabbed her cape. She raced out the door.",
+        "The alarm rang the hero. Grabbed her cape. She raced out the door.",
+        "The alarm. Rang the hero grabbed her cape. She raced out the door.",
+        "The alarm rang. The hero grabbed. Her cape she raced out the door."
+      ],
+      "answer": 0,
+      "explain": "Each sentence makes sense on its own: <i>The alarm rang.</i> <i>The hero grabbed her cape.</i> <i>She raced out the door.</i>"
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word goes in the gap?",
+      "stem": "The hero is ___ than the robot.",
+      "options": [
+        "stronger",
+        "strongest",
+        "more strong",
+        "strong"
+      ],
+      "answer": 0,
+      "explain": "We are comparing <b>two</b> things (the hero and the robot), so we use <b>stronger</b>. <i>Strongest</i> is for three or more."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word best joins the two parts of the sentence?",
+      "stem": "The hero was tired, ___ she kept going.",
+      "options": [
+        "but",
+        "because",
+        "so",
+        "or"
+      ],
+      "answer": 0,
+      "explain": "<b>but</b> joins two ideas that are different: she was tired, <b>but</b> she did not stop."
+    }
+  ]
+}

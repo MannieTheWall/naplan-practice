@@ -1,0 +1,176 @@
+{
+  "id": "r-007",
+  "strand": "reading",
+  "title": "Sea Turtle Nests",
+  "topic": "Information text (animals)",
+  "level": 3,
+  "added": "2026-12-04",
+  "passage": {
+    "title": "Sea Turtle Nests",
+    "type": "Information text",
+    "paragraphs": [
+      [
+        "Every summer, something amazing happens on some of Australia's warm, sandy beaches.",
+        "Sea turtles crawl out of the ocean to lay their eggs.",
+        "Australia is home to six of the world's seven kinds of sea turtle."
+      ],
+      [
+        "A mother turtle comes ashore at night, when it is cool and quiet.",
+        "She drags her heavy body up the beach, above the line where the waves reach.",
+        "Using her back flippers, she digs a deep hole in the sand.",
+        "Then she lays about one hundred eggs, each about the size of a ping-pong ball.",
+        "She covers the eggs with sand and slowly returns to the sea.",
+        "She does not stay to look after them."
+      ],
+      [
+        "The eggs stay buried for about two months.",
+        "The warmth of the sand helps decide whether each baby will be a boy or a girl.",
+        "Warmer sand means more girls, and cooler sand means more boys."
+      ],
+      [
+        "When they are ready, the tiny hatchlings break out of their shells and dig their way up to the surface together.",
+        "They usually come out at night, when the sand has cooled down.",
+        "The hatchlings find the sea by heading towards the brightest part of the sky, which is usually the light shining over the water.",
+        "Bright lights from houses and streets can confuse them and lead them the wrong way."
+      ],
+      [
+        "Life is hard for a baby turtle.",
+        "Only about one in every thousand hatchlings grows up to be an adult.",
+        "That is why people in some beach towns are asked to turn off outside lights during the nesting season.",
+        "Many years later, a grown-up female will swim back to the same beach where she hatched to lay eggs of her own."
+      ]
+    ],
+    "glossary": {
+      "ashore": "out of the water and onto the land",
+      "flippers": "flat, wide legs that turtles use for swimming",
+      "hatchlings": "baby animals that have just come out of their eggs",
+      "surface": "the top layer of something",
+      "confuse": "mix someone up so they are not sure what is right",
+      "nesting": "making a nest and laying eggs"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "reading.purpose",
+      "prompt": "What is the main purpose of this text?",
+      "options": [
+        "To give information about how sea turtles nest and hatch",
+        "To tell a made-up story about a turtle",
+        "To explain how to keep a turtle as a pet",
+        "To persuade people to visit the beach"
+      ],
+      "answer": 0,
+      "explain": "It is an information text full of facts about turtle nests, eggs and hatchlings."
+    },
+    {
+      "id": "q2",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you how the mother turtle digs her nest.",
+      "answer": [
+        5
+      ],
+      "explain": "“Using her back flippers, she digs a deep hole in the sand.”"
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "skill": "reading.literal",
+      "prompt": "About how many eggs does a mother turtle lay?",
+      "hint": "Type a number.",
+      "accept": [
+        "100",
+        "one hundred"
+      ],
+      "explain": "“Then she lays about <b>one hundred</b> eggs…”"
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why does the mother turtle lay her eggs <b>above the line where the waves reach</b>?",
+      "options": [
+        "So the waves can't wash the eggs away",
+        "So she can watch the waves",
+        "Because the sand there is wetter",
+        "So the eggs stay cold"
+      ],
+      "answer": 0,
+      "explain": "If the nest were lower, the sea could reach the eggs and wash them away."
+    },
+    {
+      "id": "q5",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that shows the baby turtles must look after themselves from the start.",
+      "answer": [
+        8
+      ],
+      "explain": "“She does not stay to look after them.” The babies are on their own."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "A nest is in very warm sand. What will most of the babies probably be?",
+      "options": [
+        "Girls",
+        "Boys",
+        "Exactly half girls and half boys",
+        "There will be no babies"
+      ],
+      "answer": 0,
+      "explain": "The text says warmer sand means more girls."
+    },
+    {
+      "id": "q7",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that explains how hatchlings find their way to the sea.",
+      "answer": [
+        14
+      ],
+      "explain": "They head towards the brightest part of the sky, which is usually over the water."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why are people asked to turn off outside lights during the nesting season?",
+      "options": [
+        "So hatchlings head to the sea, not towards the houses",
+        "So the turtles can sleep",
+        "To save money on power bills",
+        "So people can see the stars"
+      ],
+      "answer": 0,
+      "explain": "Hatchlings follow the brightest light. Bright house lights can lead them the wrong way, away from the sea."
+    },
+    {
+      "id": "q9",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you most baby turtles do not grow up.",
+      "answer": [
+        17
+      ],
+      "explain": "“Only about one in every thousand hatchlings grows up to be an adult.”"
+    },
+    {
+      "id": "q10",
+      "type": "order",
+      "skill": "reading.sequence",
+      "prompt": "Put these steps in order.",
+      "items": [
+        "The mother turtle digs a hole.",
+        "She lays her eggs.",
+        "She covers the eggs and returns to the sea.",
+        "The hatchlings dig up to the surface.",
+        "The hatchlings head to the sea."
+      ],
+      "explain": "Dig → lay → cover and leave → about two months later the hatchlings dig out → they head to the sea."
+    }
+  ]
+}
