@@ -1,0 +1,158 @@
+{
+  "id": "c-004",
+  "strand": "conventions",
+  "title": "Sun-Safe Summer",
+  "topic": "Spelling, punctuation and grammar (summer and beach safety)",
+  "level": 3,
+  "added": "2026-12-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "umbrella",
+      "sentence": "We sat in the shade of a big beach umbrella.",
+      "explain": "um-<b>brell</b>-a. Say each part: um, brel, la. The <b>l</b> is doubled."
+    },
+    {
+      "id": "q2",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "careful",
+      "sentence": "Be careful when you swim in the sea.",
+      "explain": "care + <b>ful</b>. When <i>full</i> is added to the end of a word, it has only <b>one l</b>."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "thirsty",
+      "sentence": "Hot days make me very thirsty.",
+      "explain": "th-<b>ir</b>-sty. The <i>er</i> sound is spelt <b>ir</b>, like in <i>bird</i> and <i>shirt</i>."
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "We put on <u>sunscrean</u> before we went outside.",
+      "accept": [
+        "sunscreen"
+      ],
+      "explain": "sun + <b>screen</b>. <i>Screen</i> has <b>ee</b>, like a TV screen."
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "The sand was <u>reely</u> hot under our feet.",
+      "accept": [
+        "really"
+      ],
+      "explain": "real + <b>ly</b> = <b>really</b>. Keep the whole word <i>real</i>, then add <i>ly</i>."
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "<u>Remeber</u> to wear a hat at the beach.",
+      "accept": [
+        "remember"
+      ],
+      "explain": "re-<b>mem</b>-ber. Say all three parts slowly so you don't miss the <b>m</b> in the middle."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses an apostrophe correctly?",
+      "options": [
+        "Dad's hat blew into the water.",
+        "Dads hat blew into the water.",
+        "Da'ds hat blew into the water.",
+        "Dads hat blew into the water's."
+      ],
+      "answer": 0,
+      "explain": "The hat belongs to Dad, so we write <b>Dad's</b> hat. The apostrophe goes straight after the owner's name, before the <b>s</b>."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses speech marks correctly?",
+      "options": [
+        "“Put on a shirt,” said Mum.",
+        "“Put on a shirt, said Mum.”",
+        "Put on a shirt, “said Mum.”",
+        "“Put on a shirt” said, Mum."
+      ],
+      "answer": 0,
+      "explain": "Only the words Mum says go inside the speech marks, with the comma: <b>“Put on a shirt,”</b> Then <i>said Mum.</i> goes outside."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence has capital letters in all the right places?",
+      "options": [
+        "On Saturday, Aunty Rosa took us to Glenelg Beach.",
+        "On saturday, Aunty Rosa took us to glenelg Beach.",
+        "on Saturday, aunty Rosa took us to Glenelg beach.",
+        "On Saturday, Aunty rosa Took us to Glenelg Beach."
+      ],
+      "answer": 0,
+      "explain": "Capitals go at the start of the sentence, for days (<b>S</b>aturday), and for names of people and places (<b>A</b>unty <b>R</b>osa, <b>G</b>lenelg <b>B</b>each)."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "These words should be <b>three</b> sentences. Which one has the full stops and capitals in the right places?",
+      "stem": "the sun was very hot we put on our hats then we went for a swim",
+      "options": [
+        "The sun was very hot. We put on our hats. Then we went for a swim.",
+        "The sun was very. Hot we put on our hats. Then we went for a swim.",
+        "The sun was very hot we put. On our hats then we went. For a swim.",
+        "The sun was very hot. We put on our hats then. We went for a swim."
+      ],
+      "answer": 0,
+      "explain": "Each sentence must make sense on its own: <i>The sun was very hot.</i> <i>We put on our hats.</i> <i>Then we went for a swim.</i>"
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word goes in the gap?",
+      "stem": "Last summer we ___ a huge sandcastle.",
+      "options": [
+        "built",
+        "builded",
+        "build",
+        "building"
+      ],
+      "answer": 0,
+      "explain": "<i>Last summer</i> means past tense. <i>Build</i> is a tricky verb: the past tense is <b>built</b>, not <i>builded</i>."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word is an <b>adjective</b> (a describing word)?",
+      "stem": "The salty waves crashed on the shore.",
+      "options": [
+        "salty",
+        "waves",
+        "crashed",
+        "shore"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "<b>salty</b> describes the waves. <i>waves</i> and <i>shore</i> are nouns, and <i>crashed</i> is a verb."
+    }
+  ]
+}

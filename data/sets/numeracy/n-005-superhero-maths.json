@@ -1,0 +1,161 @@
+{
+  "id": "n-005",
+  "strand": "numeracy",
+  "title": "Superhero Maths",
+  "topic": "Mixed (superheroes)",
+  "level": 3,
+  "added": "2026-12-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "order",
+      "skill": "num.number",
+      "prompt": "Four heroes jumped these heights in metres. Put the numbers in order from <b>smallest</b> to <b>largest</b>.",
+      "items": [
+        "405",
+        "450",
+        "504",
+        "540"
+      ],
+      "explain": "Look at the hundreds first: 4 hundreds come before 5 hundreds. Then look at the tens: 405 < 450 and 504 < 540."
+    },
+    {
+      "id": "q2",
+      "type": "short",
+      "skill": "num.number",
+      "prompt": "A hero lifted a rock that weighed 287 kg. Round 287 to the <b>nearest 10</b>.",
+      "accept": [
+        "290"
+      ],
+      "suffix": "kg",
+      "explain": "287 is between 280 and 290. It is closer to <b>290</b> (only 3 away)."
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "skill": "num.operations",
+      "prompt": "A hero helped 48 people on Monday and 76 people on Tuesday. How many people did she help altogether?",
+      "accept": [
+        "124"
+      ],
+      "suffix": "people",
+      "explain": "40 + 70 = 110, 8 + 6 = 14. 110 + 14 = <b>124</b>."
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "skill": "num.operations",
+      "prompt": "Each hero team has 4 members. How many heroes are in 8 teams?",
+      "accept": [
+        "32"
+      ],
+      "suffix": "heroes",
+      "explain": "8 groups of 4: 8 × 4 = <b>32</b>."
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "skill": "num.problem",
+      "prompt": "A hero flies 9 km every day. How far does the hero fly in one week?",
+      "accept": [
+        "63"
+      ],
+      "suffix": "km",
+      "explain": "A week has 7 days. 9 × 7 = <b>63 km</b>."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "num.measure",
+      "prompt": "Hero training starts at 3:40 pm and lasts 35 minutes. What time does it finish?",
+      "options": [
+        "4:15 pm",
+        "3:75 pm",
+        "4:05 pm",
+        "4:25 pm"
+      ],
+      "answer": 0,
+      "explain": "3:40 + 20 minutes = 4:00. Then 15 more minutes = <b>4:15 pm</b>. (There is no such time as 3:75!)"
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "num.measure",
+      "prompt": "What time does the clock show?",
+      "figure": "<svg width='200' height='200' viewBox='0 0 200 200' font-family='sans-serif'><circle cx='100' cy='100' r='88' fill='#fff' stroke='#1f2a27' stroke-width='5'/><g font-size='18' font-weight='700' text-anchor='middle' fill='#1f2a27'><text x='135' y='45'>1</text><text x='161' y='71'>2</text><text x='170' y='106'>3</text><text x='161' y='141'>4</text><text x='135' y='167'>5</text><text x='100' y='176'>6</text><text x='65' y='167'>7</text><text x='39' y='141'>8</text><text x='30' y='106'>9</text><text x='39' y='71'>10</text><text x='65' y='45'>11</text><text x='100' y='36'>12</text></g><line x1='100' y1='100' x2='74.3' y2='130.6' stroke='#1f2a27' stroke-width='8' stroke-linecap='round'/><line x1='100' y1='100' x2='153.7' y2='131.0' stroke='#2f6db5' stroke-width='5' stroke-linecap='round'/><circle cx='100' cy='100' r='6' fill='#1f2a27'/></svg>",
+      "options": [
+        "20 past 7",
+        "20 past 4",
+        "35 past 4",
+        "quarter past 7"
+      ],
+      "answer": 0,
+      "explain": "The long hand is on the 4, which means 20 minutes past. The short hand has just gone past the 7, so it is <b>20 past 7</b> (7:20)."
+    },
+    {
+      "id": "q8",
+      "type": "short",
+      "skill": "num.money",
+      "prompt": "A hero mask costs $4.60. How much do 2 masks cost?",
+      "accept": [
+        "9.20",
+        "9.2"
+      ],
+      "prefix": "$",
+      "explain": "$4.60 + $4.60: $4 + $4 = $8, 60c + 60c = $1.20. Total <b>$9.20</b>."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "num.fractions",
+      "prompt": "The hero's shield is cut into equal parts. What fraction is red?",
+      "figure": "<svg width='200' height='200' viewBox='0 0 200 200' font-family='sans-serif'><path d='M100 100 L100.0 20.0 A80 80 0 0 1 156.6 43.4 Z' fill='#e06666' stroke='#1f2a27' stroke-width='3'/><path d='M100 100 L156.6 43.4 A80 80 0 0 1 180.0 100.0 Z' fill='#e06666' stroke='#1f2a27' stroke-width='3'/><path d='M100 100 L180.0 100.0 A80 80 0 0 1 156.6 156.6 Z' fill='#e06666' stroke='#1f2a27' stroke-width='3'/><path d='M100 100 L156.6 156.6 A80 80 0 0 1 100.0 180.0 Z' fill='#fff' stroke='#1f2a27' stroke-width='3'/><path d='M100 100 L100.0 180.0 A80 80 0 0 1 43.4 156.6 Z' fill='#fff' stroke='#1f2a27' stroke-width='3'/><path d='M100 100 L43.4 156.6 A80 80 0 0 1 20.0 100.0 Z' fill='#fff' stroke='#1f2a27' stroke-width='3'/><path d='M100 100 L20.0 100.0 A80 80 0 0 1 43.4 43.4 Z' fill='#fff' stroke='#1f2a27' stroke-width='3'/><path d='M100 100 L43.4 43.4 A80 80 0 0 1 100.0 20.0 Z' fill='#fff' stroke='#1f2a27' stroke-width='3'/></svg>",
+      "options": [
+        "three eighths",
+        "three fifths",
+        "five eighths",
+        "one third"
+      ],
+      "answer": 0,
+      "explain": "There are 8 equal parts and 3 are red, so it is <b>three eighths</b> (3/8)."
+    },
+    {
+      "id": "q10",
+      "type": "short",
+      "skill": "num.measure",
+      "prompt": "How much super juice is in the jug?",
+      "figure": "<svg width='220' height='225' viewBox='0 0 220 225' font-family='sans-serif'><rect x='60' y='84' width='100' height='126' fill='#a8d8f0'/><path d='M60 20 L60 210 L160 210 L160 20' fill='none' stroke='#1f2a27' stroke-width='4'/><path d='M160 50 Q200 50 200 100 Q200 150 160 150' fill='none' stroke='#1f2a27' stroke-width='4'/><line x1='60' y1='210' x2='82' y2='210' stroke='#1f2a27' stroke-width='2'/><text x='52' y='215' font-size='13' font-weight='400' text-anchor='end' fill='#1f2a27'>0</text><line x1='60' y1='192' x2='74' y2='192' stroke='#1f2a27' stroke-width='2'/><line x1='60' y1='174' x2='74' y2='174' stroke='#1f2a27' stroke-width='2'/><text x='52' y='179' font-size='13' font-weight='400' text-anchor='end' fill='#1f2a27'>200</text><line x1='60' y1='156' x2='74' y2='156' stroke='#1f2a27' stroke-width='2'/><line x1='60' y1='138' x2='74' y2='138' stroke='#1f2a27' stroke-width='2'/><text x='52' y='143' font-size='13' font-weight='400' text-anchor='end' fill='#1f2a27'>400</text><line x1='60' y1='120' x2='82' y2='120' stroke='#1f2a27' stroke-width='2'/><line x1='60' y1='102' x2='74' y2='102' stroke='#1f2a27' stroke-width='2'/><text x='52' y='107' font-size='13' font-weight='400' text-anchor='end' fill='#1f2a27'>600</text><line x1='60' y1='84' x2='74' y2='84' stroke='#1f2a27' stroke-width='2'/><line x1='60' y1='66' x2='74' y2='66' stroke='#1f2a27' stroke-width='2'/><text x='52' y='71' font-size='13' font-weight='400' text-anchor='end' fill='#1f2a27'>800</text><line x1='60' y1='48' x2='74' y2='48' stroke='#1f2a27' stroke-width='2'/><line x1='60' y1='30' x2='82' y2='30' stroke='#1f2a27' stroke-width='2'/><text x='52' y='35' font-size='13' font-weight='400' text-anchor='end' fill='#1f2a27'>1000</text><text x='30' y='14' font-size='13' font-weight='400' text-anchor='middle' fill='#1f2a27'>mL</text></svg>",
+      "accept": [
+        "700"
+      ],
+      "suffix": "mL",
+      "explain": "The numbers go up in 200s, so each mark is 100 mL. The juice is at the mark halfway between 600 and 800, so it is <b>700 mL</b>."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "num.geometry",
+      "prompt": "The hero's badge has this shape. What is it called?",
+      "figure": "<svg width='200' height='190' viewBox='0 0 200 190' font-family='sans-serif'><polygon points='175.0,95.0 137.5,160.0 62.5,160.0 25.0,95.0 62.5,30.0 137.5,30.0' fill='#f5c542' stroke='#1f2a27' stroke-width='4'/></svg>",
+      "options": [
+        "hexagon",
+        "pentagon",
+        "octagon",
+        "rectangle"
+      ],
+      "answer": 0,
+      "explain": "Count the straight sides: there are 6. A shape with 6 sides is a <b>hexagon</b>."
+    },
+    {
+      "id": "q12",
+      "type": "short",
+      "skill": "num.problem",
+      "prompt": "A hero has 50 energy points. Each jump uses 6 points. How many points are left after 7 jumps?",
+      "accept": [
+        "8"
+      ],
+      "suffix": "points",
+      "explain": "7 jumps × 6 points = 42 points used. 50 − 42 = <b>8</b> points left."
+    }
+  ]
+}

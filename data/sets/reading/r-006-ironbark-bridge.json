@@ -1,0 +1,181 @@
+{
+  "id": "r-006",
+  "strand": "reading",
+  "title": "Ironbark and the Broken Bridge",
+  "topic": "Superhero story",
+  "level": 3,
+  "added": "2026-12-04",
+  "passage": {
+    "title": "Ironbark and the Broken Bridge",
+    "type": "Narrative",
+    "paragraphs": [
+      [
+        "Ironbark was the strongest superhero in the city of Brightvale.",
+        "She could lift a truck with one hand and leap over a house in a single jump.",
+        "She was named after the ironbark tree, which has some of the hardest wood in Australia."
+      ],
+      [
+        "One stormy afternoon, the wind howled and rain lashed the streets.",
+        "A loud crack echoed across the river.",
+        "The old Brightvale Bridge had started to sag in the middle, and a school bus was stuck halfway across."
+      ],
+      [
+        "Ironbark swooped down and pushed her shoulders up under the bridge.",
+        "With a deep groan, the bridge stopped sinking.",
+        "But now Ironbark had a problem.",
+        "If she let go to carry the children to safety, the bridge would fall."
+      ],
+      [
+        "On the riverbank, a boy named Kai was watching with his little sister.",
+        "Kai noticed that the bus driver was gripping the wheel and staring straight ahead, too scared to move.",
+        "He cupped his hands around his mouth and shouted, “Drive forward slowly! She is holding it up!”",
+        "The driver took a deep breath and nodded."
+      ],
+      [
+        "Inch by inch, the bus crept to the end of the bridge.",
+        "As soon as its back wheels touched the road, Ironbark gently lowered the broken bridge into the shallow water.",
+        "Everyone on the riverbank cheered."
+      ],
+      [
+        "Later, Ironbark found Kai in the crowd.",
+        "“Today you taught me something,” she said with a smile.",
+        "“Being strong is useful, but being brave and thinking clearly can save the day too.”"
+      ]
+    ],
+    "glossary": {
+      "lashed": "hit hard, again and again",
+      "echoed": "the sound bounced back and could be heard again",
+      "sag": "to sink or droop down in the middle",
+      "groan": "a long, low sound",
+      "crept": "moved slowly and carefully",
+      "shallow": "not deep"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that shows how strong Ironbark was.",
+      "answer": [
+        1,
+        0
+      ],
+      "explain": "“She could lift a truck with one hand and leap over a house in a single jump.” Only someone super strong could do that."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "reading.vocab",
+      "prompt": "“…rain <b>lashed</b> the streets.” What does <b>lashed</b> tell you about the rain?",
+      "options": [
+        "It was falling very hard",
+        "It was falling gently",
+        "It had stopped",
+        "It was warm"
+      ],
+      "answer": 0,
+      "explain": "<i>Lashed</i> means hit hard, again and again. It was a wild storm."
+    },
+    {
+      "id": "q3",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that shows the children on the bus were in danger.",
+      "answer": [
+        5
+      ],
+      "explain": "The bridge was sagging in the middle, and the school bus was stuck halfway across."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Ironbark is super strong. Why didn't she just carry the children off the bus?",
+      "options": [
+        "She had to keep holding up the bridge",
+        "She was too tired to lift them",
+        "The children did not want to leave",
+        "She was scared of the storm"
+      ],
+      "answer": 0,
+      "explain": "She was holding the bridge up. If she let go, it would fall, with the bus on it."
+    },
+    {
+      "id": "q5",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you what would happen if Ironbark let go.",
+      "answer": [
+        9
+      ],
+      "explain": "“If she let go to carry the children to safety, the bridge would fall.”"
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why did Kai shout to the bus driver?",
+      "options": [
+        "The driver was frozen with fear, and Kai helped him know what to do",
+        "Kai wanted a ride on the bus",
+        "Kai was angry with the driver",
+        "Kai wanted Ironbark to look at him"
+      ],
+      "answer": 0,
+      "explain": "The driver was too scared to move. Kai told him to drive slowly and that Ironbark was holding the bridge, which gave him courage."
+    },
+    {
+      "id": "q7",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "How did Kai know the driver needed help? Tap the sentence that gave him the clue.",
+      "answer": [
+        11
+      ],
+      "explain": "Kai noticed the driver gripping the wheel and staring straight ahead, too scared to move."
+    },
+    {
+      "id": "q8",
+      "type": "order",
+      "skill": "reading.sequence",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "A loud crack echoed across the river.",
+        "Ironbark held up the bridge.",
+        "Kai shouted to the driver.",
+        "The bus crept off the bridge.",
+        "Ironbark thanked Kai."
+      ],
+      "explain": "Crack → Ironbark holds the bridge → Kai shouts → the bus drives off → Ironbark talks to Kai."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Who really saved the day in this story?",
+      "options": [
+        "Ironbark and Kai, working together",
+        "Only Ironbark",
+        "Only the bus driver",
+        "Kai's little sister"
+      ],
+      "answer": 0,
+      "explain": "Ironbark held up the bridge, but the bus only got off because Kai helped the driver. They needed each other."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "reading.purpose",
+      "prompt": "What lesson does the story teach?",
+      "options": [
+        "Being brave and thinking clearly can help as much as being strong",
+        "Bridges are always safe in storms",
+        "Only superheroes can be heroes",
+        "You should never drive in the rain"
+      ],
+      "answer": 0,
+      "explain": "Ironbark says it at the end: being strong is useful, but being brave and thinking clearly can save the day too. Kai was a hero without any superpowers."
+    }
+  ]
+}

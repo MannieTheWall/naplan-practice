@@ -1,0 +1,158 @@
+{
+  "id": "c-006",
+  "strand": "conventions",
+  "title": "Building & Beaches Mix",
+  "topic": "Spelling, punctuation and grammar (block building and sea turtles)",
+  "level": 3,
+  "added": "2026-12-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "beautiful",
+      "sentence": "The beach was beautiful at sunset.",
+      "explain": "b-<b>eau</b>-ti-ful. The tricky part is <b>eau</b>. It ends in <b>ful</b> with one <b>l</b>."
+    },
+    {
+      "id": "q2",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "build",
+      "sentence": "We will build a tower out of blocks.",
+      "explain": "b-<b>ui</b>-ld. <i>Build</i> has a <b>u</b> before the <b>i</b> that you can't hear."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "through",
+      "sentence": "The turtle swam through the waves.",
+      "explain": "th-<b>rough</b>. Think: <i>through</i> = in one side and out the other. Don't mix it up with <i>threw</i> (past of <i>throw</i>)."
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "The baby turtles <u>hached</u> at night.",
+      "accept": [
+        "hatched"
+      ],
+      "explain": "hatch + ed = ha<b>tch</b>ed. The <i>ch</i> sound after a short vowel is often spelt <b>tch</b>, like <i>catch</i> and <i>match</i>."
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "I <u>finnished</u> my castle before dinner.",
+      "accept": [
+        "finished"
+      ],
+      "explain": "fin-ish-ed. <i>Finish</i> has only <b>one n</b>."
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is wrong. Type the correct word.",
+      "stem": "The turtles swam back to <u>there</u> beach.",
+      "accept": [
+        "their"
+      ],
+      "explain": "<b>their</b> means <i>belonging to them</i>. <b>there</b> is a place (over there)."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses an apostrophe correctly?",
+      "options": [
+        "The turtle's eggs were buried in the sand.",
+        "The turtles eggs were buried in the sand.",
+        "The turtle's egg's were buried in the sand.",
+        "The turtle,s eggs were buried in the sand."
+      ],
+      "answer": 0,
+      "explain": "The eggs belong to the turtle, so we write <b>turtle's</b> eggs. <i>Eggs</i> just means more than one egg, so it has no apostrophe."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses commas correctly?",
+      "options": [
+        "I used wood, stone, glass and sand to build my house.",
+        "I used wood stone glass, and sand to build my house.",
+        "I used, wood, stone, glass, and, sand to build my house.",
+        "I used wood stone, glass sand to build my house."
+      ],
+      "answer": 0,
+      "explain": "In a list, put a comma between the items. Use <b>and</b> (with no comma) before the last item: wood<b>,</b> stone<b>,</b> glass <b>and</b> sand."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses speech marks correctly?",
+      "options": [
+        "“Look, the turtles are hatching!” whispered Ella.",
+        "“Look, the turtles are hatching! whispered Ella.”",
+        "Look, “the turtles are hatching!” whispered Ella.",
+        "“Look, the turtles are hatching” whispered Ella!"
+      ],
+      "answer": 0,
+      "explain": "All of Ella's words, and her exclamation mark, go inside the speech marks. <i>whispered Ella.</i> goes outside."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "These words should be <b>three</b> sentences. Which one has the full stops and capitals in the right places?",
+      "stem": "my tower is very tall it has twenty floors I built it all by myself",
+      "options": [
+        "My tower is very tall. It has twenty floors. I built it all by myself.",
+        "My tower is very. Tall it has twenty floors. I built it all by myself.",
+        "My tower is very tall it has. Twenty floors I built. It all by myself.",
+        "My tower. Is very tall it has twenty floors. I built it all by myself."
+      ],
+      "answer": 0,
+      "explain": "<i>My tower is very tall.</i> <i>It has twenty floors.</i> <i>I built it all by myself.</i> Each one makes sense on its own."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word goes in the gap?",
+      "stem": "Every night, the baby turtles ___ towards the sea.",
+      "options": [
+        "crawl",
+        "crawls",
+        "crawling",
+        "has crawl"
+      ],
+      "answer": 0,
+      "explain": "<i>The turtles</i> means more than one, so we say they <b>crawl</b>. One turtle <i>crawls</i>."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word tells you <b>how</b> the turtle moved?",
+      "stem": "The turtle slowly dragged herself up the beach.",
+      "options": [
+        "slowly",
+        "turtle",
+        "dragged",
+        "beach"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "<b>slowly</b> tells us how she dragged herself. Words like this often end in <b>ly</b>."
+    }
+  ]
+}
