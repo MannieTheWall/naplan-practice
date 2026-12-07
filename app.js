@@ -127,6 +127,9 @@
     [/^#\/parent$/, viewParentGate],
     [/^#\/progress$/, viewProgress],
     [/^#\/about$/, viewAbout],
+    [/^#\/tables$/, viewTables],
+    [/^#\/tables\/(\d+)$/, viewTableLearn],
+    [/^#\/tables\/play\/(\d+|mix)$/, viewTablePlay],
   ];
   let parentUnlocked = false;
   async function route() {
@@ -186,7 +189,12 @@
         <p>${esc(v.blurb)}</p>
         <p style="margin-top:8px"><b>${done}</b> of ${sets.length} quizzes done</p>
       </a>`;
-    }).join("");
+    }).join("") + `<a class="strand-card tables" href="#/tables">
+        <div class="emoji">🏏</div>
+        <h3>Times Tables</h3>
+        <p>Learn your tables from 1× to 12× with cricket.</p>
+        <p style="margin-top:8px"><b>${knownCount()}</b> of 78 facts mastered</p>
+      </a>`;
     $app.innerHTML = `
       <p class="tagline">Year 3 NAPLAN-style practice</p>
       <h1>Hi ${esc(name)}! 🌟</h1>
@@ -529,6 +537,331 @@
     },
   };
 
+  // ---------- times tables (cricket) ----------
+  // Progress lives in state.tables: { facts: { "7x8": {box, seen, right, last, day, due} }, best: { "7": runs, "mix": runs }, stars: { "7": n } }.
+  // A fact is keyed smallest-first, so 7×8 and 8×7 share one record.
+  // Box (0–5) is a simple Leitner box: a fast right answer moves it up, a wrong one sends it back to 0.
+  // Box 3+ needs right answers on at least two different days, and counts as "mastered".
+  const TT_ORDER = [1, 2, 10, 5, 11, 3, 4, 9, 6, 8, 7, 12];
+  const TT_START_UNLOCKED = 3;
+  const TT_DUE_DAYS = [0, 0, 1, 3, 7, 14];
+  const TT_BALLS = 12, TT_MIX_BALLS = 18;
+  function tt() {
+    state.tables = state.tables || {};
+    state.tables.facts = state.tables.facts || {};
+    state.tables.best = state.tables.best || {};
+    state.tables.stars = state.tables.stars || {};
+    return state.tables;
+  }
+  const factKey = (a, b) => (a <= b ? `${a}x${b}` : `${b}x${a}`);
+  const dayStr = (t = Date.now()) => new Date(t).toDateString();
+  function factStatus(a, b) {
+    const f = tt().facts[factKey(a, b)];
+    if (!f || !f.seen) return "new";
+    if (f.box >= 3) return "known";
+    if (f.box === 0) return "oops";
+    return "learning";
+  }
+  function unlockedTables() {
+    const s = tt().stars;
+    let n = TT_START_UNLOCKED;
+    // each table played with 2+ stars unlocks the next one in the ladder
+    while (n < TT_ORDER.length && (s[TT_ORDER[n - 1]] || 0) >= 2) n++;
+    // also keep anything already earned (e.g. if stars were earned out of order)
+    return TT_ORDER.filter((t, k) => k < n || (s[t] || 0) > 0);
+  }
+  function recordFact(a, b, ok, secs, slack) {
+    const facts = tt().facts;
+    const k = factKey(a, b);
+    const f = facts[k] || { box: 0, seen: 0, right: 0 };
+    const now = Date.now();
+    f.seen++;
+    if (ok) {
+      f.right++;
+      const fast = secs <= 5 + slack;
+      const canClimb = f.box < 2 || f.day !== dayStr(now);
+      if (fast && canClimb) { f.box = Math.min(5, f.box + 1); f.day = dayStr(now); }
+      else if (f.box === 0) f.box = 1;
+    } else {
+      f.box = 0;
+    }
+    f.last = now;
+    f.due = now + TT_DUE_DAYS[f.box] * 864e5;
+    facts[k] = f;
+  }
+  function runsFor(secs, slack) {
+    const t = secs - slack;
+    return t <= 3 ? 6 : t <= 5 ? 4 : t <= 8 ? 2 : 1;
+  }
+  // A ball: { a, b, kind: "x" | "missing" | "div" }
+  function makeBall(a, b, allowTwists) {
+    const r = Math.random();
+    const kind = !allowTwists || a === 1 || b === 1 ? "x" : r < 0.7 ? "x" : r < 0.88 ? "missing" : "div";
+    return { a, b, kind };
+  }
+  function ballText(ball) {
+    const { a, b, kind } = ball;
+    if (kind === "missing") return { q: `${a} × <span class="tt-gap">?</span> = ${a * b}`, ans: b, full: `${a} × ${b} = ${a * b}` };
+    if (kind === "div") return { q: `${a * b} ÷ ${a} = <span class="tt-gap">?</span>`, ans: b, full: `${a * b} ÷ ${a} = ${b}` };
+    return { q: `${a} × ${b} = <span class="tt-gap">?</span>`, ans: a * b, full: `${a} × ${b} = ${a * b}` };
+  }
+  function ttStars(right, total) {
+    const p = right / total;
+    return p >= 1 ? 3 : p >= 0.8 ? 2 : p >= 0.55 ? 1 : 0;
+  }
+  function masteryGrid(small) {
+    let h = `<div class="tt-grid ${small ? "small" : ""}" role="table" aria-label="Times tables grid"><div class="tt-cell head corner">×</div>`;
+    for (let c = 1; c <= 12; c++) h += `<div class="tt-cell head">${c}</div>`;
+    for (let r = 1; r <= 12; r++) {
+      h += `<div class="tt-cell head">${r}</div>`;
+      for (let c = 1; c <= 12; c++) {
+        const st = factStatus(r, c);
+        h += `<div class="tt-cell ${st}" title="${r} × ${c}">${st === "known" ? r * c : ""}</div>`;
+      }
+    }
+    return h + "</div>";
+  }
+  function knownCount() {
+    let n = 0;
+    for (let r = 1; r <= 12; r++) for (let c = r; c <= 12; c++) if (factStatus(r, c) === "known") n++;
+    return n; // out of 78 different facts
+  }
+
+  function viewTables() {
+    const T = tt();
+    const open = unlockedTables();
+    const cards = TT_ORDER.map((t, k) => {
+      const isOpen = open.includes(t);
+      const st = T.stars[t] || 0;
+      const best = T.best[t];
+      if (!isOpen) {
+        const prev = TT_ORDER[k - 1];
+        return `<button type="button" class="tt-card locked" data-prev="${prev}"><div class="tt-num">🔒 ${t}×</div><div class="meta">Locked</div></button>`;
+      }
+      return `<a class="tt-card" href="#/tables/${t}"><div class="tt-num">${t}×</div>
+        <div class="stars">${starStr(st)}</div>
+        <div class="meta">${best != null ? `Best ${best} runs` : "Not played"}</div></a>`;
+    }).join("");
+    $app.innerHTML = `
+      <a href="#/" class="btn secondary small">← Home</a>
+      <h1 style="margin-top:14px">🏏 Times Tables Cricket</h1>
+      <p class="sub">Answer fast to hit 4s and 6s. A wrong answer is a wicket! Get 2 stars on a table to unlock the next one.</p>
+      <a class="tt-mix" href="#/tables/play/mix">
+        <div style="font-size:34px">⚡</div>
+        <div class="grow"><div class="title">Mixed innings</div>
+        <div class="meta">${TT_MIX_BALLS} balls from your tables. Tricky ones come back more often.${T.best.mix != null ? ` Best ${T.best.mix} runs.` : ""}</div></div>
+      </a>
+      <h2>Pick a table</h2>
+      <div class="tt-cards">${cards}</div>
+      <h2>Your tables grid</h2>
+      <p class="sub">${knownCount()} of 78 facts mastered. A square turns green when you answer it quickly on two different days.</p>
+      ${masteryGrid()}
+      <div class="tt-legend"><span><i class="tt-cell known"></i>Mastered</span><span><i class="tt-cell learning"></i>Learning</span><span><i class="tt-cell oops"></i>Needs practice</span><span><i class="tt-cell new"></i>Not tried</span></div>`;
+    $app.querySelectorAll(".tt-card.locked").forEach((b) => b.addEventListener("click", () =>
+      popup(`Get 2 stars on the <b>${b.dataset.prev}×</b> table to unlock this one.`)));
+  }
+
+  function viewTableLearn(n) {
+    n = +n;
+    if (!unlockedTables().includes(n)) { location.hash = "#/tables"; return; }
+    const rows = Array.from({ length: 12 }, (_, k) => k + 1).map((m) =>
+      `<button type="button" class="tt-row" data-m="${m}"><span>${n} × ${m} =</span><b class="ans">${n * m}</b></button>`).join("");
+    $app.innerHTML = `
+      <a href="#/tables" class="btn secondary small">← Tables</a>
+      <h1 style="margin-top:14px">The ${n}× table</h1>
+      <p class="sub">Read it through. Then tap <b>Cover up</b> and test yourself: tap a row to check.</p>
+      <div class="tt-skip">${Array.from({ length: 12 }, (_, k) => `<span>${n * (k + 1)}</span>`).join("")}</div>
+      <div class="tt-rows" id="rows">${rows}</div>
+      <div class="actions">
+        <button type="button" class="btn secondary" id="coverBtn">🙈 Cover up</button>
+        <div class="grow"></div>
+        <a class="btn" href="#/tables/play/${n}">🏏 Play innings</a>
+      </div>`;
+    const $rows = document.getElementById("rows");
+    const $cover = document.getElementById("coverBtn");
+    let covered = false;
+    $cover.addEventListener("click", () => {
+      covered = !covered;
+      $rows.classList.toggle("covered", covered);
+      $rows.querySelectorAll(".tt-row").forEach((r) => r.classList.remove("shown"));
+      $cover.textContent = covered ? "👀 Show all" : "🙈 Cover up";
+    });
+    $rows.addEventListener("click", (e) => {
+      const r = e.target.closest(".tt-row");
+      if (r && covered) r.classList.toggle("shown");
+    });
+  }
+
+  function mixBalls() {
+    const open = unlockedTables();
+    const facts = tt().facts;
+    const now = Date.now();
+    const pool = [];
+    const seen = new Set();
+    open.forEach((a) => {
+      for (let b = 1; b <= 12; b++) {
+        const k = factKey(a, b);
+        if (seen.has(k)) continue;
+        seen.add(k);
+        const f = facts[k];
+        // lower = sooner. Due or wrong facts first, then untried, then ones not due yet.
+        let p = !f || !f.seen ? 1 : f.due <= now ? 0 : 2 + (f.due - now) / 864e5;
+        if (f && f.box === 0 && f.seen) p -= 0.5;
+        if (a === 1 || b === 1) p += 1.5; // ones are too easy to fill an innings with
+        pool.push({ a, b, p: p + Math.random() * 0.8 });
+      }
+    });
+    pool.sort((x, y) => x.p - y.p);
+    return shuffle(pool.slice(0, TT_MIX_BALLS)).map(({ a, b }) => {
+      const [x, y] = Math.random() < 0.5 ? [a, b] : [b, a];
+      return makeBall(x, y, true);
+    });
+  }
+
+  function viewTablePlay(which) {
+    const isMix = which === "mix";
+    const n = +which;
+    if (!isMix && !unlockedTables().includes(n)) { location.hash = "#/tables"; return; }
+    const balls = isMix ? mixBalls()
+      : shuffle(Array.from({ length: TT_BALLS }, (_, k) => k + 1)).map((m) => makeBall(n, m, n !== 1));
+    const T = tt();
+    const log = []; // { ball, ok, runs, given }
+    let i = 0, runs = 0, wkts = 0, entry = "", t0 = 0, busy = false;
+
+    $app.innerHTML = `
+      <div class="quiz-head">
+        <a href="#/tables" class="icon-btn" aria-label="Back">←</a>
+        <div class="grow"><div style="font-weight:700">${isMix ? "Mixed innings" : `${n}× table innings`}</div>
+          <div class="progress"><div id="bar" style="width:0%"></div></div></div>
+        <div class="tt-score" id="score">0/0</div>
+      </div>
+      <div class="tt-play">
+        <div class="tt-over" id="over"></div>
+        <div class="tt-q" id="q"></div>
+        <div class="tt-entry" id="entry">&nbsp;</div>
+        <div class="tt-flash" id="flash" aria-live="polite"></div>
+        <div class="tt-pad" id="pad">
+          ${[1, 2, 3, 4, 5, 6, 7, 8, 9].map((d) => `<button type="button" data-d="${d}">${d}</button>`).join("")}
+          <button type="button" data-d="back" aria-label="Delete">⌫</button>
+          <button type="button" data-d="0">0</button>
+          <button type="button" data-d="ok" class="ok" aria-label="Check">✓</button>
+        </div>
+        <p class="muted tt-tip">⚡ Answer in 3 seconds for a SIX, 5 seconds for a FOUR.</p>
+      </div>`;
+    const $q = document.getElementById("q"), $entry = document.getElementById("entry"), $flash = document.getElementById("flash");
+    const $score = document.getElementById("score"), $bar = document.getElementById("bar"), $over = document.getElementById("over");
+    const $pad = document.getElementById("pad");
+
+    function overText(k) {
+      const o = Math.floor(k / 6), b = k % 6;
+      return `Over ${o + 1} · Ball ${b + 1}`;
+    }
+    function showBall() {
+      busy = false;
+      entry = "";
+      $entry.innerHTML = "&nbsp;";
+      $entry.className = "tt-entry";
+      $flash.innerHTML = "";
+      $q.innerHTML = ballText(balls[i]).q;
+      $over.textContent = overText(i);
+      $bar.style.width = (i / balls.length) * 100 + "%";
+      $pad.classList.remove("done");
+      t0 = performance.now();
+    }
+    function press(d) {
+      if (busy) return;
+      if (d === "back") entry = entry.slice(0, -1);
+      else if (d === "ok") { if (entry) submit(); return; }
+      else if (entry.length < 3) entry += d;
+      $entry.textContent = entry || " ";
+    }
+    function submit() {
+      busy = true;
+      const ball = balls[i];
+      const bt = ballText(ball);
+      const secs = (performance.now() - t0) / 1000;
+      const slack = ball.kind === "x" ? 0 : 2; // a little extra time for missing-number and division
+      const ok = +entry === bt.ans;
+      recordFact(ball.a, ball.b, ok, secs, slack);
+      let r = 0;
+      if (ok) { r = runsFor(secs, slack); runs += r; } else wkts++;
+      log.push({ ball, ok, runs: r, given: entry });
+      save();
+      $score.textContent = `${runs}/${wkts}`;
+      $pad.classList.add("done");
+      if (ok) {
+        const word = { 6: "SIX! 🚀", 4: "FOUR! 🏏", 2: "Two runs 🏃", 1: "One run 🏃" }[r];
+        $entry.className = "tt-entry right";
+        $flash.innerHTML = `<div class="tt-call good r${r}">${word}</div>`;
+        setTimeout(next, r >= 4 ? 900 : 700);
+      } else {
+        $entry.className = "tt-entry wrong";
+        $flash.innerHTML = `<div class="tt-call bad">OUT! ☝️</div>
+          <div class="tt-fix">${esc(bt.full)}</div>
+          <button type="button" class="btn" id="nextBall">Next ball →</button>`;
+        const nb = document.getElementById("nextBall");
+        nb.addEventListener("click", next);
+        setTimeout(() => nb.focus(), 50);
+      }
+    }
+    function next() {
+      if (!document.body.contains($q)) return; // left the page
+      i++;
+      i < balls.length ? showBall() : finish();
+    }
+    function onKey(e) {
+      if (!document.body.contains($q)) { document.removeEventListener("keydown", onKey); return; }
+      if (/^[0-9]$/.test(e.key)) press(e.key);
+      else if (e.key === "Backspace") press("back");
+      else if (e.key === "Enter") {
+        if (busy) { const nb = document.getElementById("nextBall"); if (nb) { e.preventDefault(); nb.click(); } }
+        else press("ok");
+      }
+    }
+    document.addEventListener("keydown", onKey);
+    $pad.addEventListener("click", (e) => {
+      const b = e.target.closest("button[data-d]");
+      if (b) press(b.dataset.d);
+    });
+
+    function finish() {
+      document.removeEventListener("keydown", onKey);
+      const key = isMix ? "mix" : String(n);
+      const right = log.filter((l) => l.ok).length;
+      const st = ttStars(right, log.length);
+      const before = unlockedTables();
+      const newBest = T.best[key] == null || runs > T.best[key];
+      if (newBest) T.best[key] = runs;
+      if (!isMix) T.stars[key] = Math.max(T.stars[key] || 0, st);
+      T.innings = (T.innings || []).concat({ key, runs, wkts, balls: log.length, t: Date.now() }).slice(-200);
+      save();
+      const unlocked = unlockedTables().filter((t) => !before.includes(t));
+      const card = log.map((l) => `<span class="tt-ball ${l.ok ? "r" + l.runs : "w"}">${l.ok ? l.runs : "W"}</span>`).join("");
+      const misses = log.filter((l) => !l.ok);
+      const fixes = misses.length
+        ? `<div class="panel" style="text-align:left"><h2 style="margin-top:0">Practise these</h2>
+            ${misses.map((l) => `<div class="tt-missed"><b>${esc(ballText(l.ball).full)}</b> <span class="muted">(you said ${esc(l.given)})</span></div>`).join("")}</div>`
+        : "";
+      $app.innerHTML = `<div class="results">
+        <div class="big-stars">${starStr(st)}</div>
+        <div class="score">${runs}/${wkts}</div>
+        <p>${right} of ${log.length} right${newBest && log.length ? " · 🏆 New best score!" : ""}</p>
+        <div class="tt-card-line">${card}</div>
+        ${unlocked.length ? `<p class="tt-unlock">🔓 You unlocked the <b>${unlocked.join("×, ")}×</b> table!</p>` : ""}
+        ${!isMix && st < 2 ? `<p class="muted">Get 2 stars (10 or more right) to unlock the next table.</p>` : ""}
+        ${fixes}
+        <div class="actions" style="justify-content:center">
+          <a class="btn secondary" href="#/tables/play/${key}" id="again">Bat again</a>
+          ${isMix ? "" : `<a class="btn secondary" href="#/tables/${n}">See the table</a>`}
+          <a class="btn" href="#/tables">All tables</a>
+        </div>
+      </div>`;
+      document.getElementById("again").addEventListener("click", (e) => { e.preventDefault(); route(); });
+    }
+
+    showBall();
+  }
+
   // ---------- about ----------
   function viewAbout() {
     $app.innerHTML = `
@@ -609,6 +942,10 @@
       <div class="panel"><h2 style="margin-top:0">Recent quizzes</h2>
         ${sess ? `<table><thead><tr><th>Day</th><th>Quiz</th><th>Score</th></tr></thead><tbody>${sess}</tbody></table>` : '<p class="muted">None yet.</p>'}
       </div>
+      <div class="panel"><h2 style="margin-top:0">Times tables</h2>
+        <p class="muted" style="margin-top:0">${knownCount()} of 78 facts mastered (answered quickly on two different days). Red squares need practice.</p>
+        ${masteryGrid(true)}
+      </div>
       <div class="panel"><h2 style="margin-top:0">Settings</h2>
         <div class="actions" style="margin-top:0">
           <button class="btn secondary small" id="exportBtn">Download progress (JSON)</button>
@@ -630,7 +967,7 @@
     });
     document.getElementById("resetBtn").addEventListener("click", () => {
       if (confirm("Delete all quiz results on this device? This can't be undone.")) {
-        state.attempts = []; state.sessions = []; save(); viewProgress();
+        state.attempts = []; state.sessions = []; state.tables = {}; save(); viewProgress();
       }
     });
   }

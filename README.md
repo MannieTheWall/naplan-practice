@@ -4,6 +4,7 @@ NAPLAN-style practice quizzes for Year 3: reading, spelling & grammar, and numer
 
 - Works offline after the first visit. Add it to the home screen: **Share → Add to Home Screen** on iPad, or **⋮ → Install app** on Android/Chrome.
 - Question types: multiple choice, tap-the-sentence (find the evidence in the text), put in order, typed answers, and spelling read aloud.
+- **Times Tables Cricket**: learn the 1× to 12× tables. Fast answers score 4s and 6s, wrong answers are wickets, tricky facts come back more often, and a 12×12 grid turns green as facts are mastered.
 - Tap a blue word in a reading passage to hear it and see what it means. "Show full stops" highlights where each sentence ends.
 - **Grown-ups** (top right, behind a times-tables question) shows accuracy by skill, recent quizzes, and lets you download or reset progress.
 - Progress is stored only on the device. No accounts, no tracking.
