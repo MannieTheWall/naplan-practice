@@ -1,6 +1,6 @@
 // Offline support. App shell: cache-first (bump VERSION when shell files change).
 // Quiz data: network-first, so new weekly sets show up straight away, with cache fallback offline.
-const VERSION = "qq-shell-v3";
+const VERSION = "qq-shell-v4";
 const DATA = "qq-data";
 const SHELL = [
   "./", "index.html", "styles.css", "app.js", "manifest.webmanifest",

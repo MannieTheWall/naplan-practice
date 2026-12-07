@@ -10,7 +10,7 @@ A tablet-friendly web app for practising Year 3 NAPLAN-style questions: reading,
 
 ## Layout
 ```
-index.html, styles.css, app.js   app shell (hash router: #/, #/strand/:s, #/quiz/:id, #/parent, #/progress)
+index.html, styles.css, app.js   app shell (hash router: #/, #/strand/:s, #/quiz/:id, #/tables, #/tables/:n, #/tables/play/:n|mix, #/parent, #/progress)
 sw.js                            offline cache (bump VERSION when shell files change)
 manifest.webmanifest, icons/     PWA install
 data/index.json                  GENERATED. Don't edit by hand
@@ -55,6 +55,12 @@ Skills (used for the parent progress page): `reading.literal|inference|vocab|seq
 - Gloss unfamiliar words in `glossary`. Keep sentences clear, and use full stops properly (the passage has a "show full stops" toggle).
 - Use broad, kid-friendly topics: sport, space, robots, animals, building, festivals from different cultures, family and school life. No copyrighted characters.
 - Each set should have 8–12 questions and a short explanation for every answer.
+
+## Times Tables (cricket)
+A separate practice area for the 1× to 12× tables, built into `app.js` (no data files). Each answer is a ball: fast right answers score 6 (≤3s) or 4 (≤5s), slower ones 2 or 1, and a wrong answer is a wicket that shows the correct fact. A table innings is 12 balls (each fact once); about 30% are missing-number (`7 × ? = 56`) or division (`56 ÷ 7`) with 2s extra time.
+- Ladder order is `TT_ORDER` (1, 2, 10, 5, 11, 3, 4, 9, 6, 8, 7, 12). The first 3 are open; 2 stars (10/12 right) on a table unlocks the next.
+- Spaced repetition: each fact (7×8 and 8×7 are one fact) has a Leitner box 0–5 in `state.tables.facts`. Fast right answers move it up (box 3+ needs two different days), wrong answers reset it to 0. "Mixed innings" (18 balls) picks due and wrong facts first.
+- The 12×12 grid shows each fact as mastered (box 3+), learning, needs practice or not tried. It's also on the Grown-ups page.
 
 ## Testing
 `python3 -m http.server 8000` and open http://localhost:8000. Check at tablet size (e.g. 820×1180 portrait, 1180×820 landscape).
