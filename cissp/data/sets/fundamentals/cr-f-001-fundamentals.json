@@ -1,0 +1,199 @@
+{
+  "id": "cr-f-001",
+  "strand": "fundamentals",
+  "title": "Crypto Fundamentals 1",
+  "topic": "Symmetric, asymmetric, hashing, modes",
+  "level": 1,
+  "added": "2026-12-09",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "crypto.symmetric",
+      "prompt": "Which algorithm uses a <b>single shared secret key</b> for both encryption and decryption?",
+      "options": [
+        "AES",
+        "RSA",
+        "SHA-256",
+        "ECDSA"
+      ],
+      "answer": 0,
+      "explain": "AES is symmetric. RSA is asymmetric, SHA-256 is a hash (no key) and ECDSA is a signature algorithm."
+    },
+    {
+      "id": "q2",
+      "type": "short",
+      "skill": "crypto.symmetric",
+      "prompt": "Ten users each need to communicate privately with every other user using <b>symmetric</b> keys. How many keys are needed?",
+      "accept": [
+        "45"
+      ],
+      "explain": "Symmetric keys needed = n(n − 1) / 2 = 10 × 9 / 2 = <b>45</b>. This scaling problem is a key weakness of symmetric-only systems."
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "skill": "crypto.asymmetric",
+      "prompt": "The same ten users switch to <b>asymmetric</b> cryptography. How many keys are needed in total?",
+      "accept": [
+        "20"
+      ],
+      "explain": "Each user needs one key pair (public + private): 2n = 2 × 10 = <b>20</b> keys."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "crypto.symmetric",
+      "prompt": "Which block cipher mode encrypts identical plaintext blocks into <b>identical ciphertext blocks</b>, leaking patterns?",
+      "options": [
+        "ECB",
+        "CBC",
+        "CTR",
+        "GCM"
+      ],
+      "answer": 0,
+      "explain": "<b>ECB</b> (Electronic Codebook) encrypts each block independently with no IV or chaining, so patterns in the plaintext show through. Avoid it for anything but a single block."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "crypto.symmetric",
+      "prompt": "Which mode provides <b>both</b> confidentiality and integrity (authenticated encryption)?",
+      "options": [
+        "ECB",
+        "CBC",
+        "CTR",
+        "GCM"
+      ],
+      "answer": 3,
+      "explain": "<b>GCM</b> (Galois/Counter Mode) is an AEAD mode: CTR-mode encryption plus an authentication tag. ECB, CBC and CTR alone give confidentiality only."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "crypto.hashing",
+      "prompt": "A hash function such as SHA-256 primarily supports which security goal?",
+      "options": [
+        "Confidentiality",
+        "Integrity",
+        "Availability",
+        "Authorisation"
+      ],
+      "answer": 1,
+      "explain": "A hash is a one-way fingerprint. Any change to the input changes the digest, so it supports <b>integrity</b>. It does not hide data."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "crypto.hashing",
+      "prompt": "How does an <b>HMAC</b> differ from a plain hash?",
+      "options": [
+        "It is reversible",
+        "It uses a shared secret key, so it also proves the message came from a key holder",
+        "It encrypts the message",
+        "It uses the sender's private key"
+      ],
+      "answer": 1,
+      "explain": "HMAC mixes a secret key into the hash. Only someone with the key can produce a valid tag, giving integrity <i>and</i> data origin authentication. Because both parties share the key, it does not give non-repudiation."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "crypto.asymmetric",
+      "prompt": "What is Diffie–Hellman primarily used for?",
+      "options": [
+        "Encrypting bulk data",
+        "Creating digital signatures",
+        "Agreeing on a shared secret key over an untrusted network",
+        "Hashing passwords"
+      ],
+      "answer": 2,
+      "explain": "Diffie–Hellman is a <b>key agreement</b> protocol. On its own it does not authenticate the parties, which is why it is vulnerable to man-in-the-middle attacks unless combined with signatures or certificates."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "crypto.asymmetric",
+      "prompt": "What is the main advantage of elliptic curve cryptography (ECC) over RSA?",
+      "options": [
+        "It needs no private key",
+        "Comparable strength with much shorter keys",
+        "It is a symmetric algorithm",
+        "It is immune to quantum computers"
+      ],
+      "answer": 1,
+      "explain": "A 256-bit ECC key gives roughly the strength of a 3072-bit RSA key. Shorter keys mean less computation, bandwidth and storage, which suits mobile and IoT devices. ECC is <i>not</i> quantum-safe."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "crypto.symmetric",
+      "prompt": "What is the <b>block size</b> of AES?",
+      "options": [
+        "64 bits",
+        "128 bits",
+        "192 bits",
+        "256 bits"
+      ],
+      "answer": 1,
+      "explain": "AES always uses a <b>128-bit block</b>. Its <i>key</i> can be 128, 192 or 256 bits. (DES and 3DES use 64-bit blocks.)",
+      "shuffle": false
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "crypto.symmetric",
+      "prompt": "In cipher design, what does <b>diffusion</b> mean?",
+      "options": [
+        "Hiding the relationship between the key and the ciphertext",
+        "Spreading the influence of each plaintext bit across many ciphertext bits",
+        "Compressing data before encryption",
+        "Distributing keys to many users"
+      ],
+      "answer": 1,
+      "explain": "Diffusion spreads plaintext statistics across the ciphertext (often via permutation). <b>Confusion</b> obscures the key–ciphertext relationship (often via substitution). Both come from Claude Shannon."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "crypto.services",
+      "prompt": "Kerckhoffs's principle states that a cryptosystem should be secure even if",
+      "options": [
+        "the key is published",
+        "everything about the system except the key is public",
+        "the algorithm is kept secret",
+        "the ciphertext is never transmitted"
+      ],
+      "answer": 1,
+      "explain": "Security should depend only on the secrecy of the <b>key</b>, not the algorithm. This is why open, peer-reviewed algorithms are preferred over secret ones."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "crypto.symmetric",
+      "prompt": "Which is <b>not</b> a requirement for a one-time pad to be unbreakable?",
+      "options": [
+        "The pad must be truly random",
+        "The pad must be at least as long as the message",
+        "The pad must be used only once",
+        "The pad must be generated by a public-key algorithm"
+      ],
+      "answer": 3,
+      "explain": "A one-time pad needs a truly random pad, at least as long as the message, used once and kept secret. It has nothing to do with public-key algorithms."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "crypto.services",
+      "prompt": "Which cryptographic service proves that a specific sender <b>cannot later deny</b> sending a message?",
+      "options": [
+        "Confidentiality",
+        "Integrity",
+        "Non-repudiation",
+        "Availability"
+      ],
+      "answer": 2,
+      "explain": "<b>Non-repudiation</b> comes from digital signatures made with a private key that only the sender holds."
+    }
+  ]
+}

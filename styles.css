@@ -291,3 +291,8 @@ th { color: var(--muted); font-weight: 600; }
   .tt-q { font-size: 42px; }
   .tt-cell { font-size: 10px; }
 }
+
+/* CISSP edition: navy brand, slightly smaller type for longer questions */
+body.ed-cissp { --brand: #22364f; --brand-soft: #e4eaf2; }
+body.ed-cissp .prompt { font-size: 20px; }
+body.ed-cissp .option { font-size: 18px; }

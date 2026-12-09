@@ -1,0 +1,180 @@
+{
+  "id": "y5-r-003",
+  "strand": "reading",
+  "title": "Every Child Should Learn to Swim",
+  "topic": "Persuasive text",
+  "level": 3,
+  "added": "2026-12-09",
+  "passage": {
+    "title": "Every Child Should Learn to Swim",
+    "type": "Persuasive text",
+    "paragraphs": [
+      [
+        "Australia is surrounded by water, yet many children finish primary school without being able to swim safely.",
+        "I believe every primary school should give students swimming lessons each year, at no cost to families."
+      ],
+      [
+        "Firstly, swimming is a life-saving skill.",
+        "Most Australians live close to the coast, and many families spend holidays at beaches, rivers and pools.",
+        "A child who can swim and float is far more likely to stay safe if they fall into water unexpectedly."
+      ],
+      [
+        "Secondly, private lessons can be expensive.",
+        "Some families simply cannot afford them, so their children miss out.",
+        "If lessons were part of school, every child would have the same chance to learn."
+      ],
+      [
+        "Some people argue that schools are already too busy and that parents should teach swimming instead.",
+        "However, many parents are not strong swimmers themselves, and trained instructors know how to teach safely."
+      ],
+      [
+        "Finally, swimming is fun and healthy.",
+        "It builds strength and confidence, and it is an activity people can enjoy for their whole lives."
+      ],
+      [
+        "Surely nothing is more important than keeping our children safe.",
+        "It is time for every school to make swimming lessons part of the year."
+      ]
+    ],
+    "glossary": {
+      "afford": "have enough money to pay for",
+      "instructors": "teachers who are trained to teach a skill",
+      "unexpectedly": "when it was not planned or expected",
+      "argue": "give reasons for what they believe"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "reading.purpose",
+      "prompt": "What is the writer mainly trying to do?",
+      "options": [
+        "Explain how to swim freestyle",
+        "Persuade readers that schools should give free swimming lessons",
+        "Tell a story about a day at the beach",
+        "Compare different swimming pools"
+      ],
+      "answer": 1,
+      "explain": "This is a persuasive text. The writer gives reasons why schools should offer free lessons."
+    },
+    {
+      "id": "q2",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that states the writer's <b>main opinion</b>.",
+      "answer": [
+        1
+      ],
+      "explain": "<i>I believe every primary school should give students swimming lessons</i> is the writer's main point. Persuasive texts often state it early."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "reading.language",
+      "prompt": "Why does the writer use the words <b>Firstly</b>, <b>Secondly</b> and <b>Finally</b>?",
+      "options": [
+        "To show the order events happened in time",
+        "To organise the arguments clearly for the reader",
+        "To give instructions for a swimming lesson",
+        "To show which argument is least important"
+      ],
+      "answer": 1,
+      "explain": "These connectives help the reader follow the writer's reasons one by one."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "What does the writer do in paragraph 4?",
+      "options": [
+        "Tells a funny story",
+        "Gives a fact about Australian beaches",
+        "Describes an opposing view and then argues against it",
+        "Agrees that parents should teach swimming"
+      ],
+      "answer": 2,
+      "explain": "The writer mentions what <i>some people argue</i>, then says <i>However</i> and explains why they disagree. This makes the argument stronger."
+    },
+    {
+      "id": "q5",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that shows <b>cost</b> stops some children from learning to swim.",
+      "answer": [
+        6
+      ],
+      "explain": "<i>Some families simply cannot afford them, so their children miss out.</i>"
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "reading.language",
+      "prompt": "<i>Surely nothing is more important than keeping our children safe.</i> Why does the writer include this sentence?",
+      "options": [
+        "To give a statistic",
+        "To appeal to the reader's feelings",
+        "To describe a swimming pool",
+        "To give the reader instructions"
+      ],
+      "answer": 1,
+      "explain": "This is <b>emotive language</b>. It makes the reader feel worried for children, so they are more likely to agree."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "reading.vocab",
+      "prompt": "In paragraph 2, <b>unexpectedly</b> means",
+      "options": [
+        "very slowly",
+        "without warning or planning",
+        "on purpose",
+        "while swimming"
+      ],
+      "answer": 1,
+      "explain": "<i>un-</i> means not, so <i>unexpectedly</i> means in a way that was <b>not expected</b>."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "reading.language",
+      "prompt": "Which of these is a <b>fact</b> rather than an opinion?",
+      "options": [
+        "Swimming is fun.",
+        "Most Australians live close to the coast.",
+        "Nothing is more important than keeping children safe.",
+        "Every school should make swimming lessons part of the year."
+      ],
+      "answer": 1,
+      "explain": "A fact can be checked and proven. Where most Australians live can be checked. The others are what the writer believes."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Which statement would the writer most likely agree with?",
+      "options": [
+        "Only good swimmers should have lessons",
+        "Whether a child learns to swim should not depend on their family's money",
+        "Swimming lessons are a waste of school time",
+        "Children should only swim in pools"
+      ],
+      "answer": 1,
+      "explain": "In paragraph 3 the writer says every child should have <i>the same chance to learn</i>, whatever their family can afford."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "reading.purpose",
+      "prompt": "Who is the writer most likely trying to convince?",
+      "options": [
+        "People who make decisions about what schools offer",
+        "Professional swimmers",
+        "Tourists visiting Australia",
+        "Fish and other sea animals"
+      ],
+      "answer": 0,
+      "explain": "The writer wants schools to change, so the target audience is people who can make that decision, such as principals and education leaders."
+    }
+  ]
+}

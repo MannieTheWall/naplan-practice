@@ -5,34 +5,18 @@
 (() => {
   "use strict";
 
-  const STORE_KEY = "quizquest.v1";
+  // Each edition (Year 3 at the root, Year 5 in year5/, CISSP in cissp/) loads its own
+  // edition.js before this file. It sets window.QQ_EDITION: strands, skills, wording and storage key.
+  const ED = window.QQ_EDITION;
+  if (!ED) throw new Error("edition.js missing");
+  const STORE_KEY = ED.storeKey;
   // Where "report a mistake" goes. Change this if the repo moves.
   const REPORT_URL = "https://github.com/MannieTheWall/naplan-practice/issues/new";
-  const STRANDS = {
-    reading: { label: "Reading", emoji: "📖", blurb: "Read a story or article, then find the clues." },
-    conventions: { label: "Spelling & Grammar", emoji: "✏️", blurb: "Spelling, punctuation and grammar." },
-    numeracy: { label: "Numbers & Maths", emoji: "🔢", blurb: "Number, measuring, shapes and problems." },
-  };
-  const SKILLS = {
-    "reading.literal": "Finding facts in the text",
-    "reading.inference": "Working out clues (inference)",
-    "reading.vocab": "Word meanings",
-    "reading.sequence": "Order of events",
-    "reading.purpose": "Author's purpose",
-    "reading.evidence": "Finding the clue sentence",
-    "conv.spelling": "Spelling",
-    "conv.punctuation": "Punctuation",
-    "conv.grammar": "Grammar",
-    "num.number": "Number & place value",
-    "num.operations": "Adding, subtracting, times, sharing",
-    "num.fractions": "Fractions",
-    "num.money": "Money",
-    "num.measure": "Measuring & time",
-    "num.geometry": "Shapes & position",
-    "num.patterns": "Patterns",
-    "num.data": "Graphs & chance",
-    "num.problem": "Word problems",
-  };
+  const STRANDS = ED.strands;
+  const SKILLS = ED.skills;
+  const HAS_TABLES = !!ED.tables;          // Times Tables Cricket on/off
+  const HAS_GATE = ED.gate !== false;      // times-tables question before the progress page
+  const CHEERS = ED.cheers || ["Good try! Every quiz makes your brain stronger. 💪", "Nice work! Keep practising. 👍", "Great job! 🎉", "Superstar! 🏆"];
   const skillLabel = (s) => SKILLS[s] || s;
 
   const $app = document.getElementById("app");
@@ -137,6 +121,7 @@
     $popup.hidden = true;
     const h = location.hash || "#/";
     if (!state.player && !/^#\/(parent|progress|about)/.test(h)) return viewWelcome();
+    if (!HAS_TABLES && h.startsWith("#/tables")) { location.hash = "#/"; return; }
     for (const [re, fn] of routes) {
       const m = h.match(re);
       if (m) {
@@ -155,7 +140,7 @@
       <div class="welcome">
         <div style="font-size:56px">👋</div>
         <h1>Welcome to Quiz Quest!</h1>
-        <p class="tagline">Year 3 NAPLAN-style practice</p>
+        <p class="tagline">${esc(ED.tagline)}</p>
         <p class="sub">What's your name?</p>
         <form id="nameForm">
           <input class="text-input" id="nameInput" autocomplete="off" autocapitalize="words" maxlength="24" placeholder="Type your name" required>
@@ -183,20 +168,20 @@
     const cards = Object.entries(STRANDS).map(([k, v]) => {
       const sets = idx.sets.filter((s) => s.strand === k);
       const done = sets.filter((s) => bestFor(s.id)).length;
-      return `<a class="strand-card ${k}" href="#/strand/${k}">
+      return `<a class="strand-card ${v.style || k}" href="#/strand/${k}">
         <div class="emoji">${v.emoji}</div>
         <h3>${esc(v.label)}</h3>
         <p>${esc(v.blurb)}</p>
         <p style="margin-top:8px"><b>${done}</b> of ${sets.length} quizzes done</p>
       </a>`;
-    }).join("") + `<a class="strand-card tables" href="#/tables">
+    }).join("") + (!HAS_TABLES ? "" : `<a class="strand-card tables" href="#/tables">
         <div class="emoji">🏏</div>
         <h3>Times Tables</h3>
         <p>Learn your tables from 1× to 12× with cricket.</p>
         <p style="margin-top:8px"><b>${knownCount()}</b> of 78 facts mastered</p>
-      </a>`;
+      </a>`);
     $app.innerHTML = `
-      <p class="tagline">Year 3 NAPLAN-style practice</p>
+      <p class="tagline">${esc(ED.tagline)}</p>
       <h1>Hi ${esc(name)}! 🌟</h1>
       <p class="sub">${today ? `You've done ${today} quiz${today > 1 ? "zes" : ""} today. Great work!` : "Pick something to practise today."}</p>
       <div class="strands">${cards}</div>`;
@@ -362,7 +347,7 @@
       $app.innerHTML = `<div class="results">
         <div class="big-stars">${starStr(st)}</div>
         <div class="score">${score} / ${qs.length}</div>
-        <p>${["Good try! Every quiz makes your brain stronger. 💪", "Nice work! Keep practising. 👍", "Great job! 🎉", "Superstar! 🏆"][st]}</p>
+        <p>${esc(CHEERS[st])}</p>
         <div class="skill-list">${Object.entries(bySkill).map(([k, v]) =>
           `<div class="skill-item"><span>${esc(skillLabel(k))}</span><b>${v.ok}/${v.n}</b></div>`).join("")}</div>
         <div class="actions" style="justify-content:center">
@@ -864,24 +849,29 @@
 
   // ---------- about ----------
   function viewAbout() {
+    const others = (ED.editions || []).map((e) =>
+      `<li><a href="${esc(e.href)}">${esc(e.label)}</a>${e.note ? ` <span class="muted">· ${esc(e.note)}</span>` : ""}</li>`).join("");
     $app.innerHTML = `
       <a href="#/" class="btn secondary small">← Home</a>
       <h1 style="margin-top:14px">About Quiz Quest</h1>
-      <p class="sub">Free practice quizzes in the style of the Year 3 NAPLAN tests: reading, spelling &amp; grammar, and numbers &amp; maths.</p>
+      <p class="sub">${ED.about.intro}</p>
       <div class="panel"><h2 style="margin-top:0">🔒 Privacy</h2>
         <ul class="about-list">
           <li>No accounts, no ads and no tracking.</li>
           <li>Your name and quiz results are saved only in this browser on this device. They are never sent anywhere.</li>
-          <li>Clearing your browser data removes them. Grown-ups can download a copy from the Grown-ups page.</li>
+          <li>Clearing your browser data removes them. You can download a copy from the ${esc(ED.progressLabel)} page.</li>
         </ul>
       </div>
       <div class="panel"><h2 style="margin-top:0">📝 About the questions</h2>
         <ul class="about-list">
           <li>Questions are written with the help of AI and checked before they are published. New quizzes are added regularly.</li>
-          <li>This is unofficial practice material. It is not NAPLAN, and it is not affiliated with or endorsed by ACARA.</li>
-          <li>For official NAPLAN information, visit <a href="https://www.nap.edu.au" target="_blank" rel="noopener noreferrer">nap.edu.au</a>.</li>
+          ${ED.about.notes.map((n) => `<li>${n}</li>`).join("")}
         </ul>
       </div>
+      ${others ? `<div class="panel"><h2 style="margin-top:0">📚 Other editions</h2>
+        <ul class="about-list">${others}</ul>
+        <p class="muted" style="font-size:14px">Each edition keeps its own progress on this device.</p>
+      </div>` : ""}
       <div class="panel"><h2 style="margin-top:0">🐞 Found a mistake?</h2>
         <p style="margin-top:0">Wrong answer, typo or something confusing? Tell us so it can be fixed.</p>
         <a class="btn secondary small" href="${REPORT_URL}" target="_blank" rel="noopener noreferrer">Report a mistake</a>
@@ -891,7 +881,7 @@
 
   // ---------- parent area ----------
   function viewParentGate() {
-    if (parentUnlocked) { location.hash = "#/progress"; return; }
+    if (parentUnlocked || !HAS_GATE) { parentUnlocked = true; location.hash = "#/progress"; return; }
     const a = 6 + Math.floor(Math.random() * 7), b = 12 + Math.floor(Math.random() * 8);
     $app.innerHTML = `<div class="welcome">
       <h1>Grown-ups only</h1>
@@ -942,10 +932,10 @@
       <div class="panel"><h2 style="margin-top:0">Recent quizzes</h2>
         ${sess ? `<table><thead><tr><th>Day</th><th>Quiz</th><th>Score</th></tr></thead><tbody>${sess}</tbody></table>` : '<p class="muted">None yet.</p>'}
       </div>
-      <div class="panel"><h2 style="margin-top:0">Times tables</h2>
+      ${!HAS_TABLES ? "" : `<div class="panel"><h2 style="margin-top:0">Times tables</h2>
         <p class="muted" style="margin-top:0">${knownCount()} of 78 facts mastered (answered quickly on two different days). Red squares need practice.</p>
         ${masteryGrid(true)}
-      </div>
+      </div>`}
       <div class="panel"><h2 style="margin-top:0">Settings</h2>
         <div class="actions" style="margin-top:0">
           <button class="btn secondary small" id="exportBtn">Download progress (JSON)</button>
@@ -958,7 +948,7 @@
       const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
       const a = document.createElement("a");
       a.href = URL.createObjectURL(blob);
-      a.download = `quizquest-progress-${new Date().toISOString().slice(0, 10)}.json`;
+      a.download = `quizquest-${ED.id}-progress-${new Date().toISOString().slice(0, 10)}.json`;
       a.click();
     });
     document.getElementById("renameBtn").addEventListener("click", () => {

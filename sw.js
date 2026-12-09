@@ -1,9 +1,10 @@
-// Offline support. App shell: cache-first (bump VERSION when shell files change).
-// Quiz data: network-first, so new weekly sets show up straight away, with cache fallback offline.
-const VERSION = "qq-shell-v4";
-const DATA = "qq-data";
+// Offline support for the Year 3 (root) edition. App shell: cache-first (bump VERSION when shell files change,
+// including the shared ../app.js and ../styles.css). Quiz data: network-first, with cache fallback offline.
+const PREFIX = "qq";
+const VERSION = PREFIX + "-shell-v5";
+const DATA = PREFIX + "-data";
 const SHELL = [
-  "./", "index.html", "styles.css", "app.js", "manifest.webmanifest",
+  "./", "index.html", "edition.js", "styles.css", "app.js", "manifest.webmanifest",
   "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
 ];
 
@@ -12,9 +13,10 @@ self.addEventListener("install", (e) => {
 });
 
 self.addEventListener("activate", (e) => {
+  // Only clear this edition's old shell caches; other editions on the same site keep theirs.
   e.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== VERSION && k !== DATA).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith(PREFIX + "-shell-") && k !== VERSION).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });

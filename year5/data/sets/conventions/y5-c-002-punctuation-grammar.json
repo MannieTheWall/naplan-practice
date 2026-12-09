@@ -1,0 +1,189 @@
+{
+  "id": "y5-c-002",
+  "strand": "conventions",
+  "title": "Punctuation & Grammar Power-Up",
+  "topic": "Apostrophes, speech, clauses",
+  "level": 2,
+  "added": "2026-12-09",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "The uniforms belong to the whole team. Which word goes in the gap?",
+      "options": [
+        "player's",
+        "players'",
+        "players's",
+        "players"
+      ],
+      "answer": 1,
+      "explain": "Many players own the uniforms. For a plural ending in s, put the apostrophe <b>after</b> the s: players<b>'</b>.",
+      "stem": "The ___ uniforms were washed after the match."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence is punctuated correctly?",
+      "options": [
+        "“Pass me the ball, called Mia.”",
+        "“Pass me the ball,” called Mia.",
+        "“Pass me the ball”, called Mia",
+        "Pass me the ball, “called Mia.”"
+      ],
+      "answer": 1,
+      "explain": "Only the spoken words go inside the speech marks, and the comma goes inside too: <b>“Pass me the ball,” called Mia.</b>"
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses commas correctly?",
+      "options": [
+        "After the storm we collected, branches leaves and rubbish.",
+        "After the storm, we collected branches, leaves and rubbish.",
+        "After, the storm we collected branches leaves, and rubbish.",
+        "After the storm we, collected branches leaves and, rubbish."
+      ],
+      "answer": 1,
+      "explain": "A comma follows an opening phrase (<i>After the storm,</i>) and separates items in a list."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word goes in the gap?",
+      "options": [
+        "Although",
+        "Because",
+        "So",
+        "Unless"
+      ],
+      "answer": 0,
+      "explain": "<b>Although</b> joins two ideas that contrast: it was raining, yet the match went on.",
+      "stem": "___ it was raining heavily, the match continued."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word in this sentence is an <b>adverb</b>?",
+      "options": [
+        "tired",
+        "runner",
+        "slowly",
+        "line"
+      ],
+      "answer": 2,
+      "explain": "An adverb tells <i>how</i> something is done. The runner crossed the line <b>slowly</b>.",
+      "stem": "The tired runner slowly crossed the finish line.",
+      "shuffle": false
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word in this sentence is a <b>pronoun</b>?",
+      "options": [
+        "lunch",
+        "showed",
+        "us",
+        "model"
+      ],
+      "answer": 2,
+      "explain": "A pronoun takes the place of a noun. <b>us</b> stands for the people Sam and Leo showed.",
+      "stem": "After lunch, Sam and Leo showed us a model volcano.",
+      "shuffle": false
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which words correctly complete the sentence?",
+      "options": [
+        "had started",
+        "has started",
+        "starts",
+        "will start"
+      ],
+      "answer": 0,
+      "explain": "The movie started <i>before</i> we arrived, both in the past, so we use <b>had started</b>.",
+      "stem": "By the time we arrived, the movie ___."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which word goes in the gap?",
+      "options": [
+        "its",
+        "it's",
+        "its'",
+        "it is"
+      ],
+      "answer": 0,
+      "explain": "<b>its</b> (no apostrophe) shows belonging. <i>it's</i> always means <i>it is</i> or <i>it has</i>.",
+      "stem": "The baby koala held tightly onto ___ mother's back."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "What is the correct contraction of <b>should not</b>?",
+      "options": [
+        "should'nt",
+        "shouldn't",
+        "shoudn't",
+        "shouldnt'"
+      ],
+      "answer": 1,
+      "explain": "The apostrophe replaces the missing letter <b>o</b> in <i>not</i>: should<b>n't</b>."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word in this sentence is a <b>verb</b>?",
+      "options": [
+        "excited",
+        "crowd",
+        "cheered",
+        "team"
+      ],
+      "answer": 2,
+      "explain": "A verb is a doing word. The crowd <b>cheered</b>.",
+      "stem": "The excited crowd cheered loudly for the home team.",
+      "shuffle": false
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which shows the correct punctuation?",
+      "options": [
+        "The bus was late, we missed the start of the concert.",
+        "The bus was late. We missed the start of the concert.",
+        "The bus was late we missed the start of the concert.",
+        "The bus. Was late we missed the start of the concert."
+      ],
+      "answer": 1,
+      "explain": "These are two complete ideas, so they need a full stop between them (or a joining word like <i>so</i>). A comma alone is not enough."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word goes in the gap?",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "answer": 0,
+      "explain": "<i>Neither</i> means <i>not one</i>, so it is singular: Neither of the boys <b>has</b> finished.",
+      "stem": "Neither of the boys ___ finished the project yet."
+    }
+  ]
+}

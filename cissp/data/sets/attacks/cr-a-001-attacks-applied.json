@@ -1,0 +1,189 @@
+{
+  "id": "cr-a-001",
+  "strand": "attacks",
+  "title": "Attacks & Applied Crypto 1",
+  "topic": "Cryptanalysis, TLS, IPsec, quantum",
+  "level": 2,
+  "added": "2026-12-09",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "crypto.attacks",
+      "prompt": "An attacker can submit plaintexts of their choice and see the resulting ciphertexts. What type of attack is this?",
+      "options": [
+        "Ciphertext-only",
+        "Known-plaintext",
+        "Chosen-plaintext",
+        "Brute force"
+      ],
+      "answer": 2,
+      "explain": "In a <b>chosen-plaintext</b> attack the attacker picks the inputs. In known-plaintext they have some plaintext–ciphertext pairs but did not choose them."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "crypto.attacks",
+      "prompt": "A <b>birthday attack</b> is used to find",
+      "options": [
+        "The private key of a CA",
+        "Two different inputs that produce the same hash",
+        "A user's date of birth",
+        "The IV of a block cipher"
+      ],
+      "answer": 1,
+      "explain": "The birthday paradox makes <b>collisions</b> far easier to find than you would expect: about 2<sup>n/2</sup> attempts for an n-bit hash."
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "skill": "crypto.attacks",
+      "prompt": "For a 128-bit hash, a birthday attack needs roughly 2 to the power of what number of attempts?",
+      "accept": [
+        "64"
+      ],
+      "explain": "Birthday effort ≈ 2<sup>n/2</sup> = 2<sup>128/2</sup> = <b>2<sup>64</sup></b>. That is why 128-bit hashes are no longer considered collision-resistant enough.",
+      "prefix": "2^"
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "crypto.attacks",
+      "prompt": "Why did Double DES (2DES) never become a standard?",
+      "options": [
+        "It was patented",
+        "A meet-in-the-middle attack makes it barely stronger than single DES",
+        "It was too slow for hardware",
+        "It used a 32-bit key"
+      ],
+      "answer": 1,
+      "explain": "A <b>meet-in-the-middle</b> attack trades memory for time, reducing 2DES's effective strength to about 2<sup>57</sup>. That is why 3DES was used instead."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "crypto.attacks",
+      "prompt": "Measuring a smart card's <b>power consumption</b> while it encrypts in order to recover the key is an example of",
+      "options": [
+        "A side-channel attack",
+        "A rainbow table attack",
+        "A replay attack",
+        "Social engineering"
+      ],
+      "answer": 0,
+      "explain": "<b>Side-channel</b> attacks target the implementation (timing, power, electromagnetic emissions, sound), not the mathematics of the algorithm."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "crypto.hashing",
+      "prompt": "What is the best defence against <b>rainbow table</b> attacks on stored password hashes?",
+      "options": [
+        "Encrypting the hashes with AES",
+        "Adding a unique random salt to each password before hashing",
+        "Using MD5 instead of SHA-1",
+        "Making passwords expire every 30 days"
+      ],
+      "answer": 1,
+      "explain": "A unique <b>salt</b> means precomputed tables are useless; an attacker would need a new table for every salt. Pair it with a slow algorithm (bcrypt, scrypt, Argon2, PBKDF2)."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "crypto.attacks",
+      "prompt": "Which control best defends against <b>replay attacks</b>?",
+      "options": [
+        "Longer keys",
+        "Timestamps, sequence numbers or nonces",
+        "Stronger hashing algorithms",
+        "Disk encryption"
+      ],
+      "answer": 1,
+      "explain": "A replayed message is valid but old. <b>Nonces, timestamps and sequence numbers</b> let the receiver reject messages it has already seen."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "crypto.applied",
+      "prompt": "Why does TLS use <b>symmetric</b> encryption for the bulk of session data?",
+      "options": [
+        "Symmetric algorithms are much faster than asymmetric ones",
+        "Asymmetric keys cannot be exchanged over a network",
+        "Symmetric encryption provides non-repudiation",
+        "It is required by X.509"
+      ],
+      "answer": 0,
+      "explain": "TLS is a hybrid: asymmetric crypto authenticates the server and agrees a session key, then fast <b>symmetric</b> ciphers (such as AES-GCM) protect the data."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "crypto.applied",
+      "prompt": "Which IPsec protocol provides <b>confidentiality</b>?",
+      "options": [
+        "AH",
+        "ESP",
+        "IKE",
+        "ISAKMP"
+      ],
+      "answer": 1,
+      "explain": "<b>ESP</b> (Encapsulating Security Payload) encrypts the payload and can also authenticate it. AH provides integrity and authentication only, with no encryption. IKE negotiates the keys."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "crypto.applied",
+      "prompt": "Which IPsec mode encrypts the <b>entire original IP packet</b> and adds a new header, as in a site-to-site VPN?",
+      "options": [
+        "Transport mode",
+        "Tunnel mode",
+        "Main mode",
+        "Aggressive mode"
+      ],
+      "answer": 1,
+      "explain": "<b>Tunnel mode</b> wraps the whole original packet. Transport mode protects only the payload and is used host-to-host. Main and aggressive modes are IKE phase 1 exchanges."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "crypto.applied",
+      "prompt": "What does <b>perfect forward secrecy</b> (PFS) protect against?",
+      "options": [
+        "A stolen long-term private key being used to decrypt previously recorded sessions",
+        "Brute-force attacks on passwords",
+        "Denial-of-service attacks",
+        "Certificate expiry"
+      ],
+      "answer": 0,
+      "explain": "With ephemeral key exchange (DHE or ECDHE) each session key is thrown away, so a later compromise of the server's long-term key does not expose past traffic. TLS 1.3 requires it."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "crypto.quantum",
+      "prompt": "Which is <b>most</b> threatened by a large, cryptographically relevant quantum computer?",
+      "options": [
+        "AES-256",
+        "SHA-384",
+        "RSA-2048",
+        "HMAC-SHA-256"
+      ],
+      "answer": 2,
+      "explain": "Shor's algorithm breaks <b>RSA</b> and ECC. Grover's algorithm only roughly halves the effective strength of symmetric keys and hashes, so AES-256 remains strong."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "crypto.applied",
+      "prompt": "Full-disk encryption on laptops mainly protects against",
+      "options": [
+        "Malware running while the user is logged in",
+        "Data exposure if the laptop is lost or stolen while powered off",
+        "Phishing emails",
+        "Weak Wi-Fi passwords"
+      ],
+      "answer": 1,
+      "explain": "Disk encryption protects <b>data at rest</b>. Once the user has unlocked the device, malware running as the user can still read files."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "generated": "2026-12-09",
+  "sets": [
+    {
+      "id": "cr-f-001",
+      "strand": "fundamentals",
+      "title": "Crypto Fundamentals 1",
+      "level": 1,
+      "topic": "Symmetric, asymmetric, hashing, modes",
+      "added": "2026-12-09",
+      "count": 14,
+      "file": "sets/fundamentals/cr-f-001-fundamentals.json"
+    },
+    {
+      "id": "cr-p-001",
+      "strand": "pki",
+      "title": "PKI & Key Management 1",
+      "level": 2,
+      "topic": "Signatures, certificates, key lifecycle",
+      "added": "2026-12-09",
+      "count": 13,
+      "file": "sets/pki/cr-p-001-pki-keys.json"
+    },
+    {
+      "id": "cr-a-001",
+      "strand": "attacks",
+      "title": "Attacks & Applied Crypto 1",
+      "level": 2,
+      "topic": "Cryptanalysis, TLS, IPsec, quantum",
+      "added": "2026-12-09",
+      "count": 13,
+      "file": "sets/attacks/cr-a-001-attacks-applied.json"
+    },
+    {
+      "id": "cr-s-001",
+      "strand": "scenarios",
+      "title": "Exam-Style Scenarios 1",
+      "level": 3,
+      "topic": "Best-answer questions",
+      "added": "2026-12-09",
+      "count": 10,
+      "file": "sets/scenarios/cr-s-001-scenarios.json"
+    }
+  ]
+}
