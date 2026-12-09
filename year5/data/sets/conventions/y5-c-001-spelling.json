@@ -1,0 +1,141 @@
+{
+  "id": "y5-c-001",
+  "strand": "conventions",
+  "title": "Spelling Challenge 1",
+  "topic": "Tricky Year 5 words",
+  "level": 1,
+  "added": "2026-12-09",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "separate",
+      "sentence": "Please separate the recycling from the rubbish.",
+      "explain": "There is <b>a rat</b> in sep<b>a</b>r<b>a</b>te."
+    },
+    {
+      "id": "q2",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "necessary",
+      "sentence": "It is necessary to wear a helmet when you ride a bike.",
+      "explain": "One <b>c</b>ollar, two <b>s</b>leeves: ne<b>c</b>e<b>ss</b>ary."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "believe",
+      "sentence": "I believe our team can win the final.",
+      "explain": "Never <b>believe</b> a <b>lie</b>: the <b>ie</b> comes before the v."
+    },
+    {
+      "id": "q4",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "favourite",
+      "sentence": "Science is my favourite subject.",
+      "explain": "In Australian English it is fav<b>ou</b>rite, with <b>ou</b>."
+    },
+    {
+      "id": "q5",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "neighbour",
+      "sentence": "Our neighbour has a very friendly dog.",
+      "explain": "n<b>eigh</b>bour, like a horse saying <i>neigh</i>, and <b>our</b> at the end."
+    },
+    {
+      "id": "q6",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "temperature",
+      "sentence": "The temperature dropped quickly overnight.",
+      "explain": "Say it slowly: tem-<b>per</b>-a-ture. Don't forget the <b>a</b>."
+    },
+    {
+      "id": "q7",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "disappear",
+      "sentence": "The sun will disappear behind the clouds.",
+      "explain": "<b>dis</b> + <b>appear</b>: one s, two p's."
+    },
+    {
+      "id": "q8",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "immediately",
+      "sentence": "Come inside immediately, the storm is starting.",
+      "explain": "<b>imm</b>ediate + <b>ly</b>: double m, and keep the e before ly."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "conv.spelling",
+      "prompt": "Which word is spelt <b>incorrectly</b>?",
+      "options": [
+        "scientist",
+        "important",
+        "discovary",
+        "laboratory"
+      ],
+      "answer": 2,
+      "explain": "The correct spelling is <b>discovery</b>: dis-cov-<b>er</b>-y.",
+      "stem": "The scientist made an important discovary in the laboratory.",
+      "shuffle": false
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.spelling",
+      "prompt": "Which word correctly completes the sentence?",
+      "options": [
+        "there",
+        "their",
+        "they're",
+        "thier"
+      ],
+      "answer": 1,
+      "explain": "<b>their</b> shows that something belongs to them: their bags.",
+      "stem": "The players left ___ bags in the change room."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "conv.spelling",
+      "prompt": "What is the correct plural of <b>library</b>?",
+      "options": [
+        "librarys",
+        "libraries",
+        "libraryes",
+        "librarie"
+      ],
+      "answer": 1,
+      "explain": "When a word ends in a consonant + y, change the y to i and add es: librar<b>ies</b>."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "conv.spelling",
+      "prompt": "Which word is spelt correctly?",
+      "options": [
+        "begining",
+        "beggining",
+        "beginning",
+        "beginnning"
+      ],
+      "answer": 2,
+      "explain": "be-<b>gin</b>-<b>ning</b>: double the n before adding <i>-ing</i>."
+    }
+  ]
+}

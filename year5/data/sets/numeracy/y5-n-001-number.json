@@ -1,0 +1,160 @@
+{
+  "id": "y5-n-001",
+  "strand": "numeracy",
+  "title": "Number Power 5",
+  "topic": "Number, fractions and decimals",
+  "level": 1,
+  "added": "2026-12-09",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "short",
+      "skill": "num.operations",
+      "prompt": "3456 + 2789 = ?",
+      "accept": [
+        "6245"
+      ],
+      "explain": "6 + 9 = 15 (carry 1), 5 + 8 + 1 = 14 (carry 1), 4 + 7 + 1 = 12 (carry 1), 3 + 2 + 1 = 6. Answer <b>6245</b>."
+    },
+    {
+      "id": "q2",
+      "type": "short",
+      "skill": "num.operations",
+      "prompt": "503 − 268 = ?",
+      "accept": [
+        "235"
+      ],
+      "explain": "Count up: 268 + 32 = 300, 300 + 203 = 503. 32 + 203 = <b>235</b>."
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "skill": "num.operations",
+      "prompt": "24 × 6 = ?",
+      "accept": [
+        "144"
+      ],
+      "explain": "20 × 6 = 120 and 4 × 6 = 24. 120 + 24 = <b>144</b>."
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "skill": "num.operations",
+      "prompt": "156 ÷ 4 = ?",
+      "accept": [
+        "39"
+      ],
+      "explain": "4 × 40 = 160, which is 4 too many, so 156 ÷ 4 = 40 − 1 = <b>39</b>."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "num.number",
+      "prompt": "What is the value of the <b>7</b> in 47,382?",
+      "options": [
+        "7",
+        "700",
+        "7000",
+        "70,000"
+      ],
+      "answer": 2,
+      "explain": "The 7 is in the thousands place, so it is worth <b>7000</b>."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "num.decimals",
+      "prompt": "Which number is the <b>largest</b>?",
+      "options": [
+        "0.65",
+        "0.7",
+        "0.09",
+        "0.507"
+      ],
+      "answer": 1,
+      "explain": "Compare the tenths first: 0.<b>7</b> has 7 tenths, the most. (0.7 = 0.700, which is bigger than 0.650 and 0.507.)"
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "num.fractions",
+      "prompt": "Which fraction is equal to <b>3/4</b>?",
+      "options": [
+        "6/8",
+        "3/8",
+        "4/6",
+        "9/16"
+      ],
+      "answer": 0,
+      "explain": "Multiply the top and bottom by 2: 3/4 = <b>6/8</b>."
+    },
+    {
+      "id": "q8",
+      "type": "short",
+      "skill": "num.fractions",
+      "prompt": "What is 1/4 of 36?",
+      "accept": [
+        "9"
+      ],
+      "explain": "Share 36 into 4 equal groups: 36 ÷ 4 = <b>9</b>."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "num.number",
+      "prompt": "What is 6849 rounded to the nearest hundred?",
+      "options": [
+        "6800",
+        "6850",
+        "6900",
+        "7000"
+      ],
+      "answer": 0,
+      "explain": "Look at the tens digit: 4 is less than 5, so round down to <b>6800</b>."
+    },
+    {
+      "id": "q10",
+      "type": "short",
+      "skill": "num.money",
+      "prompt": "Movie tickets cost $12.50 each. How much do 4 tickets cost?",
+      "accept": [
+        "50",
+        "50.00"
+      ],
+      "explain": "$12.50 × 4 = $50.00 (two tickets are $25, four are <b>$50</b>).",
+      "prefix": "$"
+    },
+    {
+      "id": "q11",
+      "type": "short",
+      "skill": "num.patterns",
+      "prompt": "What number comes next?",
+      "accept": [
+        "19"
+      ],
+      "explain": "The pattern adds 4 each time: 15 + 4 = <b>19</b>.",
+      "stem": "3, 7, 11, 15, ___"
+    },
+    {
+      "id": "q12",
+      "type": "short",
+      "skill": "num.algebra",
+      "prompt": "What number makes this true?",
+      "accept": [
+        "9"
+      ],
+      "explain": "Think of the 8 times table: 9 × 8 = 72, so the missing number is <b>9</b>.",
+      "stem": "___ × 8 = 72"
+    },
+    {
+      "id": "q13",
+      "type": "short",
+      "skill": "num.problem",
+      "prompt": "28 students are going on an excursion. Each car can take 4 students. How many cars are needed?",
+      "accept": [
+        "7"
+      ],
+      "explain": "28 ÷ 4 = <b>7</b> cars."
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "cr-p-001",
+  "strand": "pki",
+  "title": "PKI & Key Management 1",
+  "topic": "Signatures, certificates, key lifecycle",
+  "level": 2,
+  "added": "2026-12-09",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "crypto.signatures",
+      "prompt": "When Alice digitally signs a document, what does she encrypt (sign) the document's hash with?",
+      "options": [
+        "Her own private key",
+        "Her own public key",
+        "Bob's public key",
+        "A shared session key"
+      ],
+      "answer": 0,
+      "explain": "A signature is created with the signer's <b>private key</b>, so only she could have made it."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "crypto.signatures",
+      "prompt": "Bob wants to verify Alice's signature. Which key does he use?",
+      "options": [
+        "Alice's private key",
+        "Alice's public key",
+        "Bob's private key",
+        "Bob's public key"
+      ],
+      "answer": 1,
+      "explain": "Anyone can verify with the signer's <b>public key</b>, ideally obtained from a certificate issued by a trusted CA."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "crypto.signatures",
+      "prompt": "Which service does a digital signature <b>not</b> provide on its own?",
+      "options": [
+        "Integrity",
+        "Authentication of the sender",
+        "Non-repudiation",
+        "Confidentiality"
+      ],
+      "answer": 3,
+      "explain": "Signing does not hide the content. For <b>confidentiality</b> the message must also be encrypted, for example with the recipient's public key or a session key."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "crypto.asymmetric",
+      "prompt": "Alice wants to send Bob a message that <b>only Bob</b> can read. Which key does she encrypt it with?",
+      "options": [
+        "Alice's private key",
+        "Alice's public key",
+        "Bob's public key",
+        "Bob's private key"
+      ],
+      "answer": 2,
+      "explain": "Encrypt with the <b>recipient's public key</b>. Only Bob's private key can decrypt it."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "crypto.pki",
+      "prompt": "What is the main purpose of an X.509 digital certificate?",
+      "options": [
+        "To encrypt the user's hard drive",
+        "To bind a subject's identity to a public key, vouched for by a CA",
+        "To store the user's private key",
+        "To replace passwords"
+      ],
+      "answer": 1,
+      "explain": "A certificate is a CA-signed statement that <i>this public key belongs to this subject</i>. It never contains the private key."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "crypto.pki",
+      "prompt": "Which protocol lets a client check the revocation status of a <b>single certificate in real time</b>?",
+      "options": [
+        "CRL",
+        "OCSP",
+        "LDAP",
+        "SCEP"
+      ],
+      "answer": 1,
+      "explain": "<b>OCSP</b> (Online Certificate Status Protocol) answers for one certificate on request. A CRL is a periodically published list the client must download. OCSP stapling lets the server supply the response."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "crypto.pki",
+      "prompt": "Why is a root CA often kept <b>offline</b>?",
+      "options": [
+        "To save electricity",
+        "Because root certificates expire quickly",
+        "To protect its private key, since a compromise would undermine every certificate beneath it",
+        "Because browsers cannot reach it online"
+      ],
+      "answer": 2,
+      "explain": "The root is the trust anchor. Keeping it offline and using intermediate CAs for day-to-day issuing limits exposure of the most valuable key."
+    },
+    {
+      "id": "q8",
+      "type": "order",
+      "skill": "crypto.keymgmt",
+      "prompt": "Put these key lifecycle stages in order.",
+      "items": [
+        "Generate",
+        "Distribute securely",
+        "Use to protect data",
+        "Retire at the end of its cryptoperiod",
+        "Destroy securely"
+      ],
+      "explain": "Keys are generated (with a good random source), distributed and stored securely, used, then retired and finally destroyed. Rotation starts a new key's lifecycle."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "crypto.keymgmt",
+      "prompt": "What is a <b>cryptoperiod</b>?",
+      "options": [
+        "The time it takes to encrypt a file",
+        "The time span during which a specific key is authorised for use",
+        "The length of a session",
+        "The time an attacker needs to break a key"
+      ],
+      "answer": 1,
+      "explain": "A cryptoperiod limits how much data one key protects and how long it is exposed. When it ends, the key is rotated."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "crypto.keymgmt",
+      "prompt": "A master key can only be rebuilt when <b>3 of 5</b> custodians are present. What control is this?",
+      "options": [
+        "Key escrow",
+        "M of N control",
+        "Key stretching",
+        "Job rotation"
+      ],
+      "answer": 1,
+      "explain": "<b>M of N control</b> (a form of split knowledge) means no single person can recover the key alone."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "crypto.keymgmt",
+      "prompt": "What is <b>key escrow</b>?",
+      "options": [
+        "Deleting keys at the end of their life",
+        "A trusted third party holding copies of keys for recovery or authorised access",
+        "Using longer keys over time",
+        "Hashing keys before storage"
+      ],
+      "answer": 1,
+      "explain": "Escrow keeps a copy of keys with a trusted party so data can be recovered. It must be tightly controlled because the escrowed copies are a target."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "crypto.keymgmt",
+      "prompt": "What does a <b>hardware security module (HSM)</b> provide?",
+      "options": [
+        "Faster internet access",
+        "Tamper-resistant hardware for generating, storing and using keys",
+        "Backup storage for log files",
+        "A firewall for the PKI"
+      ],
+      "answer": 1,
+      "explain": "An HSM performs crypto operations inside hardened hardware, so private keys need never leave it in plaintext."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "crypto.pki",
+      "prompt": "PGP traditionally establishes trust in public keys using",
+      "options": [
+        "A single government CA",
+        "A web of trust, where users sign each other's keys",
+        "Kerberos tickets",
+        "Shared passwords"
+      ],
+      "answer": 1,
+      "explain": "PGP's <b>web of trust</b> is decentralised: users vouch for each other's keys instead of relying on a hierarchical CA."
+    }
+  ]
+}

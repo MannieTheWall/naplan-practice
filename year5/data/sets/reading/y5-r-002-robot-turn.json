@@ -1,0 +1,183 @@
+{
+  "id": "y5-r-002",
+  "strand": "reading",
+  "title": "The Robot That Wouldn't Turn",
+  "topic": "Narrative (robotics)",
+  "level": 2,
+  "added": "2026-12-09",
+  "passage": {
+    "title": "The Robot That Wouldn't Turn",
+    "type": "Narrative",
+    "paragraphs": [
+      [
+        "Priya stared at the robot sitting in the middle of the table.",
+        "For three weeks, her team had built it piece by piece after school, and in ten minutes it would compete in the regional final."
+      ],
+      [
+        "During the practice run, something went wrong.",
+        "The robot rolled forward perfectly, but when it reached the first corner, it kept going straight and crashed into the wall.",
+        "Marcus groaned and covered his face with his hands.",
+        "“It’s over,” he muttered.",
+        "“We might as well go home.”"
+      ],
+      [
+        "Priya didn’t answer straight away.",
+        "She knelt down and watched the robot’s left wheel closely as Lena pressed the button again.",
+        "The wheel spun for a moment, then stopped with a small click."
+      ],
+      [
+        "“It’s not the program,” Priya said slowly.",
+        "“Something is catching the wheel.”",
+        "She ran her finger along the inside of the wheel and found a loose cable wrapped around the axle."
+      ],
+      [
+        "With five minutes to spare, Lena tied the cable back with a twist tie from her lunch bag.",
+        "Marcus lifted his head and, for the first time that morning, he almost smiled."
+      ],
+      [
+        "When their turn came, the robot rolled forward, reached the first corner and turned smoothly to the left.",
+        "The team did not win first prize, but they finished third out of twelve schools.",
+        "On the bus home, Marcus asked Priya how she had known what to look for.",
+        "“I didn’t,” she said with a grin.",
+        "“I just decided to look before I gave up.”"
+      ]
+    ],
+    "glossary": {
+      "regional": "for a whole area, with schools from many places",
+      "muttered": "said quietly, in an unhappy way",
+      "axle": "the rod in the middle of a wheel that it turns on",
+      "to spare": "left over, still available"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "How did Marcus feel straight after the practice run?",
+      "options": [
+        "Excited",
+        "Bored",
+        "Discouraged",
+        "Angry with Priya"
+      ],
+      "answer": 2,
+      "explain": "He groaned, covered his face and said <i>It's over</i>. He felt like giving up: <b>discouraged</b>."
+    },
+    {
+      "id": "q2",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that shows Marcus's feelings <b>starting to change</b>.",
+      "answer": [
+        14
+      ],
+      "explain": "After the cable is fixed, Marcus lifts his head and <b>almost smiled</b> for the first time that morning."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "reading.literal",
+      "prompt": "What was really causing the robot to go straight at the corner?",
+      "options": [
+        "A mistake in the computer program",
+        "A flat battery",
+        "A loose cable caught around the axle",
+        "A broken button"
+      ],
+      "answer": 2,
+      "explain": "Priya found a <b>loose cable wrapped around the axle</b>, which stopped the left wheel turning."
+    },
+    {
+      "id": "q4",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that shows Priya is a <b>careful observer</b>.",
+      "answer": [
+        8
+      ],
+      "explain": "Instead of giving up, she <b>knelt down and watched the left wheel closely</b>."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why did Priya say <i>“It’s not the program”</i>?",
+      "options": [
+        "She had written the program herself",
+        "She saw that the wheel itself was getting stuck",
+        "Lena told her the program was fine",
+        "The judges checked the program"
+      ],
+      "answer": 1,
+      "explain": "She noticed the wheel <i>stopped with a small click</i>, which pointed to something physical, not the program."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "reading.vocab",
+      "prompt": "What does <b>with five minutes to spare</b> mean?",
+      "options": [
+        "Five minutes too late",
+        "With five minutes still left before the deadline",
+        "After waiting five minutes",
+        "In exactly five minutes"
+      ],
+      "answer": 1,
+      "explain": "<i>To spare</i> means left over. They fixed it while there were still five minutes left."
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "skill": "reading.sequence",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "The robot crashed into the wall in practice",
+        "Priya watched the left wheel",
+        "Priya found the loose cable",
+        "Lena tied the cable back",
+        "The robot turned smoothly in the final",
+        "Marcus asked Priya how she knew"
+      ],
+      "explain": "Follow the story from the practice run, to the fix, to the competition, to the bus ride home."
+    },
+    {
+      "id": "q8",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you how the team <b>finished</b> in the competition.",
+      "answer": [
+        16
+      ],
+      "explain": "They <b>finished third out of twelve schools</b>."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "How would the team most likely feel about their result?",
+      "options": [
+        "Ashamed, because they did not win",
+        "Proud, because they fixed the robot and did well",
+        "Bored, because the competition was too long",
+        "Confused, because they did not understand the score"
+      ],
+      "answer": 1,
+      "explain": "Only ten minutes earlier they thought it was <i>over</i>. Third out of twelve after fixing the robot is something to be proud of."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "reading.purpose",
+      "prompt": "What is the main message of this story?",
+      "options": [
+        "Robots are too difficult for children",
+        "Always use a twist tie to fix things",
+        "Look closely at a problem before giving up",
+        "Winning first prize is all that matters"
+      ],
+      "answer": 2,
+      "explain": "Priya's last line says it: <i>I just decided to look before I gave up.</i>"
+    }
+  ]
+}

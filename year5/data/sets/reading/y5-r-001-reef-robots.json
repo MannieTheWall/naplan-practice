@@ -1,0 +1,184 @@
+{
+  "id": "y5-r-001",
+  "strand": "reading",
+  "title": "Robots Under the Reef",
+  "topic": "Information text (science)",
+  "level": 2,
+  "added": "2026-12-09",
+  "passage": {
+    "title": "Robots Under the Reef",
+    "type": "Information text",
+    "paragraphs": [
+      [
+        "The Great Barrier Reef stretches for more than 2,300 kilometres along the coast of Queensland.",
+        "It is home to thousands of kinds of fish, coral and other sea creatures."
+      ],
+      [
+        "In some parts of the reef, a starfish called the crown-of-thorns starfish has become a serious problem.",
+        "A single starfish can eat a large area of coral in one year, and when thousands of them arrive at once, whole sections of reef can be stripped bare.",
+        "Divers have removed the starfish by hand for many years, but the reef is so large that there are never enough divers."
+      ],
+      [
+        "To help, scientists in Queensland designed an underwater robot that can search for the starfish on its own.",
+        "The robot uses cameras and a computer program that has been trained on thousands of photos, so it can tell a crown-of-thorns starfish apart from other animals.",
+        "When it finds one, it injects the starfish with a substance that kills it but does not harm the coral or other creatures nearby."
+      ],
+      [
+        "The robot has other jobs as well.",
+        "It can measure the temperature of the water, check how clear the water is and make maps of the sea floor."
+      ],
+      [
+        "Some people worry that robots might replace human divers.",
+        "However, the scientists say the robots are designed to work alongside people, not instead of them.",
+        "Divers can then spend their time on tasks that need human judgement, such as deciding which parts of the reef to protect first."
+      ],
+      [
+        "Robots alone cannot save the reef.",
+        "Warmer oceans caused by climate change are also harming the coral.",
+        "Even so, every starfish removed gives the coral a better chance to recover."
+      ]
+    ],
+    "glossary": {
+      "stripped bare": "left with nothing on it",
+      "injects": "pushes a liquid in through a thin needle",
+      "substance": "a material or liquid",
+      "judgement": "the ability to think carefully and make good decisions",
+      "recover": "get better and grow back"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "reading.purpose",
+      "prompt": "What is the main purpose of this text?",
+      "options": [
+        "To explain how robots are helping to protect the Great Barrier Reef",
+        "To persuade people to become divers",
+        "To tell a story about a diver who finds a starfish",
+        "To describe every animal that lives on the reef"
+      ],
+      "answer": 0,
+      "explain": "It is an information text. Most paragraphs explain what the robot does and why it is needed on the reef."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "reading.literal",
+      "prompt": "Why can't divers solve the starfish problem on their own?",
+      "options": [
+        "The starfish are too dangerous to touch",
+        "The reef is too large for the number of divers",
+        "Divers are not allowed on the reef",
+        "The water is too cold"
+      ],
+      "answer": 1,
+      "explain": "Paragraph 2 says the reef is so large that <b>there are never enough divers</b>."
+    },
+    {
+      "id": "q3",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that explains <b>how</b> the robot knows which animal is a crown-of-thorns starfish.",
+      "answer": [
+        6
+      ],
+      "explain": "The robot's program was <b>trained on thousands of photos</b>, so it can tell the starfish apart from other animals."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "reading.vocab",
+      "prompt": "In paragraph 2, whole sections of reef can be <b>stripped bare</b>. This means the reef is",
+      "options": [
+        "painted a new colour",
+        "left with almost no living coral",
+        "covered in sand",
+        "made deeper"
+      ],
+      "answer": 1,
+      "explain": "<i>Stripped bare</i> means everything has been taken away. The starfish eat the coral until little is left."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why is it important that the substance <b>does not harm the coral</b>?",
+      "options": [
+        "Because the coral is what the robot is trying to protect",
+        "Because coral is used to build the robot",
+        "Because the divers need to eat the coral",
+        "Because the substance is very expensive"
+      ],
+      "answer": 0,
+      "explain": "The whole point of removing starfish is to save the coral, so harming the coral would defeat the purpose."
+    },
+    {
+      "id": "q6",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that shows the scientists do <b>not</b> want robots to replace divers.",
+      "answer": [
+        11
+      ],
+      "explain": "The scientists say the robots are designed to <b>work alongside people, not instead of them</b>."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "reading.language",
+      "prompt": "Paragraph 5 begins its second sentence with <b>However</b>. What does this word signal?",
+      "options": [
+        "A new example of the same idea",
+        "An idea that contrasts with the one before",
+        "The final step in a process",
+        "A time in the past"
+      ],
+      "answer": 1,
+      "explain": "<b>However</b> introduces a different or opposite point: people worry, <i>but</i> the scientists disagree."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "reading.literal",
+      "prompt": "Which of these is <b>not</b> a job the robot can do, according to the text?",
+      "options": [
+        "Measure the water temperature",
+        "Make maps of the sea floor",
+        "Check how clear the water is",
+        "Repair broken coral"
+      ],
+      "answer": 3,
+      "explain": "Paragraph 4 lists temperature, water clarity and maps. Repairing coral is not mentioned."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "What does the last paragraph suggest?",
+      "options": [
+        "The reef no longer needs any help",
+        "Robots help, but there are bigger problems that also need solving",
+        "Starfish are good for the coral",
+        "Climate change has been solved by robots"
+      ],
+      "answer": 1,
+      "explain": "The writer says robots <i>alone</i> cannot save the reef because warmer oceans are also harming coral, but removing starfish still helps."
+    },
+    {
+      "id": "q10",
+      "type": "order",
+      "skill": "reading.sequence",
+      "prompt": "Put the main ideas of the text in the order they appear.",
+      "items": [
+        "The reef and why it matters",
+        "The starfish problem",
+        "How the robot works",
+        "The robot's other jobs",
+        "Worries about robots replacing divers",
+        "The bigger picture: climate change"
+      ],
+      "explain": "Each paragraph has one main idea. Skim the first sentence of each paragraph to find the order."
+    }
+  ]
+}

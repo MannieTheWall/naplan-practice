@@ -1,0 +1,150 @@
+{
+  "id": "cr-s-001",
+  "strand": "scenarios",
+  "title": "Exam-Style Scenarios 1",
+  "topic": "Best-answer questions",
+  "level": 3,
+  "added": "2026-12-09",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "crypto.applied",
+      "prompt": "An application stores customer card numbers in a database. Backups are sent offsite, and the application must be able to show the original numbers to authorised staff. What is the <b>best</b> way to protect the numbers if a backup is stolen?",
+      "options": [
+        "Hash each number with SHA-256",
+        "Encode each number with Base64",
+        "Encrypt the field with AES and keep the keys in a separate key management system or HSM",
+        "Rely on database access controls"
+      ],
+      "answer": 2,
+      "explain": "The data must be recoverable, so hashing is wrong and encoding is not protection. Encrypting with keys stored <b>separately</b> means a stolen backup alone is useless."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "crypto.signatures",
+      "prompt": "Legal needs proof that an approval came from a specific executive, and that the executive cannot later deny it. Which approach meets this?",
+      "options": [
+        "An HMAC using a key shared between the executive and legal",
+        "A digital signature with the executive's private key, backed by a trusted certificate",
+        "Encrypting the approval with AES",
+        "Emailing the approval from the executive's account"
+      ],
+      "answer": 1,
+      "explain": "Only a signature made with a key held solely by the executive gives <b>non-repudiation</b>. With an HMAC, legal also holds the key, so either party could have created it."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "crypto.keymgmt",
+      "prompt": "The administrator who managed the company's encryption keys has resigned suddenly on bad terms. What should the security manager do <b>first</b>?",
+      "options": [
+        "Decrypt all data so it is not lost",
+        "Revoke the administrator's access and begin rotating keys they could access",
+        "Ask them to sign a non-disclosure agreement",
+        "Wait for the next annual audit"
+      ],
+      "answer": 1,
+      "explain": "Remove access immediately and treat keys the person could reach as potentially exposed, so <b>rotate</b> them according to the key management policy."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "crypto.pki",
+      "prompt": "A web server's private key is believed to have been stolen. What is the <b>best</b> response?",
+      "options": [
+        "Restart the web server",
+        "Revoke the certificate, generate a new key pair and obtain a new certificate",
+        "Change the administrator password",
+        "Wait for the certificate to expire"
+      ],
+      "answer": 1,
+      "explain": "While the certificate is valid, the attacker can impersonate the server. <b>Revoke</b> it so clients stop trusting it, and reissue with a new key pair."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "crypto.governance",
+      "prompt": "A developer proposes a custom encryption algorithm, arguing that keeping it secret makes it harder to attack. What should the security manager advise?",
+      "options": [
+        "Approve it, because secret algorithms are safer",
+        "Approve it if it uses long keys",
+        "Reject it and use well-vetted standard algorithms and libraries",
+        "Approve it for internal data only"
+      ],
+      "answer": 2,
+      "explain": "Kerckhoffs's principle: security should rest on the key, not on secrecy of the design. Home-grown crypto is rarely reviewed and often broken. Use vetted standards such as AES and proven libraries."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "crypto.applied",
+      "prompt": "Management wants to ensure that recorded traffic from today cannot be decrypted next year if the server's private key is compromised. Which configuration achieves this?",
+      "options": [
+        "Use RSA key transport with 4096-bit keys",
+        "Enable cipher suites using ephemeral Diffie–Hellman (ECDHE)",
+        "Renew the certificate every year",
+        "Use SHA-256 for certificate signatures"
+      ],
+      "answer": 1,
+      "explain": "Ephemeral key exchange gives <b>perfect forward secrecy</b>. A bigger RSA key does not help: with RSA key transport, anyone holding the private key can decrypt recorded sessions."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "crypto.hashing",
+      "prompt": "An audit finds user passwords stored as <b>unsalted MD5</b> hashes. What is the best remediation?",
+      "options": [
+        "Switch to unsalted SHA-256",
+        "Encrypt the MD5 hashes",
+        "Move to a salted, deliberately slow password hashing algorithm such as Argon2, bcrypt or PBKDF2",
+        "Force all users to use longer passwords"
+      ],
+      "answer": 2,
+      "explain": "Fast hashes, even SHA-256, can be guessed billions of times a second. Password storage needs a <b>unique salt and a slow, tunable</b> algorithm. Rehash at each user's next login."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "crypto.quantum",
+      "prompt": "Some data must stay confidential for 20 years. The board is worried about attackers who ‘harvest now, decrypt later’. What is the <b>best</b> first step?",
+      "options": [
+        "Do nothing until quantum computers exist",
+        "Double all AES key lengths immediately",
+        "Inventory where public-key crypto protects long-lived data and plan migration to post-quantum algorithms (crypto-agility)",
+        "Stop using encryption on that data"
+      ],
+      "answer": 2,
+      "explain": "Key exchanges recorded today could be broken by a future quantum computer. NIST published its first post-quantum standards in 2024 (for example ML-KEM in FIPS 203). Start with an inventory and a migration plan."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "crypto.asymmetric",
+      "prompt": "A large file must be shared confidentially with 50 partner organisations, each of which has a public key. What is the most efficient approach?",
+      "options": [
+        "Encrypt the file 50 times with each partner's public key",
+        "Encrypt the file once with a random symmetric key, then encrypt that key with each partner's public key",
+        "Send the file unencrypted over a VPN",
+        "Hash the file and send the hash"
+      ],
+      "answer": 1,
+      "explain": "This <b>hybrid</b> approach (a digital envelope) does the heavy work once with fast symmetric crypto. Only the small key is encrypted 50 times."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "crypto.governance",
+      "prompt": "Which statement <b>best</b> describes the role of a cryptographic policy in an organisation?",
+      "options": [
+        "It lists every password in use",
+        "It defines approved algorithms, key lengths and key management responsibilities",
+        "It replaces the need for access control",
+        "It is only needed for PCI DSS"
+      ],
+      "answer": 1,
+      "explain": "A crypto policy sets standards (approved algorithms, minimum key lengths, key lifecycle, roles) so teams make consistent, defensible choices. Think like a manager."
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "id": "y5-n-002",
+  "strand": "numeracy",
+  "title": "Measure, Shape & Data 5",
+  "topic": "Measurement, geometry, chance and data",
+  "level": 2,
+  "added": "2026-12-09",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "num.measure",
+      "prompt": "A train leaves at <b>15:45</b>. What time is that on a 12-hour clock?",
+      "options": [
+        "5:45 am",
+        "3:45 am",
+        "3:45 pm",
+        "5:45 pm"
+      ],
+      "answer": 2,
+      "explain": "Subtract 12 from hours after 12: 15 − 12 = 3, and it is afternoon, so <b>3:45 pm</b>."
+    },
+    {
+      "id": "q2",
+      "type": "short",
+      "skill": "num.measure",
+      "prompt": "What is the <b>area</b> of this rectangle?",
+      "accept": [
+        "40"
+      ],
+      "explain": "Area = length × width = 8 × 5 = <b>40 cm²</b>.",
+      "figure": "<svg width='260' height='160' viewBox='0 0 260 160' font-family='sans-serif'><rect x='30' y='20' width='200' height='110' fill='#fbe7d3' stroke='#1f2a27' stroke-width='3'/><text x='130' y='152' font-size='16' text-anchor='middle' fill='#1f2a27'>8 cm</text><text x='242' y='80' font-size='16' fill='#1f2a27'>5 cm</text></svg>",
+      "suffix": "cm²"
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "skill": "num.measure",
+      "prompt": "What is the <b>perimeter</b> of the same rectangle?",
+      "accept": [
+        "26"
+      ],
+      "explain": "Add all four sides: 8 + 5 + 8 + 5 = <b>26 cm</b>.",
+      "figure": "<svg width='260' height='160' viewBox='0 0 260 160' font-family='sans-serif'><rect x='30' y='20' width='200' height='110' fill='#fbe7d3' stroke='#1f2a27' stroke-width='3'/><text x='130' y='152' font-size='16' text-anchor='middle' fill='#1f2a27'>8 cm</text><text x='242' y='80' font-size='16' fill='#1f2a27'>5 cm</text></svg>",
+      "suffix": "cm"
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "num.geometry",
+      "prompt": "An angle measures <b>120°</b>. What type of angle is it?",
+      "options": [
+        "Acute",
+        "Right",
+        "Obtuse",
+        "Straight"
+      ],
+      "answer": 2,
+      "explain": "Acute is less than 90°, right is exactly 90°, straight is 180°. Between 90° and 180° is <b>obtuse</b>.",
+      "shuffle": false
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "skill": "num.measure",
+      "prompt": "How many grams are in 2.5 kilograms?",
+      "accept": [
+        "2500"
+      ],
+      "explain": "1 kg = 1000 g, so 2.5 kg = 2.5 × 1000 = <b>2500 g</b>.",
+      "suffix": "g"
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "skill": "num.measure",
+      "prompt": "How many centimetres are in 1.2 metres?",
+      "accept": [
+        "120"
+      ],
+      "explain": "1 m = 100 cm, so 1.2 m = <b>120 cm</b>.",
+      "suffix": "cm"
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "num.data",
+      "prompt": "You roll a normal six-sided dice. What is the chance of rolling an <b>even</b> number?",
+      "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "answer": 2,
+      "explain": "The even numbers are 2, 4 and 6: that is 3 out of 6, which is <b>1/2</b>.",
+      "shuffle": false
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "num.geometry",
+      "prompt": "How many <b>faces</b> does a triangular prism have?",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "9"
+      ],
+      "answer": 1,
+      "explain": "2 triangle ends + 3 rectangle sides = <b>5 faces</b>.",
+      "shuffle": false
+    },
+    {
+      "id": "q9",
+      "type": "short",
+      "skill": "num.data",
+      "prompt": "The graph shows how many books four students read this term. How many <b>more</b> books did Ben read than Cleo?",
+      "accept": [
+        "5"
+      ],
+      "explain": "Ben read 9 and Cleo read 4. 9 − 4 = <b>5</b>.",
+      "figure": "<svg width='360' height='230' viewBox='0 0 360 230' font-family='sans-serif'><g stroke='#e2ddd1'><line x1='40' y1='190' x2='350' y2='190'/><line x1='40' y1='158' x2='350' y2='158'/><line x1='40' y1='126' x2='350' y2='126'/><line x1='40' y1='94' x2='350' y2='94'/><line x1='40' y1='62' x2='350' y2='62'/><line x1='40' y1='30' x2='350' y2='30'/></g><g font-size='14' fill='#5d6b66' text-anchor='end'><text x='32' y='195'>0</text><text x='32' y='163'>2</text><text x='32' y='131'>4</text><text x='32' y='99'>6</text><text x='32' y='67'>8</text><text x='32' y='35'>10</text></g><g fill='#c06a12'><rect x='55' y='94' width='52' height='96'/><rect x='130' y='46' width='52' height='144'/><rect x='205' y='126' width='52' height='64'/><rect x='280' y='78' width='52' height='112'/></g><g font-size='15' fill='#1f2a27' text-anchor='middle'><text x='81' y='212'>Ava</text><text x='156' y='212'>Ben</text><text x='231' y='212'>Cleo</text><text x='306' y='212'>Dan</text></g></svg>"
+    },
+    {
+      "id": "q10",
+      "type": "short",
+      "skill": "num.data",
+      "prompt": "Using the same graph, how many books did the four students read <b>altogether</b>?",
+      "accept": [
+        "26"
+      ],
+      "explain": "6 + 9 + 4 + 7 = <b>26</b>.",
+      "figure": "<svg width='360' height='230' viewBox='0 0 360 230' font-family='sans-serif'><g stroke='#e2ddd1'><line x1='40' y1='190' x2='350' y2='190'/><line x1='40' y1='158' x2='350' y2='158'/><line x1='40' y1='126' x2='350' y2='126'/><line x1='40' y1='94' x2='350' y2='94'/><line x1='40' y1='62' x2='350' y2='62'/><line x1='40' y1='30' x2='350' y2='30'/></g><g font-size='14' fill='#5d6b66' text-anchor='end'><text x='32' y='195'>0</text><text x='32' y='163'>2</text><text x='32' y='131'>4</text><text x='32' y='99'>6</text><text x='32' y='67'>8</text><text x='32' y='35'>10</text></g><g fill='#c06a12'><rect x='55' y='94' width='52' height='96'/><rect x='130' y='46' width='52' height='144'/><rect x='205' y='126' width='52' height='64'/><rect x='280' y='78' width='52' height='112'/></g><g font-size='15' fill='#1f2a27' text-anchor='middle'><text x='81' y='212'>Ava</text><text x='156' y='212'>Ben</text><text x='231' y='212'>Cleo</text><text x='306' y='212'>Dan</text></g></svg>"
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "num.geometry",
+      "prompt": "How many lines of symmetry does a <b>square</b> have?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "8"
+      ],
+      "answer": 2,
+      "explain": "2 lines go through the middles of opposite sides and 2 go through opposite corners: <b>4</b>.",
+      "shuffle": false
+    },
+    {
+      "id": "q12",
+      "type": "short",
+      "skill": "num.measure",
+      "prompt": "A movie starts at 6:40 pm and finishes at 8:15 pm. How many minutes long is it?",
+      "accept": [
+        "95"
+      ],
+      "explain": "6:40 to 8:00 is 80 minutes, then 8:00 to 8:15 is 15 more. 80 + 15 = <b>95 minutes</b>.",
+      "suffix": "minutes"
+    }
+  ]
+}

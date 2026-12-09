@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "generated": "2026-12-09",
+  "sets": [
+    {
+      "id": "y5-r-001",
+      "strand": "reading",
+      "title": "Robots Under the Reef",
+      "level": 2,
+      "topic": "Information text (science)",
+      "added": "2026-12-09",
+      "count": 10,
+      "file": "sets/reading/y5-r-001-reef-robots.json"
+    },
+    {
+      "id": "y5-r-002",
+      "strand": "reading",
+      "title": "The Robot That Wouldn't Turn",
+      "level": 2,
+      "topic": "Narrative (robotics)",
+      "added": "2026-12-09",
+      "count": 10,
+      "file": "sets/reading/y5-r-002-robot-turn.json"
+    },
+    {
+      "id": "y5-r-003",
+      "strand": "reading",
+      "title": "Every Child Should Learn to Swim",
+      "level": 3,
+      "topic": "Persuasive text",
+      "added": "2026-12-09",
+      "count": 10,
+      "file": "sets/reading/y5-r-003-swim-for-all.json"
+    },
+    {
+      "id": "y5-c-001",
+      "strand": "conventions",
+      "title": "Spelling Challenge 1",
+      "level": 1,
+      "topic": "Tricky Year 5 words",
+      "added": "2026-12-09",
+      "count": 12,
+      "file": "sets/conventions/y5-c-001-spelling.json"
+    },
+    {
+      "id": "y5-c-002",
+      "strand": "conventions",
+      "title": "Punctuation & Grammar Power-Up",
+      "level": 2,
+      "topic": "Apostrophes, speech, clauses",
+      "added": "2026-12-09",
+      "count": 12,
+      "file": "sets/conventions/y5-c-002-punctuation-grammar.json"
+    },
+    {
+      "id": "y5-n-001",
+      "strand": "numeracy",
+      "title": "Number Power 5",
+      "level": 1,
+      "topic": "Number, fractions and decimals",
+      "added": "2026-12-09",
+      "count": 13,
+      "file": "sets/numeracy/y5-n-001-number.json"
+    },
+    {
+      "id": "y5-n-002",
+      "strand": "numeracy",
+      "title": "Measure, Shape & Data 5",
+      "level": 2,
+      "topic": "Measurement, geometry, chance and data",
+      "added": "2026-12-09",
+      "count": 12,
+      "file": "sets/numeracy/y5-n-002-measure-shape-data.json"
+    }
+  ]
+}
