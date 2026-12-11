@@ -1,0 +1,157 @@
+{
+  "id": "c-007",
+  "strand": "conventions",
+  "title": "Space Station Sentences",
+  "topic": "Spelling, punctuation and grammar (International Space Station)",
+  "level": 3,
+  "added": "2026-12-11",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "astronaut",
+      "sentence": "The astronaut floated across the room.",
+      "explain": "<b>astro</b>-<b>naut</b>. <i>Astro</i> means star. The ending is <b>naut</b>, not <i>not</i>."
+    },
+    {
+      "id": "q2",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "station",
+      "sentence": "The space station goes around the Earth.",
+      "explain": "sta-<b>tion</b>. The <i>shun</i> sound at the end is spelt <b>tion</b>, like <i>nation</i> and <i>action</i>."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "special",
+      "sentence": "Astronauts eat special space food.",
+      "explain": "spe-<b>cial</b>. The <i>shul</i> sound is spelt <b>cial</b>, like <i>social</i>."
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "The astronauts <u>exersize</u> for about two hours every day.",
+      "accept": [
+        "exercise"
+      ],
+      "explain": "ex-er-<b>c</b>i<b>se</b>. <i>Exercise</i> has a <b>c</b> in the middle and ends in <b>se</b>."
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "They tie their sleeping bags to the wall <u>becuase</u> there is no up or down.",
+      "accept": [
+        "because"
+      ],
+      "explain": "be-<b>cau</b>-se. Remember: <b>b</b>ig <b>e</b>lephants <b>c</b>an <b>a</b>lways <b>u</b>nderstand <b>s</b>mall <b>e</b>lephants."
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is wrong. Type the correct word.",
+      "stem": "From the station, astronauts can <u>sea</u> about sixteen sunrises every day.",
+      "accept": [
+        "see"
+      ],
+      "explain": "<b>see</b> means to look with your eyes. <b>sea</b> is a big area of salty water."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses an apostrophe correctly?",
+      "options": [
+        "The station's solar panels make electricity from sunlight.",
+        "The stations solar panels make electricity from sunlight.",
+        "The station's solar panel's make electricity from sunlight.",
+        "The station,s solar panels make electricity from sunlight."
+      ],
+      "answer": 0,
+      "explain": "The solar panels belong to the station, so we write <b>station's</b>. <i>Panels</i> just means more than one panel, so it has no apostrophe."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses speech marks correctly?",
+      "options": [
+        "“Can you see Australia from up here?” asked Mia.",
+        "“Can you see Australia from up here? asked Mia.”",
+        "Can you see “Australia from up here?” asked Mia.",
+        "“Can you see Australia from up here” asked Mia?"
+      ],
+      "answer": 0,
+      "explain": "Mia's words and her question mark go inside the speech marks. <i>asked Mia.</i> goes outside and ends with a full stop."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "These words should be <b>three</b> sentences. Which one has the full stops and capitals in the right places?",
+      "stem": "the space station is huge it is about as long as a football field astronauts live and work inside it",
+      "options": [
+        "The space station is huge. It is about as long as a football field. Astronauts live and work inside it.",
+        "The space station. Is huge it is about as long as a football field. Astronauts live and work inside it.",
+        "The space station is huge it is about. As long as a football field astronauts. Live and work inside it.",
+        "The space station is huge. It is about as long. As a football field astronauts live and work inside it."
+      ],
+      "answer": 0,
+      "explain": "<i>The space station is huge.</i> <i>It is about as long as a football field.</i> <i>Astronauts live and work inside it.</i> Each one makes sense on its own."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses capital letters correctly?",
+      "options": [
+        "On Monday night, Tom saw the space station fly over Perth.",
+        "On monday night, Tom saw the space station fly over perth.",
+        "on Monday night, tom saw the space station fly over Perth.",
+        "On Monday Night, Tom saw the Space Station fly over Perth."
+      ],
+      "answer": 0,
+      "explain": "Capitals go at the start of a sentence and on names: <b>M</b>onday, <b>T</b>om and <b>P</b>erth. <i>night</i> and <i>space station</i> are ordinary words here, so they stay small."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word goes in the gap?",
+      "stem": "Yesterday, two astronauts ___ a spacewalk outside the station.",
+      "options": [
+        "did",
+        "done",
+        "does",
+        "doing"
+      ],
+      "answer": 0,
+      "explain": "<i>Yesterday</i> tells us it is in the past, so we use <b>did</b>. We only use <i>done</i> with a helper word, like <i>have done</i>."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word best joins the two parts of the sentence?",
+      "stem": "Astronauts drink from pouches ___ water would float out of a cup.",
+      "options": [
+        "because",
+        "but",
+        "or",
+        "until"
+      ],
+      "answer": 0,
+      "explain": "<b>because</b> gives the reason: they use pouches since water would float away from an open cup."
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "r-009",
+  "strand": "reading",
+  "title": "The Puzzling Platypus",
+  "topic": "Information text (Australian animals)",
+  "level": 3,
+  "added": "2026-12-11",
+  "passage": {
+    "title": "The Puzzling Platypus",
+    "type": "Information text",
+    "paragraphs": [
+      [
+        "The platypus is one of the strangest animals in the world.",
+        "It has a bill like a duck, a tail like a beaver and webbed feet like an otter.",
+        "When scientists in England first saw a platypus skin over two hundred years ago, some of them thought it was a trick.",
+        "They believed someone had sewn parts of different animals together."
+      ],
+      [
+        "Wild platypuses are found mainly in eastern Australia, including Tasmania.",
+        "They live in burrows dug into the banks of rivers, creeks and lakes.",
+        "They are shy animals and are most active at dawn, at dusk and during the night."
+      ],
+      [
+        "A platypus hunts underwater with its eyes, ears and nose shut tight.",
+        "So how does it find its food?",
+        "Its soft, rubbery bill can sense tiny electric signals made by moving animals.",
+        "The platypus sweeps its bill from side to side along the bottom of the creek to find worms, shrimps and insect larvae.",
+        "It stores the food in pouches in its cheeks, then swims up to the surface to eat."
+      ],
+      [
+        "The platypus is a mammal, but it does something very unusual for a mammal.",
+        "It lays eggs!",
+        "The mother lays one to three small, leathery eggs in a nest deep inside her burrow.",
+        "After the babies hatch, they drink milk from their mother, just like other mammals.",
+        "The platypus and the echidna are the only mammals that lay eggs."
+      ],
+      [
+        "Male platypuses have a sharp spur on each back ankle that can give a venomous sting.",
+        "The venom can cause a lot of pain, so people should never try to pick up a platypus."
+      ],
+      [
+        "Today, platypuses face dangers such as dried-up creeks, litter and fishing nets left in the water.",
+        "You can help by keeping rubbish out of creeks and rivers.",
+        "If you are lucky enough to see a platypus in the wild, watch quietly from a distance."
+      ]
+    ],
+    "glossary": {
+      "bill": "the hard mouth part of a duck or platypus",
+      "burrows": "holes or tunnels in the ground that animals live in",
+      "dusk": "the time in the evening when it is getting dark",
+      "larvae": "young insects that look like small worms before they change into adults",
+      "mammal": "an animal with hair or fur that feeds its babies milk",
+      "spur": "a sharp, pointed spike",
+      "venom": "poison that some animals use to sting or bite"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "reading.purpose",
+      "prompt": "What is the main purpose of this text?",
+      "options": [
+        "To give facts about the platypus",
+        "To tell a made-up story about a platypus",
+        "To explain how to keep a platypus as a pet",
+        "To make you laugh"
+      ],
+      "answer": 0,
+      "explain": "It is an information text. It gives facts about where platypuses live, how they hunt and how they have babies."
+    },
+    {
+      "id": "q2",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you <b>why</b> some scientists thought the platypus was a trick.",
+      "answer": [
+        3,
+        1
+      ],
+      "explain": "The platypus looks like parts of a duck, a beaver and an otter. The scientists thought someone had sewn different animals together."
+    },
+    {
+      "id": "q3",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you how a platypus finds food <b>without seeing it</b>.",
+      "answer": [
+        9
+      ],
+      "explain": "“Its soft, rubbery bill can sense tiny electric signals made by moving animals.”"
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why does a platypus need its special bill to hunt?",
+      "options": [
+        "Its eyes, ears and nose are shut underwater",
+        "It has no teeth to bite with",
+        "The water is always too cold",
+        "It only hunts in the daytime"
+      ],
+      "answer": 0,
+      "explain": "Underwater it can't see, hear or smell, so it uses its bill to sense the animals it eats."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why do you think the platypus carries food in its cheeks instead of eating it straight away?",
+      "options": [
+        "It eats when it comes up to the surface",
+        "It wants to share the food with other platypuses",
+        "It is not hungry",
+        "The food is too hot"
+      ],
+      "answer": 0,
+      "explain": "The text says it stores the food in its cheek pouches, “then swims up to the surface to eat.”"
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "skill": "reading.literal",
+      "prompt": "Which other mammal lays eggs, like the platypus?",
+      "accept": [
+        "echidna",
+        "the echidna",
+        "echidnas",
+        "an echidna"
+      ],
+      "explain": "“The platypus and the <b>echidna</b> are the only mammals that lay eggs.”"
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "reading.vocab",
+      "prompt": "The eggs are <b>leathery</b>. What are they like?",
+      "options": [
+        "Tough and a little bendy, like leather",
+        "Hard and shiny, like glass",
+        "Soft and fluffy, like a feather",
+        "Runny, like water"
+      ],
+      "answer": 0,
+      "explain": "<i>Leathery</i> means feeling like leather: tough but a little bendy. Platypus eggs do not have hard shells like hens' eggs."
+    },
+    {
+      "id": "q8",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you why you should <b>never</b> pick up a platypus.",
+      "answer": [
+        18
+      ],
+      "explain": "“The venom can cause a lot of pain, so people should never try to pick up a platypus.”"
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why would a <b>dried-up creek</b> be a danger to a platypus?",
+      "options": [
+        "It needs water to hunt for its food",
+        "It would get too wet",
+        "It could not dig a burrow in the bank",
+        "It would be easier for people to see it"
+      ],
+      "answer": 0,
+      "explain": "A platypus finds all its food underwater. With no water, it has nowhere to hunt."
+    },
+    {
+      "id": "q10",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap a sentence that tells you something <b>you</b> can do to help platypuses.",
+      "answer": [
+        20,
+        21
+      ],
+      "explain": "Keep rubbish out of creeks and rivers, and watch platypuses quietly from a distance."
+    }
+  ]
+}
