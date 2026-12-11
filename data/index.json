@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-04",
+  "generated": "2026-12-11",
   "sets": [
     {
       "id": "r-001",
@@ -73,6 +73,26 @@
       "file": "sets/reading/r-007-sea-turtle-nests.json"
     },
     {
+      "id": "r-008",
+      "strand": "reading",
+      "title": "Six and Out",
+      "level": 3,
+      "topic": "Cricket story (Boxing Day)",
+      "added": "2026-12-11",
+      "count": 10,
+      "file": "sets/reading/r-008-boxing-day-cricket.json"
+    },
+    {
+      "id": "r-009",
+      "strand": "reading",
+      "title": "The Puzzling Platypus",
+      "level": 3,
+      "topic": "Information text (Australian animals)",
+      "added": "2026-12-11",
+      "count": 10,
+      "file": "sets/reading/r-009-platypus.json"
+    },
+    {
       "id": "c-001",
       "strand": "conventions",
       "title": "Spelling Mix 1",
@@ -133,6 +153,16 @@
       "file": "sets/conventions/c-006-building-beaches.json"
     },
     {
+      "id": "c-007",
+      "strand": "conventions",
+      "title": "Space Station Sentences",
+      "level": 3,
+      "topic": "Spelling, punctuation and grammar (International Space Station)",
+      "added": "2026-12-11",
+      "count": 12,
+      "file": "sets/conventions/c-007-space-station.json"
+    },
+    {
       "id": "n-001",
       "strand": "numeracy",
       "title": "Number Power 1",
@@ -191,6 +221,16 @@
       "added": "2026-12-04",
       "count": 12,
       "file": "sets/numeracy/n-006-beach-day.json"
+    },
+    {
+      "id": "n-007",
+      "strand": "numeracy",
+      "title": "Camping & Fireworks Maths",
+      "level": 3,
+      "topic": "Mixed (summer camping and New Year's Eve)",
+      "added": "2026-12-11",
+      "count": 12,
+      "file": "sets/numeracy/n-007-camping-fireworks.json"
     }
   ]
 }

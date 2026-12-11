@@ -1,0 +1,188 @@
+{
+  "id": "r-008",
+  "strand": "reading",
+  "title": "Six and Out",
+  "topic": "Cricket story (Boxing Day)",
+  "level": 3,
+  "added": "2026-12-11",
+  "passage": {
+    "title": "Six and Out",
+    "type": "Narrative",
+    "paragraphs": [
+      [
+        "On Boxing Day morning, the cricket was already on the TV in the lounge room.",
+        "Grandpa sat in his big chair, watching every ball of the Test match at the MCG.",
+        "Outside, Priya and her cousins were setting up their own match in the backyard."
+      ],
+      [
+        "The wheelie bin was the wicket, and a plastic chair marked the bowler's end.",
+        "Uncle Dev made the most important rule of all.",
+        "“If you hit the ball over the fence, it's six and out,” he said.",
+        "“Mrs Lee's roses are on the other side, and they are her pride and joy.”"
+      ],
+      [
+        "Priya's older brother, Kabir, batted first.",
+        "He swung at every ball as hard as he could.",
+        "After three big hits, he had scored twelve runs and was grinning from ear to ear.",
+        "Then he hit the fourth ball high into the air and over the fence.",
+        "Everyone froze when they heard a soft thump on the other side."
+      ],
+      [
+        "Kabir's face turned bright red.",
+        "He walked slowly to the side gate and knocked on Mrs Lee's front door.",
+        "A few minutes later, he came back holding the ball and a bag of ripe apricots.",
+        "“The ball missed the roses,” he said with a big sigh.",
+        "“Mrs Lee gave us these apricots for being honest.”"
+      ],
+      [
+        "Soon Mrs Lee was sitting in a deck chair next to Grandpa, who had come outside to be the umpire.",
+        "Priya batted next.",
+        "She watched each ball carefully and tapped it into the gaps along the ground.",
+        "She ran between the wicket and the chair again and again until her legs ached.",
+        "By lunchtime she had scored twenty runs without being out."
+      ],
+      [
+        "“That's how the Test players do it,” said Grandpa, clapping.",
+        "“Patience wins more runs than power.”",
+        "Priya smiled and wiped the sweat from her forehead.",
+        "Kabir handed her a cold apricot and said, “Maybe tomorrow you can teach me.”"
+      ]
+    ],
+    "glossary": {
+      "wicket": "the target the bowler aims at and the batter protects",
+      "pride and joy": "something a person loves and is very proud of",
+      "froze": "stopped moving suddenly",
+      "ached": "hurt in a dull way that kept going",
+      "umpire": "the person who decides if a player is out and makes sure the rules are followed",
+      "patience": "being able to wait calmly and not rush"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "reading.literal",
+      "prompt": "In the backyard game, what was used as the wicket?",
+      "options": [
+        "The wheelie bin",
+        "A plastic chair",
+        "Grandpa's big chair",
+        "The side gate"
+      ],
+      "answer": 0,
+      "explain": "“The <b>wheelie bin</b> was the wicket, and a plastic chair marked the bowler's end.”"
+    },
+    {
+      "id": "q2",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that explains <b>why</b> hitting the ball over the fence was a bad idea.",
+      "answer": [
+        6
+      ],
+      "explain": "“Mrs Lee's roses are on the other side, and they are her pride and joy.” A ball could damage the roses she loves."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why did everyone <b>freeze</b> when they heard the thump?",
+      "options": [
+        "They were worried the ball had hit Mrs Lee's roses",
+        "They thought it was thunder",
+        "They wanted to hear the cricket on TV",
+        "Kabir had hurt his foot"
+      ],
+      "answer": 0,
+      "explain": "The ball had gone over the fence, where Mrs Lee's precious roses were. The thump made them worry the roses were damaged."
+    },
+    {
+      "id": "q4",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that shows Kabir felt <b>embarrassed</b> about what he had done.",
+      "answer": [
+        12
+      ],
+      "explain": "“Kabir's face turned bright red.” People's faces often go red when they feel embarrassed."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Kabir knocked on Mrs Lee's door. What does this tell you about him?",
+      "options": [
+        "He owns up when he makes a mistake",
+        "He wanted to play at Mrs Lee's house",
+        "He was hungry for apricots",
+        "He did not care about the roses"
+      ],
+      "answer": 0,
+      "explain": "He went to tell Mrs Lee what happened instead of hiding it. That shows he owns up to his mistakes. Mrs Lee even thanked him for being honest."
+    },
+    {
+      "id": "q6",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap a sentence that shows Mrs Lee was <b>not angry</b> with Kabir.",
+      "answer": [
+        14,
+        16,
+        17
+      ],
+      "explain": "She gave them apricots for being honest, and she came over to watch the game. An angry neighbour would not do that."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "reading.vocab",
+      "prompt": "The roses are Mrs Lee's <b>pride and joy</b>. What does this mean?",
+      "options": [
+        "She loves them and is very proud of them",
+        "She wants to get rid of them",
+        "They belong to someone else",
+        "They are the biggest roses in town"
+      ],
+      "answer": 0,
+      "explain": "Something that is your <i>pride and joy</i> is something you love and are proud of."
+    },
+    {
+      "id": "q8",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that shows Priya batted <b>differently</b> from Kabir.",
+      "answer": [
+        19
+      ],
+      "explain": "Kabir swung as hard as he could. Priya “watched each ball carefully and tapped it into the gaps along the ground.”"
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Grandpa said, “Patience wins more runs than power.” What did he mean?",
+      "options": [
+        "Batting carefully can score more runs than hitting hard every time",
+        "You should always hit the ball as hard as you can",
+        "Waiting a long time to bat is boring",
+        "Strong players never get out"
+      ],
+      "answer": 0,
+      "explain": "Kabir hit hard and was out after twelve runs. Priya batted carefully and scored twenty runs without getting out."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "At the end, Kabir says, “Maybe tomorrow you can teach me.” What has Kabir probably realised?",
+      "options": [
+        "Priya's careful way of batting worked better than his",
+        "Priya is a better bowler than him",
+        "He does not like cricket any more",
+        "Apricots help you score runs"
+      ],
+      "answer": 0,
+      "explain": "Kabir saw that Priya's careful batting scored more runs, so he wants to learn how she does it."
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "n-007",
+  "strand": "numeracy",
+  "title": "Camping & Fireworks Maths",
+  "topic": "Mixed (summer camping and New Year's Eve)",
+  "level": 3,
+  "added": "2026-12-11",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "num.number",
+      "prompt": "What is the value of the <b>6</b> in 4<b>6</b>83?",
+      "options": [
+        "600",
+        "60",
+        "6",
+        "6000"
+      ],
+      "answer": 0,
+      "explain": "4683 = 4 thousands, <b>6 hundreds</b>, 8 tens and 3 ones. So the 6 is worth <b>600</b>."
+    },
+    {
+      "id": "q2",
+      "type": "short",
+      "skill": "num.operations",
+      "prompt": "A campground has 136 tent sites and 87 caravan sites. How many sites is that altogether?",
+      "accept": [
+        "223"
+      ],
+      "suffix": "sites",
+      "explain": "136 + 80 = 216. 216 + 7 = <b>223</b>."
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "skill": "num.operations",
+      "prompt": "A fireworks show has 500 fireworks. 238 go off before midnight. How many are left for midnight?",
+      "accept": [
+        "262"
+      ],
+      "suffix": "fireworks",
+      "explain": "Count up from 238: +2 → 240, +60 → 300, +200 → 500. 2 + 60 + 200 = <b>262</b>."
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "skill": "num.operations",
+      "prompt": "Each tent sleeps 4 people. How many tents are needed for <b>28</b> people?",
+      "accept": [
+        "7"
+      ],
+      "suffix": "tents",
+      "explain": "28 ÷ 4 = <b>7</b>, because 7 × 4 = 28."
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "skill": "num.money",
+      "prompt": "Marshmallows cost $3.50 and sausages cost $7.80. Dad pays with a $20 note. How much change does he get?",
+      "accept": [
+        "8.70",
+        "8.7"
+      ],
+      "prefix": "$",
+      "explain": "Total: $3.50 + $7.80 = $11.30. Count up: $11.30 + 70c = $12, $12 + $8 = $20. Change = <b>$8.70</b>."
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "skill": "num.measure",
+      "prompt": "It is New Year's Eve and the clock shows the time now. The fireworks start at <b>midnight</b> (12 o'clock). How many minutes until the fireworks start?",
+      "figure": "<svg width='220' height='220' viewBox='0 0 220 220' font-family='sans-serif'><circle cx='110' cy='110' r='96' fill='#fff' stroke='#1f2a27' stroke-width='4'/><text x='148.0' y='50.2' font-size='18' text-anchor='middle' fill='#1f2a27' font-weight='700'>1</text><text x='175.8' y='78.0' font-size='18' text-anchor='middle' fill='#1f2a27' font-weight='700'>2</text><text x='186.0' y='116.0' font-size='18' text-anchor='middle' fill='#1f2a27' font-weight='700'>3</text><text x='175.8' y='154.0' font-size='18' text-anchor='middle' fill='#1f2a27' font-weight='700'>4</text><text x='148.0' y='181.8' font-size='18' text-anchor='middle' fill='#1f2a27' font-weight='700'>5</text><text x='110.0' y='192.0' font-size='18' text-anchor='middle' fill='#1f2a27' font-weight='700'>6</text><text x='72.0' y='181.8' font-size='18' text-anchor='middle' fill='#1f2a27' font-weight='700'>7</text><text x='44.2' y='154.0' font-size='18' text-anchor='middle' fill='#1f2a27' font-weight='700'>8</text><text x='34.0' y='116.0' font-size='18' text-anchor='middle' fill='#1f2a27' font-weight='700'>9</text><text x='44.2' y='78.0' font-size='18' text-anchor='middle' fill='#1f2a27' font-weight='700'>10</text><text x='72.0' y='50.2' font-size='18' text-anchor='middle' fill='#1f2a27' font-weight='700'>11</text><text x='110.0' y='40.0' font-size='18' text-anchor='middle' fill='#1f2a27' font-weight='700'>12</text><line x1='110.0' y1='24.0' x2='110.0' y2='15.0' stroke='#1f2a27' stroke-width='2'/><line x1='119.4' y1='20.5' x2='119.9' y2='15.5' stroke='#1f2a27' stroke-width='1'/><line x1='128.7' y1='22.0' x2='129.8' y2='17.1' stroke='#1f2a27' stroke-width='1'/><line x1='137.8' y1='24.4' x2='139.4' y2='19.6' stroke='#1f2a27' stroke-width='1'/><line x1='146.6' y1='27.8' x2='148.6' y2='23.2' stroke='#1f2a27' stroke-width='1'/><line x1='153.0' y1='35.5' x2='157.5' y2='27.7' stroke='#1f2a27' stroke-width='2'/><line x1='162.9' y1='37.2' x2='165.8' y2='33.1' stroke='#1f2a27' stroke-width='1'/><line x1='170.2' y1='43.1' x2='173.6' y2='39.4' stroke='#1f2a27' stroke-width='1'/><line x1='176.9' y1='49.8' x2='180.6' y2='46.4' stroke='#1f2a27' stroke-width='1'/><line x1='182.8' y1='57.1' x2='186.9' y2='54.2' stroke='#1f2a27' stroke-width='1'/><line x1='184.5' y1='67.0' x2='192.3' y2='62.5' stroke='#1f2a27' stroke-width='2'/><line x1='192.2' y1='73.4' x2='196.8' y2='71.4' stroke='#1f2a27' stroke-width='1'/><line x1='195.6' y1='82.2' x2='200.4' y2='80.6' stroke='#1f2a27' stroke-width='1'/><line x1='198.0' y1='91.3' x2='202.9' y2='90.2' stroke='#1f2a27' stroke-width='1'/><line x1='199.5' y1='100.6' x2='204.5' y2='100.1' stroke='#1f2a27' stroke-width='1'/><line x1='196.0' y1='110.0' x2='205.0' y2='110.0' stroke='#1f2a27' stroke-width='2'/><line x1='199.5' y1='119.4' x2='204.5' y2='119.9' stroke='#1f2a27' stroke-width='1'/><line x1='198.0' y1='128.7' x2='202.9' y2='129.8' stroke='#1f2a27' stroke-width='1'/><line x1='195.6' y1='137.8' x2='200.4' y2='139.4' stroke='#1f2a27' stroke-width='1'/><line x1='192.2' y1='146.6' x2='196.8' y2='148.6' stroke='#1f2a27' stroke-width='1'/><line x1='184.5' y1='153.0' x2='192.3' y2='157.5' stroke='#1f2a27' stroke-width='2'/><line x1='182.8' y1='162.9' x2='186.9' y2='165.8' stroke='#1f2a27' stroke-width='1'/><line x1='176.9' y1='170.2' x2='180.6' y2='173.6' stroke='#1f2a27' stroke-width='1'/><line x1='170.2' y1='176.9' x2='173.6' y2='180.6' stroke='#1f2a27' stroke-width='1'/><line x1='162.9' y1='182.8' x2='165.8' y2='186.9' stroke='#1f2a27' stroke-width='1'/><line x1='153.0' y1='184.5' x2='157.5' y2='192.3' stroke='#1f2a27' stroke-width='2'/><line x1='146.6' y1='192.2' x2='148.6' y2='196.8' stroke='#1f2a27' stroke-width='1'/><line x1='137.8' y1='195.6' x2='139.4' y2='200.4' stroke='#1f2a27' stroke-width='1'/><line x1='128.7' y1='198.0' x2='129.8' y2='202.9' stroke='#1f2a27' stroke-width='1'/><line x1='119.4' y1='199.5' x2='119.9' y2='204.5' stroke='#1f2a27' stroke-width='1'/><line x1='110.0' y1='196.0' x2='110.0' y2='205.0' stroke='#1f2a27' stroke-width='2'/><line x1='100.6' y1='199.5' x2='100.1' y2='204.5' stroke='#1f2a27' stroke-width='1'/><line x1='91.3' y1='198.0' x2='90.2' y2='202.9' stroke='#1f2a27' stroke-width='1'/><line x1='82.2' y1='195.6' x2='80.6' y2='200.4' stroke='#1f2a27' stroke-width='1'/><line x1='73.4' y1='192.2' x2='71.4' y2='196.8' stroke='#1f2a27' stroke-width='1'/><line x1='67.0' y1='184.5' x2='62.5' y2='192.3' stroke='#1f2a27' stroke-width='2'/><line x1='57.1' y1='182.8' x2='54.2' y2='186.9' stroke='#1f2a27' stroke-width='1'/><line x1='49.8' y1='176.9' x2='46.4' y2='180.6' stroke='#1f2a27' stroke-width='1'/><line x1='43.1' y1='170.2' x2='39.4' y2='173.6' stroke='#1f2a27' stroke-width='1'/><line x1='37.2' y1='162.9' x2='33.1' y2='165.8' stroke='#1f2a27' stroke-width='1'/><line x1='35.5' y1='153.0' x2='27.7' y2='157.5' stroke='#1f2a27' stroke-width='2'/><line x1='27.8' y1='146.6' x2='23.2' y2='148.6' stroke='#1f2a27' stroke-width='1'/><line x1='24.4' y1='137.8' x2='19.6' y2='139.4' stroke='#1f2a27' stroke-width='1'/><line x1='22.0' y1='128.7' x2='17.1' y2='129.8' stroke='#1f2a27' stroke-width='1'/><line x1='20.5' y1='119.4' x2='15.5' y2='119.9' stroke='#1f2a27' stroke-width='1'/><line x1='24.0' y1='110.0' x2='15.0' y2='110.0' stroke='#1f2a27' stroke-width='2'/><line x1='20.5' y1='100.6' x2='15.5' y2='100.1' stroke='#1f2a27' stroke-width='1'/><line x1='22.0' y1='91.3' x2='17.1' y2='90.2' stroke='#1f2a27' stroke-width='1'/><line x1='24.4' y1='82.2' x2='19.6' y2='80.6' stroke='#1f2a27' stroke-width='1'/><line x1='27.8' y1='73.4' x2='23.2' y2='71.4' stroke='#1f2a27' stroke-width='1'/><line x1='35.5' y1='67.0' x2='27.7' y2='62.5' stroke='#1f2a27' stroke-width='2'/><line x1='37.2' y1='57.1' x2='33.1' y2='54.2' stroke='#1f2a27' stroke-width='1'/><line x1='43.1' y1='49.8' x2='39.4' y2='46.4' stroke='#1f2a27' stroke-width='1'/><line x1='49.8' y1='43.1' x2='46.4' y2='39.4' stroke='#1f2a27' stroke-width='1'/><line x1='57.1' y1='37.2' x2='54.2' y2='33.1' stroke='#1f2a27' stroke-width='1'/><line x1='67.0' y1='35.5' x2='62.5' y2='27.7' stroke='#1f2a27' stroke-width='2'/><line x1='73.4' y1='27.8' x2='71.4' y2='23.2' stroke='#1f2a27' stroke-width='1'/><line x1='82.2' y1='24.4' x2='80.6' y2='19.6' stroke='#1f2a27' stroke-width='1'/><line x1='91.3' y1='22.0' x2='90.2' y2='17.1' stroke='#1f2a27' stroke-width='1'/><line x1='100.6' y1='20.5' x2='100.1' y2='15.5' stroke='#1f2a27' stroke-width='1'/><line x1='110' y1='110' x2='101.7' y2='62.7' stroke='#1f2a27' stroke-width='7' stroke-linecap='round'/><line x1='110' y1='110' x2='45.9' y2='147.0' stroke='#1f2a27' stroke-width='4' stroke-linecap='round'/><circle cx='110' cy='110' r='6' fill='#1f2a27'/></svg>",
+      "accept": [
+        "20"
+      ],
+      "suffix": "minutes",
+      "explain": "The clock shows <b>11:40</b>. From 11:40 to 12:00 is <b>20 minutes</b>."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "num.measure",
+      "prompt": "The family left home at <b>9:30 am</b>. The drive to the campsite took <b>2 hours and 45 minutes</b>. What time did they arrive?",
+      "options": [
+        "12:15 pm",
+        "11:75 am",
+        "12:45 pm",
+        "11:15 am"
+      ],
+      "answer": 0,
+      "explain": "9:30 + 2 hours = 11:30. 11:30 + 30 minutes = 12:00. 12:00 + 15 minutes = <b>12:15 pm</b>."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "num.fractions",
+      "prompt": "What fraction of the camp flag is shaded?",
+      "figure": "<svg width='300' height='170' viewBox='0 0 300 170'><line x1='20' y1='10' x2='20' y2='165' stroke='#1f2a27' stroke-width='5'/><rect x='24' y='14' width='64' height='60' fill='#e8a33d' stroke='#1f2a27' stroke-width='3'/><rect x='88' y='14' width='64' height='60' fill='#fff' stroke='#1f2a27' stroke-width='3'/><rect x='152' y='14' width='64' height='60' fill='#fff' stroke='#1f2a27' stroke-width='3'/><rect x='216' y='14' width='64' height='60' fill='#fff' stroke='#1f2a27' stroke-width='3'/><rect x='24' y='74' width='64' height='60' fill='#fff' stroke='#1f2a27' stroke-width='3'/><rect x='88' y='74' width='64' height='60' fill='#e8a33d' stroke='#1f2a27' stroke-width='3'/><rect x='152' y='74' width='64' height='60' fill='#e8a33d' stroke='#1f2a27' stroke-width='3'/><rect x='216' y='74' width='64' height='60' fill='#fff' stroke='#1f2a27' stroke-width='3'/></svg>",
+      "options": [
+        "3/8",
+        "3/5",
+        "5/8",
+        "1/3"
+      ],
+      "answer": 0,
+      "explain": "The flag has 8 equal parts and 3 are shaded. That is <b>3/8</b> (three eighths)."
+    },
+    {
+      "id": "q9",
+      "type": "short",
+      "skill": "num.data",
+      "prompt": "Look at the picture graph. How many <b>gold</b> fireworks are in the show?",
+      "figure": "<svg width='380' height='250' viewBox='0 0 380 250' font-family='sans-serif'><text x='190' y='22' font-size='16' text-anchor='middle' fill='#1f2a27' font-weight='700'>Fireworks in the show</text><text x='70' y='65' font-size='15' text-anchor='end' fill='#1f2a27'>Red</text><polygon points='100.0,46.0 103.5,55.1 113.3,55.7 105.7,61.9 108.2,71.3 100.0,66.0 91.8,71.3 94.3,61.9 86.7,55.7 96.5,55.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><polygon points='134.0,46.0 137.5,55.1 147.3,55.7 139.7,61.9 142.2,71.3 134.0,66.0 125.8,71.3 128.3,61.9 120.7,55.7 130.5,55.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><polygon points='168.0,46.0 171.5,55.1 181.3,55.7 173.7,61.9 176.2,71.3 168.0,66.0 159.8,71.3 162.3,61.9 154.7,55.7 164.5,55.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><polygon points='202.0,46.0 205.5,55.1 215.3,55.7 207.7,61.9 210.2,71.3 202.0,66.0 193.8,71.3 196.3,61.9 188.7,55.7 198.5,55.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><text x='70' y='105' font-size='15' text-anchor='end' fill='#1f2a27'>Gold</text><polygon points='100.0,86.0 103.5,95.1 113.3,95.7 105.7,101.9 108.2,111.3 100.0,106.0 91.8,111.3 94.3,101.9 86.7,95.7 96.5,95.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><polygon points='134.0,86.0 137.5,95.1 147.3,95.7 139.7,101.9 142.2,111.3 134.0,106.0 125.8,111.3 128.3,101.9 120.7,95.7 130.5,95.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><polygon points='168.0,86.0 171.5,95.1 181.3,95.7 173.7,101.9 176.2,111.3 168.0,106.0 159.8,111.3 162.3,101.9 154.7,95.7 164.5,95.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><polygon points='202.0,86.0 205.5,95.1 215.3,95.7 207.7,101.9 210.2,111.3 202.0,106.0 193.8,111.3 196.3,101.9 188.7,95.7 198.5,95.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><polygon points='236.0,86.0 239.5,95.1 249.3,95.7 241.7,101.9 244.2,111.3 236.0,106.0 227.8,111.3 230.3,101.9 222.7,95.7 232.5,95.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><polygon points='270.0,86.0 273.5,95.1 283.3,95.7 275.7,101.9 278.2,111.3 270.0,106.0 261.8,111.3 264.3,101.9 256.7,95.7 266.5,95.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><text x='70' y='145' font-size='15' text-anchor='end' fill='#1f2a27'>Green</text><polygon points='100.0,126.0 103.5,135.1 113.3,135.7 105.7,141.9 108.2,151.3 100.0,146.0 91.8,151.3 94.3,141.9 86.7,135.7 96.5,135.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><polygon points='134.0,126.0 137.5,135.1 147.3,135.7 139.7,141.9 142.2,151.3 134.0,146.0 125.8,151.3 128.3,141.9 120.7,135.7 130.5,135.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><polygon points='168.0,126.0 171.5,135.1 181.3,135.7 173.7,141.9 176.2,151.3 168.0,146.0 159.8,151.3 162.3,141.9 154.7,135.7 164.5,135.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><text x='70' y='185' font-size='15' text-anchor='end' fill='#1f2a27'>Blue</text><polygon points='100.0,166.0 103.5,175.1 113.3,175.7 105.7,181.9 108.2,191.3 100.0,186.0 91.8,191.3 94.3,181.9 86.7,175.7 96.5,175.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><polygon points='134.0,166.0 137.5,175.1 147.3,175.7 139.7,181.9 142.2,191.3 134.0,186.0 125.8,191.3 128.3,181.9 120.7,175.7 130.5,175.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><polygon points='168.0,166.0 171.5,175.1 181.3,175.7 173.7,181.9 176.2,191.3 168.0,186.0 159.8,191.3 162.3,181.9 154.7,175.7 164.5,175.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><polygon points='202.0,166.0 205.5,175.1 215.3,175.7 207.7,181.9 210.2,191.3 202.0,186.0 193.8,191.3 196.3,181.9 188.7,175.7 198.5,175.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><polygon points='236.0,166.0 239.5,175.1 249.3,175.7 241.7,181.9 244.2,191.3 236.0,186.0 227.8,191.3 230.3,181.9 222.7,175.7 232.5,175.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><polygon points='130.0,211.0 133.5,220.1 143.3,220.7 135.7,226.9 138.2,236.3 130.0,231.0 121.8,236.3 124.3,226.9 116.7,220.7 126.5,220.1' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><text x='152' y='231' font-size='15' fill='#1f2a27'>= 2 fireworks</text></svg>",
+      "accept": [
+        "12"
+      ],
+      "suffix": "fireworks",
+      "explain": "Each star means 2 fireworks. Gold has 6 stars. 6 × 2 = <b>12</b>."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "num.geometry",
+      "prompt": "This tent is shaped like which 3D object?",
+      "figure": "<svg width='260' height='190' viewBox='0 0 260 190'><polygon points='40,160 100,40 160,160' fill='#7fb77e' stroke='#1f2a27' stroke-width='3'/><polygon points='100,40 200,20 240,130 160,160' fill='#5c9a5b' stroke='#1f2a27' stroke-width='3'/><line x1='200' y1='20' x2='140' y2='130' stroke='#1f2a27' stroke-width='2' stroke-dasharray='6 5'/><line x1='40' y1='160' x2='140' y2='130' stroke='#1f2a27' stroke-width='2' stroke-dasharray='6 5'/><line x1='140' y1='130' x2='240' y2='130' stroke='#1f2a27' stroke-width='2' stroke-dasharray='6 5'/></svg>",
+      "options": [
+        "triangular prism",
+        "triangular pyramid",
+        "cone",
+        "cube"
+      ],
+      "answer": 0,
+      "explain": "It has a triangle at each end joined by rectangles along the sides. That is a <b>triangular prism</b>. A pyramid comes to a point at the top."
+    },
+    {
+      "id": "q11",
+      "type": "short",
+      "skill": "num.patterns",
+      "prompt": "Rockets are set off in a pattern. What number comes next?",
+      "stem": "5, 9, 13, 17, ___",
+      "accept": [
+        "21"
+      ],
+      "explain": "The pattern goes up by 4 each time. 17 + 4 = <b>21</b>."
+    },
+    {
+      "id": "q12",
+      "type": "short",
+      "skill": "num.problem",
+      "prompt": "Dad's backpack weighs 12 kg and Mum's weighs 9 kg. Each of the 2 children carries a 3 kg backpack. What is the total weight of all the backpacks?",
+      "accept": [
+        "27"
+      ],
+      "suffix": "kg",
+      "explain": "Children: 2 × 3 kg = 6 kg. 12 + 9 + 6 = <b>27 kg</b>."
+    }
+  ]
+}
