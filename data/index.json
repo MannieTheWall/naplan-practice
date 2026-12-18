@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-11",
+  "generated": "2026-12-18",
   "sets": [
     {
       "id": "r-001",
@@ -93,6 +93,26 @@
       "file": "sets/reading/r-009-platypus.json"
     },
     {
+      "id": "r-010",
+      "strand": "reading",
+      "title": "Christmas on the Sand",
+      "level": 3,
+      "topic": "Summer Christmas story",
+      "added": "2026-12-18",
+      "count": 10,
+      "file": "sets/reading/r-010-christmas-on-the-sand.json"
+    },
+    {
+      "id": "r-011",
+      "strand": "reading",
+      "title": "Little Penguins Come Home",
+      "level": 3,
+      "topic": "Information text (animals)",
+      "added": "2026-12-18",
+      "count": 10,
+      "file": "sets/reading/r-011-little-penguins.json"
+    },
+    {
       "id": "c-001",
       "strand": "conventions",
       "title": "Spelling Mix 1",
@@ -163,6 +183,16 @@
       "file": "sets/conventions/c-007-space-station.json"
     },
     {
+      "id": "c-008",
+      "strand": "conventions",
+      "title": "Robot Helper Sentences",
+      "level": 3,
+      "topic": "Spelling, punctuation and grammar (a classroom robot)",
+      "added": "2026-12-18",
+      "count": 12,
+      "file": "sets/conventions/c-008-robot-helper.json"
+    },
+    {
       "id": "n-001",
       "strand": "numeracy",
       "title": "Number Power 1",
@@ -231,6 +261,16 @@
       "added": "2026-12-11",
       "count": 12,
       "file": "sets/numeracy/n-007-camping-fireworks.json"
+    },
+    {
+      "id": "n-008",
+      "strand": "numeracy",
+      "title": "Moon Mission Maths",
+      "level": 3,
+      "topic": "Mixed (the Moon)",
+      "added": "2026-12-18",
+      "count": 12,
+      "file": "sets/numeracy/n-008-moon-mission.json"
     }
   ]
 }

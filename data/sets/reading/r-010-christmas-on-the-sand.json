@@ -1,0 +1,189 @@
+{
+  "id": "r-010",
+  "strand": "reading",
+  "title": "Christmas on the Sand",
+  "topic": "Summer Christmas story",
+  "level": 3,
+  "added": "2026-12-18",
+  "passage": {
+    "title": "Christmas on the Sand",
+    "type": "Narrative",
+    "paragraphs": [
+      [
+        "This year, Christmas lunch was going to be at the beach instead of at home.",
+        "Mum said it was far too hot to cook a roast, so everyone would bring a plate of cold food.",
+        "Arjun was not so sure about the idea."
+      ],
+      [
+        "“Christmas is supposed to be at home,” he grumbled as he lifted the esky into the car.",
+        "“What about our Christmas tree and the lights?”",
+        "Mum just smiled and slid a small box with a lid into the boot."
+      ],
+      [
+        "By eleven o'clock, the whole family had set up in the shade of a tall Norfolk pine near the sand.",
+        "Aunty Mel brought a plate of prawns and a huge bowl of mango salad.",
+        "Grandma brought her famous pavlova, covered in strawberries and passionfruit.",
+        "Arjun's little cousin Zara had already built a sandcastle with a paper flag on top."
+      ],
+      [
+        "After lunch, the sun was blazing and the sand burnt Arjun's feet.",
+        "He raced into the water and let the cool waves crash over his shoulders.",
+        "When he came out, he noticed that Grandma was sitting quietly by herself in the shade."
+      ],
+      [
+        "“Are you all right, Grandma?” Arjun asked.",
+        "“I was just remembering my first Christmas in Australia,” she said.",
+        "“It was snowing when I left England, and I could not believe people ate Christmas lunch on the beach.”",
+        "“I felt so homesick that I could hardly eat a thing.”"
+      ],
+      [
+        "Then Mum opened the mystery box.",
+        "Inside were the battery fairy lights from their Christmas tree, a string of tinsel and a bundle of paper snowflakes.",
+        "Arjun and Zara wound the lights around the trunk of the Norfolk pine and hung the snowflakes from its lowest branches.",
+        "Grandma laughed so hard that she had to wipe her eyes."
+      ],
+      [
+        "As the sun went down, the little lights twinkled on the tree.",
+        "“Maybe Christmas isn't about where you are,” Arjun said, leaning on Grandma's shoulder.",
+        "“It's about who you are with.”"
+      ]
+    ],
+    "glossary": {
+      "esky": "a box that keeps food and drinks cold",
+      "Norfolk pine": "a very tall pine tree that often grows near Australian beaches",
+      "pavlova": "a dessert made of crunchy, fluffy meringue, often topped with cream and fruit",
+      "blazing": "very hot and bright",
+      "homesick": "sad because you miss your home and the people and places there",
+      "tinsel": "shiny, sparkly strips used to decorate a Christmas tree"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "reading.literal",
+      "prompt": "Why was Christmas lunch going to be at the beach this year?",
+      "options": [
+        "It was too hot to cook a roast",
+        "Their oven was broken",
+        "Grandma lived at the beach",
+        "Arjun asked to go there"
+      ],
+      "answer": 0,
+      "explain": "“Mum said it was far too hot to cook a roast, so everyone would bring a plate of cold food.”"
+    },
+    {
+      "id": "q2",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap a sentence that shows Arjun did <b>not</b> like the beach plan at first.",
+      "answer": [
+        2,
+        3
+      ],
+      "explain": "Arjun “was not so sure about the idea” and he <i>grumbled</i> that Christmas is supposed to be at home."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Mum <b>smiled</b> and slid a small box into the car. What was she probably planning?",
+      "options": [
+        "To bring some of their Christmas decorations to the beach",
+        "To hide Arjun's presents from him",
+        "To keep the prawns cold",
+        "To collect shells at the beach"
+      ],
+      "answer": 0,
+      "explain": "Arjun was worried about missing the tree and the lights. Later the box turns out to hold the fairy lights, tinsel and snowflakes. Mum had a plan to cheer him up."
+    },
+    {
+      "id": "q4",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that shows how <b>hot</b> it was after lunch.",
+      "answer": [
+        10
+      ],
+      "explain": "“After lunch, the sun was blazing and the sand burnt Arjun's feet.” Sand only burns your feet on a very hot day."
+    },
+    {
+      "id": "q5",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap a sentence that tells you Grandma did <b>not</b> grow up in Australia.",
+      "answer": [
+        14,
+        15
+      ],
+      "explain": "Grandma talks about her <i>first</i> Christmas in Australia and says it was snowing when she <i>left England</i>."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why was Grandma sitting quietly by herself?",
+      "options": [
+        "She was remembering feeling sad at her first Australian Christmas",
+        "She was tired of eating pavlova",
+        "She was angry with Arjun",
+        "She wanted to go for a swim"
+      ],
+      "answer": 0,
+      "explain": "Grandma says she was “just remembering” her first Christmas in Australia, when she felt so homesick she could hardly eat."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "reading.vocab",
+      "prompt": "Grandma felt <b>homesick</b>. What does this mean?",
+      "options": [
+        "She was sad because she missed her home",
+        "She was sick from eating too much",
+        "She wanted to stay home from the beach",
+        "She was excited about her new home"
+      ],
+      "answer": 0,
+      "explain": "<i>Homesick</i> means feeling sad because you miss your home and the people and places there."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Grandma laughed so hard she had to wipe her eyes. Why do you think the <b>paper snowflakes</b> made her so happy?",
+      "options": [
+        "They reminded her of the snowy Christmases she used to miss",
+        "She thought the snowflakes were falling down",
+        "She was cold in the shade",
+        "She wanted to go back to England straight away"
+      ],
+      "answer": 0,
+      "explain": "Grandma had missed the snow at her first Australian Christmas. The paper snowflakes brought a little bit of snow to the beach, which made her laugh with joy."
+    },
+    {
+      "id": "q9",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap a sentence that shows Arjun has <b>changed his mind</b> about Christmas by the end.",
+      "answer": [
+        22,
+        23
+      ],
+      "explain": "At the start Arjun said Christmas is supposed to be at home. At the end he says it is about <i>who you are with</i>, not where you are."
+    },
+    {
+      "id": "q10",
+      "type": "order",
+      "skill": "reading.sequence",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "The family set up under the Norfolk pine.",
+        "Arjun swam in the cool waves.",
+        "Grandma talked about her first Christmas in Australia.",
+        "Mum opened the mystery box.",
+        "The little lights twinkled as the sun went down."
+      ],
+      "explain": "The story goes: lunch under the pine, a swim, Grandma's memory, the mystery box, then sunset."
+    }
+  ]
+}
