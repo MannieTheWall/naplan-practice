@@ -1,0 +1,181 @@
+{
+  "id": "r-011",
+  "strand": "reading",
+  "title": "Little Penguins Come Home",
+  "topic": "Information text (animals)",
+  "level": 3,
+  "added": "2026-12-18",
+  "passage": {
+    "title": "Little Penguins Come Home",
+    "type": "Information text",
+    "paragraphs": [
+      [
+        "Little penguins are the smallest penguins in the world.",
+        "An adult is only about 33 centimetres tall, which is just a little taller than a school ruler.",
+        "They live along the southern coasts of Australia and New Zealand.",
+        "Their feathers are slate blue on their backs and white on their fronts."
+      ],
+      [
+        "Little penguins spend most of the day at sea, hunting for food.",
+        "They dive under the water to catch small fish and squid.",
+        "They cannot fly, but they use their stiff flippers like paddles to zoom through the water.",
+        "Their colours help them hide, because their blue backs blend in with the dark sea and their white fronts blend in with the bright sky."
+      ],
+      [
+        "When the sun sets, the penguins return to the beach.",
+        "They gather in the water in small groups called rafts before they come ashore.",
+        "Coming home in the dark helps keep them safe from hungry seabirds.",
+        "Then they waddle up the sand to their burrows in the sand dunes."
+      ],
+      [
+        "A burrow is a small tunnel that the penguins dig in the sand or find under bushes and rocks.",
+        "Both parents take turns to sit on the eggs and to bring food back for the chicks.",
+        "The chicks wait in the burrow all day and call loudly when their parents come home."
+      ],
+      [
+        "Once a year, little penguins lose their old feathers and grow new ones.",
+        "This is called moulting, and it takes about two or three weeks.",
+        "While they are moulting, they cannot go into the sea, because their feathers are not waterproof.",
+        "They must eat lots of extra food before they start."
+      ],
+      [
+        "Today, little penguins face many dangers on land.",
+        "Foxes, dogs and cats can attack them, and cars can hit them as they cross roads near the beach.",
+        "You can help by keeping dogs on a lead at the beach and taking your rubbish home.",
+        "If you are lucky enough to see little penguins coming home, watch quietly and never shine a torch at them."
+      ]
+    ],
+    "glossary": {
+      "slate": "a dark blue-grey colour, like a kind of rock",
+      "flippers": "flat, stiff wings that penguins use for swimming",
+      "blend in": "look so much like the things around you that you are hard to see",
+      "rafts": "groups of penguins floating together on the water",
+      "ashore": "onto the land from the water",
+      "burrows": "holes or tunnels where animals live",
+      "moulting": "losing old feathers so new ones can grow"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that explains how little penguins move fast <b>under the water</b>.",
+      "answer": [
+        6
+      ],
+      "explain": "“They cannot fly, but they use their stiff flippers like paddles to zoom through the water.”"
+    },
+    {
+      "id": "q2",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that explains how the penguins' <b>colours</b> help keep them safe at sea.",
+      "answer": [
+        7
+      ],
+      "explain": "Their blue backs blend in with the dark sea and their white fronts blend in with the bright sky, so they are hard to spot."
+    },
+    {
+      "id": "q3",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you <b>why</b> the penguins come home after dark.",
+      "answer": [
+        10
+      ],
+      "explain": "“Coming home in the dark helps keep them safe from hungry seabirds.”"
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "reading.vocab",
+      "prompt": "The penguins gather in rafts before they come <b>ashore</b>. What does <i>ashore</i> mean?",
+      "options": [
+        "Onto the land from the water",
+        "Far out to sea",
+        "Down into a burrow",
+        "Up into the sky"
+      ],
+      "answer": 0,
+      "explain": "<i>Ashore</i> means onto the shore, the land next to the sea."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "The chicks call loudly when their parents come home. Why do you think they do this?",
+      "options": [
+        "They are hungry and want their parents to find them and feed them",
+        "They want to scare their parents away",
+        "They are calling the seabirds",
+        "They want to go out to sea"
+      ],
+      "answer": 0,
+      "explain": "The chicks wait all day while their parents hunt. The parents bring food back, so the chicks call to be found and fed."
+    },
+    {
+      "id": "q6",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you why penguins <b>cannot swim</b> while they are moulting.",
+      "answer": [
+        17
+      ],
+      "explain": "“While they are moulting, they cannot go into the sea, because their feathers are not waterproof.”"
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why do little penguins need to eat lots of extra food <b>before</b> they moult?",
+      "options": [
+        "They cannot go to sea to catch food while they are moulting",
+        "Their new feathers are made of fish",
+        "They need to grow taller first",
+        "The chicks eat all their food"
+      ],
+      "answer": 0,
+      "explain": "Moulting takes a few weeks and they cannot go into the sea. So they must eat a lot first, because they cannot hunt while they wait."
+    },
+    {
+      "id": "q8",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap a sentence that tells readers what <b>they</b> can do to help little penguins.",
+      "answer": [
+        21,
+        22
+      ],
+      "explain": "The author tells us to keep dogs on a lead, take rubbish home, watch quietly and never shine a torch at the penguins."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "reading.purpose",
+      "prompt": "Why did the author write the <b>last paragraph</b>?",
+      "options": [
+        "To explain the dangers penguins face and how people can help",
+        "To describe what penguins eat",
+        "To tell a funny story about a penguin",
+        "To explain how penguins grow new feathers"
+      ],
+      "answer": 0,
+      "explain": "The last paragraph lists dangers like foxes and cars, then tells readers what they can do to help."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "A family wants to watch little penguins come home. Which plan is <b>best</b>?",
+      "options": [
+        "Arrive before sunset, sit quietly and keep torches off",
+        "Arrive at lunchtime to see them come out of the sea",
+        "Bring their dog so it can meet the penguins",
+        "Shine a bright torch so everyone can see them"
+      ],
+      "answer": 0,
+      "explain": "Penguins come ashore after the sun sets. The text says to watch quietly, never shine a torch, and keep dogs away."
+    }
+  ]
+}

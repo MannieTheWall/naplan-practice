@@ -1,0 +1,157 @@
+{
+  "id": "c-008",
+  "strand": "conventions",
+  "title": "Robot Helper Sentences",
+  "topic": "Spelling, punctuation and grammar (a classroom robot)",
+  "level": 3,
+  "added": "2026-12-18",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "machine",
+      "sentence": "The robot is a clever machine.",
+      "explain": "ma-<b>ch</b>-<b>ine</b>. In <i>machine</i>, <b>ch</b> makes a <i>sh</i> sound and <b>ine</b> sounds like <i>een</i>."
+    },
+    {
+      "id": "q2",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "button",
+      "sentence": "Press the green button to start the robot.",
+      "explain": "bu-<b>tt</b>-<b>on</b>. It has a double <b>t</b> in the middle and ends in <b>on</b>."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "science",
+      "sentence": "We built the robot in our science lesson.",
+      "explain": "<b>sc</b>-i-en-<b>ce</b>. It starts with <b>sc</b> (the c is silent) and ends in <b>ce</b>."
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "The robot was very <u>usefull</u> in the library.",
+      "accept": [
+        "useful"
+      ],
+      "explain": "<b>use</b> + <b>ful</b>. The ending <i>ful</i> only has <b>one l</b>."
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "Our teacher said the new robot was <u>diffrent</u> from the old one.",
+      "accept": [
+        "different"
+      ],
+      "explain": "dif-<b>fer</b>-ent. Say all three parts slowly: <i>dif-fer-ent</i>. Don't forget the <b>e</b> in the middle."
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is wrong. Type the correct word.",
+      "stem": "The robot rolled <u>threw</u> the classroom door.",
+      "accept": [
+        "through"
+      ],
+      "explain": "<b>through</b> means in one side and out the other. <b>threw</b> is the past of <i>throw</i>, like <i>he threw the ball</i>."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses an apostrophe correctly?",
+      "options": [
+        "The robot doesn't like getting wet.",
+        "The robot does'nt like getting wet.",
+        "The robot doesnt like getting wet.",
+        "The robot doe'snt like getting wet."
+      ],
+      "answer": 0,
+      "explain": "<i>doesn't</i> is short for <i>does not</i>. The apostrophe goes where the letter <b>o</b> is left out: does<b>n't</b>."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses speech marks correctly?",
+      "options": [
+        "“Stop right there!” beeped the robot.",
+        "“Stop right there! beeped the robot.”",
+        "Stop right there! “beeped the robot.”",
+        "“Stop right there” beeped the robot!"
+      ],
+      "answer": 0,
+      "explain": "Only the robot's words and the exclamation mark go inside the speech marks. <i>beeped the robot.</i> goes outside and ends with a full stop."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "These words should be <b>three</b> sentences. Which one has the full stops and capitals in the right places?",
+      "stem": "our robot is called bolt it helps us tidy the room at home time it plugs itself in",
+      "options": [
+        "Our robot is called Bolt. It helps us tidy the room. At home time it plugs itself in.",
+        "Our robot. Is called Bolt it helps us tidy the room. At home time it plugs itself in.",
+        "Our robot is called Bolt it helps. Us tidy the room at home time. It plugs itself in.",
+        "Our robot is called. Bolt it helps us tidy the room at home. Time it plugs itself in."
+      ],
+      "answer": 0,
+      "explain": "<i>Our robot is called Bolt.</i> <i>It helps us tidy the room.</i> <i>At home time it plugs itself in.</i> Each one makes sense on its own."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses commas correctly?",
+      "options": [
+        "The robot sorted pencils, rulers, glue sticks and scissors.",
+        "The robot sorted, pencils, rulers, glue sticks and scissors.",
+        "The robot sorted pencils rulers, glue sticks, and, scissors.",
+        "The robot, sorted pencils rulers glue sticks and scissors."
+      ],
+      "answer": 0,
+      "explain": "In a list, put a comma between the things. Before the last thing, use <b>and</b> instead of a comma."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word goes in the gap?",
+      "stem": "The two robots ___ charging in the corner when the bell rang.",
+      "options": [
+        "were",
+        "was",
+        "is",
+        "be"
+      ],
+      "answer": 0,
+      "explain": "<i>robots</i> means more than one, and <i>rang</i> tells us it is in the past. So we use <b>were</b>."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word goes in the gap?",
+      "stem": "The robot rolled ___ across the wet floor so it would not slip.",
+      "options": [
+        "slowly",
+        "slow",
+        "slower",
+        "slowest"
+      ],
+      "answer": 0,
+      "explain": "<b>slowly</b> tells us <i>how</i> the robot rolled. Words that describe how something is done often end in <b>ly</b>."
+    }
+  ]
+}
