@@ -1,0 +1,178 @@
+{
+  "id": "r-012",
+  "strand": "reading",
+  "title": "The Monkey and the Crocodile",
+  "topic": "Indian folk tale",
+  "level": 3,
+  "added": "2026-12-27",
+  "passage": {
+    "title": "The Monkey and the Crocodile",
+    "type": "Narrative",
+    "paragraphs": [
+      [
+        "Long ago, a monkey called Kapi lived in a tall jamun tree beside a wide river.",
+        "The tree was heavy with sweet purple fruit, and Kapi ate as much as he liked.",
+        "One hot afternoon, a tired crocodile crawled out of the water to rest in the shade."
+      ],
+      [
+        "“You look hungry,” said Kapi, and he dropped some ripe fruit down to the crocodile.",
+        "The crocodile gulped it down and smiled with all his sharp teeth.",
+        "After that, he visited the tree every day, and the two of them became good friends.",
+        "Each evening, Kapi gave him extra fruit to take home to his wife."
+      ],
+      [
+        "The crocodile's wife loved the sweet fruit, but she was greedy.",
+        "“If the monkey eats this fruit every day, his heart must be the sweetest thing of all,” she said.",
+        "“Bring him to me, so that I can eat it.”",
+        "The crocodile did not want to trick his friend, but he was afraid of making his wife angry."
+      ],
+      [
+        "The next day, the crocodile invited Kapi to his home for dinner.",
+        "“I can't swim,” said Kapi.",
+        "“Then climb onto my back, and I will carry you across,” said the crocodile.",
+        "Halfway across the river, where the water was deep and dark, the crocodile began to sink lower.",
+        "“I'm sorry, my friend, but my wife wants to eat your heart,” he said."
+      ],
+      [
+        "Kapi's knees shook, but he kept his voice calm.",
+        "“Oh dear, why didn't you tell me before?” he said with a laugh.",
+        "“Monkeys always leave their hearts at home in their tree.”",
+        "“Take me back, and I will fetch it for you.”",
+        "The foolish crocodile believed him and swam all the way back to the bank."
+      ],
+      [
+        "As soon as they reached the bank, Kapi leapt into the highest branch.",
+        "“My heart was inside me the whole time!” he called down.",
+        "“A real friend would never trick me, so you will not get any more fruit from this tree.”",
+        "The crocodile slid back into the river, hungry and ashamed.",
+        "From that day on, Kapi was still kind to everyone, but he chose his friends carefully."
+      ]
+    ],
+    "glossary": {
+      "jamun": "a tree from India with small, sweet, dark purple fruit",
+      "gulped": "swallowed quickly in big mouthfuls",
+      "greedy": "wanting much more than you need",
+      "calm": "quiet and not upset or worried",
+      "fetch": "go and get something and bring it back",
+      "bank": "the land along the side of a river",
+      "ashamed": "feeling bad because you did something wrong"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that shows Kapi was <b>kind</b> to the crocodile the very first time they met.",
+      "answer": [3],
+      "explain": "“You look hungry,” said Kapi, and he dropped some ripe fruit down to the crocodile. He shared his food with a stranger."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why did the crocodile's wife think the monkey's heart would taste <b>sweet</b>?",
+      "options": [
+        "Because the monkey ate sweet fruit every day",
+        "Because the crocodile told her it was sweet",
+        "Because monkeys always have sugar in their trees",
+        "Because she had eaten a monkey before"
+      ],
+      "answer": 0,
+      "explain": "She said that if the monkey eats the sweet fruit every day, his heart must be sweet too. That is her (silly) reason."
+    },
+    {
+      "id": "q3",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "The crocodile did not want to trick Kapi. Tap the sentence that tells you <b>why he did it anyway</b>.",
+      "answer": [10],
+      "explain": "“The crocodile did not want to trick his friend, but he was afraid of making his wife angry.”"
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why did the crocodile wait until they were <b>halfway across the river</b> to tell Kapi the truth?",
+      "options": [
+        "Kapi could not swim, so he could not escape there",
+        "The crocodile was too tired to talk before then",
+        "The crocodile's wife was waiting in the middle of the river",
+        "He wanted to show Kapi the deep water"
+      ],
+      "answer": 0,
+      "explain": "Kapi had said, “I can't swim.” In the deep water, Kapi could not get away, so the crocodile thought his plan was safe."
+    },
+    {
+      "id": "q5",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Kapi did not <i>say</i> he was scared. Tap the sentence that <b>shows</b> he was scared.",
+      "answer": [16],
+      "explain": "“Kapi's knees shook, but he kept his voice calm.” Shaking knees show fear, even though he hid it."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why did Kapi say that monkeys leave their hearts at home in their tree?",
+      "options": [
+        "To trick the crocodile into taking him back to land",
+        "Because it was true",
+        "Because he wanted to get more fruit for the crocodile's wife",
+        "Because he forgot where his heart was"
+      ],
+      "answer": 0,
+      "explain": "Kapi made up a clever story. If the crocodile believed it, he would swim back to the bank, and Kapi could escape."
+    },
+    {
+      "id": "q7",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that proves Kapi's story about his heart was <b>not true</b>.",
+      "answer": [22],
+      "explain": "“My heart was inside me the whole time!” Kapi only said it was in the tree so he could escape."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "reading.vocab",
+      "prompt": "At the end, the crocodile felt <b>ashamed</b>. What does <i>ashamed</i> mean?",
+      "options": [
+        "Feeling bad about something wrong you did",
+        "Feeling very hungry",
+        "Feeling proud and happy",
+        "Feeling sleepy after a long swim"
+      ],
+      "answer": 0,
+      "explain": "The crocodile had tried to trick his good friend. <i>Ashamed</i> means feeling bad because you did something wrong."
+    },
+    {
+      "id": "q9",
+      "type": "order",
+      "skill": "reading.sequence",
+      "prompt": "Put these events in the order they happened in the story.",
+      "items": [
+        "Kapi shared fruit with the crocodile.",
+        "The wife asked for the monkey's heart.",
+        "Kapi rode on the crocodile's back.",
+        "Kapi leapt into the highest branch."
+      ],
+      "explain": "First the friendship, then the wife's greedy plan, then the ride across the river, and last Kapi's escape up the tree."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "reading.purpose",
+      "prompt": "What is the <b>main lesson</b> of this story?",
+      "options": [
+        "Stay calm and think quickly when you are in danger",
+        "Never eat fruit that grows near a river",
+        "Crocodiles are better swimmers than monkeys",
+        "Always do what other people tell you"
+      ],
+      "answer": 0,
+      "explain": "Kapi was scared, but he stayed calm and thought of a clever plan. That is what saved him."
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": "n-009",
+  "strand": "numeracy",
+  "title": "Soccer Tournament Maths",
+  "topic": "Mixed (a soccer tournament)",
+  "level": 3,
+  "added": "2026-12-27",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "short",
+      "skill": "num.number",
+      "prompt": "The stadium has <b>5372</b> seats. What is the <b>value</b> of the digit <b>3</b>?",
+      "accept": [
+        "300"
+      ],
+      "explain": "5372 = 5 thousands, <b>3 hundreds</b>, 7 tens and 2 ones. So the 3 is worth <b>300</b>."
+    },
+    {
+      "id": "q2",
+      "type": "short",
+      "skill": "num.problem",
+      "prompt": "The Reds scored <b>3 goals</b> in each of their 4 games. The Blues scored <b>2, 5, 0 and 4</b> goals. How many <b>more</b> goals did the Reds score altogether?",
+      "suffix": "goals",
+      "accept": [
+        "1"
+      ],
+      "explain": "Reds: 4 × 3 = 12. Blues: 2 + 5 + 0 + 4 = 11. 12 − 11 = <b>1</b>."
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "skill": "num.operations",
+      "prompt": "<b>148</b> children came to the tournament. <b>59</b> went home at lunchtime. How many children stayed?",
+      "suffix": "children",
+      "accept": [
+        "89"
+      ],
+      "explain": "148 − 60 = 88. We took away 1 too many, so add it back: 88 + 1 = <b>89</b>."
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "skill": "num.operations",
+      "prompt": "There are <b>63</b> players. Each team has <b>7</b> players. How many teams are there?",
+      "suffix": "teams",
+      "accept": [
+        "9"
+      ],
+      "explain": "63 ÷ 7 = <b>9</b>, because 9 × 7 = 63."
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "skill": "num.fractions",
+      "prompt": "The coach has these 12 balls. <b>One third</b> of them are new. How many balls are new?",
+      "figure": "<svg width='260' height='200' viewBox='0 0 260 200'><circle cx='40' cy='40' r='22' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='40' cy='40' r='7.7' fill='#1f2a27'/><circle cx='100' cy='40' r='22' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='100' cy='40' r='7.7' fill='#1f2a27'/><circle cx='160' cy='40' r='22' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='160' cy='40' r='7.7' fill='#1f2a27'/><circle cx='220' cy='40' r='22' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='220' cy='40' r='7.7' fill='#1f2a27'/><circle cx='40' cy='100' r='22' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='40' cy='100' r='7.7' fill='#1f2a27'/><circle cx='100' cy='100' r='22' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='100' cy='100' r='7.7' fill='#1f2a27'/><circle cx='160' cy='100' r='22' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='160' cy='100' r='7.7' fill='#1f2a27'/><circle cx='220' cy='100' r='22' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='220' cy='100' r='7.7' fill='#1f2a27'/><circle cx='40' cy='160' r='22' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='40' cy='160' r='7.7' fill='#1f2a27'/><circle cx='100' cy='160' r='22' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='100' cy='160' r='7.7' fill='#1f2a27'/><circle cx='160' cy='160' r='22' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='160' cy='160' r='7.7' fill='#1f2a27'/><circle cx='220' cy='160' r='22' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='220' cy='160' r='7.7' fill='#1f2a27'/></svg>",
+      "suffix": "balls",
+      "accept": [
+        "4"
+      ],
+      "explain": "One third means share into 3 equal groups. 12 ÷ 3 = <b>4</b>. Each row of the picture has 4 balls."
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "skill": "num.money",
+      "prompt": "A team buys <b>3</b> drink bottles for <b>$2.50</b> each. They pay with a <b>$10</b> note. How much change do they get?",
+      "prefix": "$",
+      "accept": [
+        "2.50",
+        "2.5"
+      ],
+      "explain": "3 × $2.50 = $7.50. $10.00 − $7.50 = <b>$2.50</b>."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "num.measure",
+      "prompt": "A game starts at <b>2:50 pm</b>. It has two halves of <b>20 minutes</b> and a <b>10-minute</b> break in the middle. What time does the game end?",
+      "options": [
+        "3:40 pm",
+        "3:30 pm",
+        "3:20 pm",
+        "2:90 pm"
+      ],
+      "answer": 0,
+      "explain": "20 + 10 + 20 = 50 minutes. 2:50 + 10 minutes = 3:00. 3:00 + 40 more minutes = <b>3:40 pm</b>."
+    },
+    {
+      "id": "q8",
+      "type": "short",
+      "skill": "num.measure",
+      "prompt": "The pitch is <b>100 metres</b> long. Sam jogs from one end to the other <b>4 times</b>. How many <b>more</b> metres must he jog to make <b>1 kilometre</b>?",
+      "suffix": "metres",
+      "accept": [
+        "600"
+      ],
+      "explain": "Sam has jogged 4 × 100 = 400 m. 1 kilometre = 1000 m. 1000 − 400 = <b>600 m</b>."
+    },
+    {
+      "id": "q9",
+      "type": "short",
+      "skill": "num.data",
+      "prompt": "Look at the picture graph. How many more goals did <b>Chen</b> score than <b>Ben</b>?",
+      "figure": "<svg width='380' height='250' viewBox='0 0 380 250' font-family='sans-serif'><text x='190' y='24' font-size='16' font-weight='700' text-anchor='middle' fill='#1f2a27'>Goals scored this season</text><line x1='20' y1='80' x2='360' y2='80' stroke='#c9d1cf' stroke-width='1'/><text x='20' y='66' font-size='15' fill='#1f2a27'>Asha</text><circle cx='110' cy='60' r='13' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='110' cy='60' r='4.5' fill='#1f2a27'/><circle cx='144' cy='60' r='13' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='144' cy='60' r='4.5' fill='#1f2a27'/><circle cx='178' cy='60' r='13' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='178' cy='60' r='4.5' fill='#1f2a27'/><circle cx='212' cy='60' r='13' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='212' cy='60' r='4.5' fill='#1f2a27'/><line x1='20' y1='120' x2='360' y2='120' stroke='#c9d1cf' stroke-width='1'/><text x='20' y='106' font-size='15' fill='#1f2a27'>Ben</text><circle cx='110' cy='100' r='13' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='110' cy='100' r='4.5' fill='#1f2a27'/><circle cx='144' cy='100' r='13' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='144' cy='100' r='4.5' fill='#1f2a27'/><line x1='20' y1='160' x2='360' y2='160' stroke='#c9d1cf' stroke-width='1'/><text x='20' y='146' font-size='15' fill='#1f2a27'>Chen</text><circle cx='110' cy='140' r='13' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='110' cy='140' r='4.5' fill='#1f2a27'/><circle cx='144' cy='140' r='13' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='144' cy='140' r='4.5' fill='#1f2a27'/><circle cx='178' cy='140' r='13' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='178' cy='140' r='4.5' fill='#1f2a27'/><circle cx='212' cy='140' r='13' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='212' cy='140' r='4.5' fill='#1f2a27'/><circle cx='246' cy='140' r='13' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='246' cy='140' r='4.5' fill='#1f2a27'/><line x1='20' y1='200' x2='360' y2='200' stroke='#c9d1cf' stroke-width='1'/><text x='20' y='186' font-size='15' fill='#1f2a27'>Dana</text><circle cx='110' cy='180' r='13' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='110' cy='180' r='4.5' fill='#1f2a27'/><circle cx='144' cy='180' r='13' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='144' cy='180' r='4.5' fill='#1f2a27'/><circle cx='178' cy='180' r='13' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='178' cy='180' r='4.5' fill='#1f2a27'/><circle cx='130' cy='232' r='11' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><circle cx='130' cy='232' r='3.8' fill='#1f2a27'/><text x='150' y='237' font-size='15' fill='#1f2a27'>= 2 goals</text></svg>",
+      "suffix": "goals",
+      "accept": [
+        "6"
+      ],
+      "explain": "Each ball means 2 goals. Chen: 5 balls = 10 goals. Ben: 2 balls = 4 goals. 10 − 4 = <b>6</b>."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "num.data",
+      "prompt": "A bag holds <b>5 red</b> bibs, <b>2 blue</b> bibs and <b>1 yellow</b> bib. The coach takes one out without looking. Which colour is she <b>most likely</b> to get?",
+      "options": [
+        "Red",
+        "Blue",
+        "Yellow",
+        "They are all equally likely"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "There are more red bibs than any other colour (5 out of 8), so <b>red</b> is most likely."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "num.geometry",
+      "prompt": "Mia stands in the middle, facing the <b>Goal</b>. She makes a <b>three-quarter turn clockwise</b>. What is she facing now?",
+      "figure": "<svg width='280' height='260' viewBox='0 0 280 260' font-family='sans-serif'><circle cx='140' cy='130' r='70' fill='none' stroke='#c9d1cf' stroke-width='2' stroke-dasharray='6 5'/><line x1='140' y1='130' x2='140' y2='78' stroke='#e8a33d' stroke-width='5'/><polygon points='140,64 130,82 150,82' fill='#e8a33d'/><circle cx='140' cy='130' r='14' fill='#6c8ebf' stroke='#1f2a27' stroke-width='2'/><text x='140' y='40' font-size='17' font-weight='700' text-anchor='middle' fill='#1f2a27'>Goal</text><text x='242' y='136' font-size='17' font-weight='700' text-anchor='middle' fill='#1f2a27'>Bench</text><text x='140' y='236' font-size='17' font-weight='700' text-anchor='middle' fill='#1f2a27'>Car park</text><text x='38' y='136' font-size='17' font-weight='700' text-anchor='middle' fill='#1f2a27'>Canteen</text></svg>",
+      "options": [
+        "Canteen",
+        "Bench",
+        "Car park",
+        "Goal"
+      ],
+      "answer": 0,
+      "explain": "Clockwise goes the same way as clock hands. A quarter turn → Bench, half turn → Car park, three-quarter turn → <b>Canteen</b>."
+    },
+    {
+      "id": "q12",
+      "type": "short",
+      "skill": "num.patterns",
+      "prompt": "The team shirts follow a number pattern. What number comes next?",
+      "stem": "3, 7, 11, 15, ___",
+      "accept": [
+        "19"
+      ],
+      "explain": "Each number is 4 more than the one before. 15 + 4 = <b>19</b>."
+    }
+  ]
+}

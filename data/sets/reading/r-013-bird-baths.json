@@ -1,0 +1,173 @@
+{
+  "id": "r-013",
+  "strand": "reading",
+  "title": "Give the Birds a Drink!",
+  "topic": "Persuasive text (backyard birds in summer)",
+  "level": 3,
+  "added": "2026-12-27",
+  "passage": {
+    "title": "Give the Birds a Drink!",
+    "type": "Persuasive text",
+    "paragraphs": [
+      [
+        "Every summer, the hot sun dries up puddles, creeks and ponds across Australia.",
+        "For birds, this can be a real emergency.",
+        "I believe every backyard should have a bird bath, and here are my reasons."
+      ],
+      [
+        "Firstly, birds need water to stay alive in the heat.",
+        "Unlike people, birds cannot sweat, so they cool down by panting and by splashing in water.",
+        "On days over 40 degrees, birds that cannot find water can become weak and even fall out of trees."
+      ],
+      [
+        "Secondly, a bird bath is cheap and easy to make.",
+        "You do not need to buy anything fancy.",
+        "A wide, shallow dish, such as an old plant saucer, filled with clean water works perfectly.",
+        "Put a few stones in the middle so that small birds and bees have somewhere to stand."
+      ],
+      [
+        "Thirdly, bird baths are fun to watch.",
+        "Last summer, I put one under our lemon tree.",
+        "Within a week, honeyeaters, magpies and even a pair of rainbow lorikeets were visiting every morning.",
+        "My brother now counts the visitors before breakfast and draws them in his notebook."
+      ],
+      [
+        "Some people say that bird baths attract cats.",
+        "That can be true if the bath is on the ground next to a bush where a cat can hide.",
+        "The answer is to put your bath up high, in an open spot where birds can see danger coming."
+      ],
+      [
+        "Remember to keep the water clean by tipping it out and refilling it every day or two.",
+        "It only takes one minute, but it could save a life.",
+        "So this summer, please put out a bird bath.",
+        "Your feathered neighbours will thank you!"
+      ]
+    ],
+    "glossary": {
+      "emergency": "a dangerous problem that needs help straight away",
+      "panting": "breathing quickly with the mouth open to cool down",
+      "shallow": "not deep",
+      "honeyeaters": "small Australian birds that drink nectar from flowers",
+      "lorikeets": "small, very colourful parrots",
+      "attract": "make something want to come closer"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "reading.purpose",
+      "prompt": "What does the writer want readers to <b>do</b>?",
+      "options": [
+        "Put a bird bath in their backyard",
+        "Keep birds as pets",
+        "Plant a lemon tree",
+        "Count birds before breakfast"
+      ],
+      "answer": 0,
+      "explain": "This is a persuasive text. The writer gives reasons and ends with “please put out a bird bath.”"
+    },
+    {
+      "id": "q2",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence where the writer <b>first</b> tells you their opinion.",
+      "answer": [2],
+      "explain": "“I believe every backyard should have a bird bath.” Words like <i>I believe</i> show an opinion."
+    },
+    {
+      "id": "q3",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that explains <b>how birds cool down</b>.",
+      "answer": [4],
+      "explain": "Birds cannot sweat, so they cool down by panting and by splashing in water."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "The writer says to use a <b>shallow</b> dish with stones in it. Why would a deep bucket of water be a <b>bad</b> bird bath?",
+      "options": [
+        "Small birds could fall in and have nowhere to stand",
+        "Deep water is too cold to drink",
+        "Birds only like drinking from plant saucers",
+        "A bucket is too expensive to buy"
+      ],
+      "answer": 0,
+      "explain": "The stones give small birds “somewhere to stand.” In deep water, a small bird could slip in and not get out."
+    },
+    {
+      "id": "q5",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that gives a reason why some people <b>do not</b> want bird baths.",
+      "answer": [14],
+      "explain": "“Some people say that bird baths attract cats.” The writer shares the other side, then answers it."
+    },
+    {
+      "id": "q6",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you how to keep birds at the bath <b>safe from cats</b>.",
+      "answer": [16],
+      "explain": "Put the bath up high, in an open spot where birds can see danger coming."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why does the writer tell us about the bird bath under <b>their own</b> lemon tree?",
+      "options": [
+        "To show that a bird bath really does bring birds",
+        "To tell us that lemons are good for birds",
+        "To explain how to grow a lemon tree",
+        "To show that magpies are scary"
+      ],
+      "answer": 0,
+      "explain": "A true example from the writer's own life makes the reason more believable: within a week, lots of birds were visiting."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "reading.language",
+      "prompt": "The writer starts paragraphs with <b>Firstly</b>, <b>Secondly</b> and <b>Thirdly</b>. Why?",
+      "options": [
+        "To help the reader follow each reason in order",
+        "To show which bird came first",
+        "To count how many birds visited",
+        "To tell the reader the story is finished"
+      ],
+      "answer": 0,
+      "explain": "These words signal a new reason each time, so the reader can keep track of the writer's argument."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "“It only takes one minute, but it could save a life.” What does the writer <b>mean</b>?",
+      "options": [
+        "A small, quick job can make a big difference to a bird",
+        "You must fill the bird bath in less than one minute",
+        "Birds only need one minute of water each day",
+        "Bird baths are dangerous for people"
+      ],
+      "answer": 0,
+      "explain": "Refilling the water is quick and easy, but clean water can keep a bird alive on a hot day."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "On which day would a bird bath be <b>most</b> important for birds?",
+      "options": [
+        "A 42-degree day after weeks with no rain",
+        "A cool, rainy day in winter",
+        "A mild spring morning after a storm",
+        "A day when the creek is full of water"
+      ],
+      "answer": 0,
+      "explain": "The text says hot sun dries up water, and on days over 40 degrees birds without water can become weak."
+    }
+  ]
+}
