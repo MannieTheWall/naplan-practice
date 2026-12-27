@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-18",
+  "generated": "2026-12-27",
   "sets": [
     {
       "id": "r-001",
@@ -113,6 +113,26 @@
       "file": "sets/reading/r-011-little-penguins.json"
     },
     {
+      "id": "r-012",
+      "strand": "reading",
+      "title": "The Monkey and the Crocodile",
+      "level": 3,
+      "topic": "Indian folk tale",
+      "added": "2026-12-27",
+      "count": 10,
+      "file": "sets/reading/r-012-monkey-and-crocodile.json"
+    },
+    {
+      "id": "r-013",
+      "strand": "reading",
+      "title": "Give the Birds a Drink!",
+      "level": 3,
+      "topic": "Persuasive text (backyard birds in summer)",
+      "added": "2026-12-27",
+      "count": 10,
+      "file": "sets/reading/r-013-bird-baths.json"
+    },
+    {
       "id": "c-001",
       "strand": "conventions",
       "title": "Spelling Mix 1",
@@ -193,6 +213,16 @@
       "file": "sets/conventions/c-008-robot-helper.json"
     },
     {
+      "id": "c-009",
+      "strand": "conventions",
+      "title": "Kite Festival Sentences",
+      "level": 3,
+      "topic": "Spelling, punctuation and grammar (Makar Sankranti kite festival)",
+      "added": "2026-12-27",
+      "count": 12,
+      "file": "sets/conventions/c-009-kite-festival.json"
+    },
+    {
       "id": "n-001",
       "strand": "numeracy",
       "title": "Number Power 1",
@@ -271,6 +301,16 @@
       "added": "2026-12-18",
       "count": 12,
       "file": "sets/numeracy/n-008-moon-mission.json"
+    },
+    {
+      "id": "n-009",
+      "strand": "numeracy",
+      "title": "Soccer Tournament Maths",
+      "level": 3,
+      "topic": "Mixed (a soccer tournament)",
+      "added": "2026-12-27",
+      "count": 12,
+      "file": "sets/numeracy/n-009-soccer-tournament.json"
     }
   ]
 }

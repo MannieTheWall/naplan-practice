@@ -1,0 +1,141 @@
+{
+  "id": "c-009",
+  "strand": "conventions",
+  "title": "Kite Festival Sentences",
+  "topic": "Spelling, punctuation and grammar (Makar Sankranti kite festival)",
+  "level": 3,
+  "added": "2026-12-27",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "festival",
+      "sentence": "The kite festival is held in January.",
+      "explain": "fes-<b>ti</b>-<b>val</b>. Say it in three parts: <i>fes-ti-val</i>. It ends in <b>al</b>, not <i>le</i>."
+    },
+    {
+      "id": "q2",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "beautiful",
+      "sentence": "The sky was full of beautiful kites.",
+      "explain": "b-<b>eau</b>-ti-<b>ful</b>. The tricky part is <b>eau</b> at the start. It ends in <b>ful</b> with one <b>l</b>."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "favourite",
+      "sentence": "My favourite kite is the orange one.",
+      "explain": "fa-<b>vour</b>-<b>ite</b>. In Australia we write <b>our</b> in the middle, like <i>colour</i>, and it ends in <b>ite</b>."
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "We will fly our kites on the roof <u>tommorow</u>.",
+      "accept": ["tomorrow"],
+      "explain": "to-<b>mo</b>-<b>rr</b>-ow. There is only <b>one m</b> but a <b>double r</b>."
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "We ran inside <u>becuase</u> the wind was too strong.",
+      "accept": ["because"],
+      "explain": "be-<b>cau</b>-se. The middle is <b>au</b>, not <i>ua</i>. Try saying “<b>b</b>ig <b>e</b>lephants <b>c</b>an <b>a</b>lways <b>u</b>nderstand <b>s</b>mall <b>e</b>lephants.”"
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is wrong. Type the correct word.",
+      "stem": "Our neighbours flew <u>there</u> kites from the roof next door.",
+      "accept": ["their"],
+      "explain": "<b>their</b> means <i>belonging to them</i>. <b>there</b> is for a place, like <i>over there</i>."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence shows that the kite belongs to <b>one</b> girl?",
+      "options": [
+        "The girl's kite was bright red.",
+        "The girls kite was bright red.",
+        "The girls' kite was bright red.",
+        "The girl,s kite was bright red."
+      ],
+      "answer": 0,
+      "explain": "For one owner, add <b>'s</b>: the girl<b>'s</b> kite. <i>girls'</i> (apostrophe after the s) would mean more than one girl."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses speech marks correctly?",
+      "options": [
+        "“Can I hold the string?” asked Dev.",
+        "“Can I hold the string” asked Dev?",
+        "“Can I hold the string? asked Dev.”",
+        "Can I hold the string? “asked Dev.”"
+      ],
+      "answer": 0,
+      "explain": "Dev's words and the question mark go inside the speech marks. <i>asked Dev.</i> goes outside and ends with a full stop."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses capital letters correctly?",
+      "options": [
+        "In January, my cousins fly kites in India.",
+        "In january, my cousins fly kites in india.",
+        "in January, my cousins fly kites in India.",
+        "In January, My Cousins fly kites in India."
+      ],
+      "answer": 0,
+      "explain": "Use a capital to start the sentence, and for names of months and places: <b>J</b>anuary, <b>I</b>ndia. <i>my cousins</i> is not a name, so it has no capitals."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "These words should be <b>three</b> sentences. Which one has the full stops and capitals in the right places?",
+      "stem": "the sky was full of kites dad held the spool my sister let out the string",
+      "options": [
+        "The sky was full of kites. Dad held the spool. My sister let out the string.",
+        "The sky was full. Of kites dad held the spool. My sister let out the string.",
+        "The sky was full of kites dad. Held the spool my sister. Let out the string.",
+        "The sky was full of kites. Dad held the spool my sister. Let out the string."
+      ],
+      "answer": 0,
+      "explain": "<i>The sky was full of kites.</i> <i>Dad held the spool.</i> <i>My sister let out the string.</i> Each one makes sense on its own."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word goes in the gap?",
+      "stem": "Yesterday we ___ our kites from the rooftop.",
+      "options": ["flew", "flied", "flyed", "flown"],
+      "answer": 0,
+      "explain": "<i>Yesterday</i> tells us it is in the past. The past of <i>fly</i> is <b>flew</b>. (<i>flown</i> needs a helper word, like <i>have flown</i>.)"
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word best joins the two parts of the sentence?",
+      "stem": "My kite fell into a tree ___ the wind suddenly stopped.",
+      "options": ["because", "but", "or", "until"],
+      "answer": 0,
+      "explain": "The second part tells us <i>why</i> the kite fell. <b>because</b> is the joining word that gives a reason."
+    }
+  ]
+}
