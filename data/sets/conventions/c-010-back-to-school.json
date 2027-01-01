@@ -1,0 +1,156 @@
+{
+  "id": "c-010",
+  "strand": "conventions",
+  "title": "Back to School Sentences",
+  "topic": "Spelling, punctuation and grammar (back to school)",
+  "level": 3,
+  "added": "2027-01-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "uniform",
+      "sentence": "I put on my new school uniform.",
+      "explain": "<b>u</b>-ni-<b>form</b>. It starts with <b>u</b> (it sounds like <i>you</i>) and ends with the word <b>form</b>."
+    },
+    {
+      "id": "q2",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "library",
+      "sentence": "We borrow books from the library every week.",
+      "explain": "li-<b>br</b>-a-ry. Don't forget the <b>r</b> after the <b>b</b>: li-<b>bra</b>-ry, not <i>libary</i>."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word.",
+      "word": "different",
+      "sentence": "My new class is in a different room.",
+      "explain": "di-<b>ff</b>-<b>er</b>-ent. There is a <b>double f</b>, and the middle part is <b>er</b>, which is easy to miss when you say it fast."
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "I wrote my name on my <u>pencle</u> case.",
+      "accept": [
+        "pencil"
+      ],
+      "explain": "pen-<b>cil</b>. It ends in <b>il</b>, not <i>le</i>."
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is spelt wrong. Type it correctly.",
+      "stem": "We <u>arived</u> at school early on the first day.",
+      "accept": [
+        "arrived"
+      ],
+      "explain": "a-<b>rr</b>-ived. There is a <b>double r</b>."
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "skill": "conv.spelling",
+      "prompt": "The underlined word is wrong. Type the correct word.",
+      "stem": "I packed <u>to</u> glue sticks and a ruler.",
+      "accept": [
+        "two"
+      ],
+      "explain": "<b>two</b> is the number 2. <i>to</i> is for going somewhere, like <i>to school</i>, and <i>too</i> means <i>also</i>."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence shows that the bags belong to <b>more than one</b> student?",
+      "options": [
+        "The students' bags were on the hooks.",
+        "The student's bags were on the hooks.",
+        "The students bags were on the hooks.",
+        "The students's bags were on the hooks."
+      ],
+      "answer": 0,
+      "explain": "When there is more than one owner and the word already ends in <b>s</b>, the apostrophe goes after the s: students<b>'</b>."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses an apostrophe correctly?",
+      "options": [
+        "I can't find my hat.",
+        "I cant' find my hat.",
+        "I ca'nt find my hat.",
+        "I cant find my hat."
+      ],
+      "answer": 0,
+      "explain": "<i>can't</i> is short for <i>cannot</i>. The apostrophe goes where the letters were taken out: ca<b>n't</b>."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses speech marks correctly?",
+      "options": [
+        "“Please sit on the mat,” said Mr Lee.",
+        "“Please sit on the mat” said Mr Lee.",
+        "“Please sit on the mat, said Mr Lee.”",
+        "Please sit on the mat, “said Mr Lee.”"
+      ],
+      "answer": 0,
+      "explain": "Only the spoken words go inside the speech marks, with a comma before the closing mark: “Please sit on the mat<b>,</b>” said Mr Lee."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "Which sentence uses capital letters correctly?",
+      "options": [
+        "On Tuesday, Priya and I walked to Riverside School.",
+        "On tuesday, Priya and I walked to Riverside School.",
+        "On Tuesday, priya and i walked to riverside school.",
+        "On Tuesday, Priya and I Walked to Riverside school."
+      ],
+      "answer": 0,
+      "explain": "Use capitals for the start of the sentence, days (<b>T</b>uesday), names (<b>P</b>riya, <b>R</b>iverside <b>S</b>chool) and the word <b>I</b>."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "conv.punctuation",
+      "prompt": "These words should be <b>three</b> sentences. Which one has the full stops and capitals in the right places?",
+      "stem": "my bag is heavy it has six new books inside i need help to carry it",
+      "options": [
+        "My bag is heavy. It has six new books inside. I need help to carry it.",
+        "My bag is heavy it has. Six new books inside. I need help to carry it.",
+        "My bag is heavy. It has six new books inside i need. Help to carry it.",
+        "My bag. Is heavy it has six new books. Inside I need help to carry it."
+      ],
+      "answer": 0,
+      "explain": "<i>My bag is heavy.</i> <i>It has six new books inside.</i> <i>I need help to carry it.</i> Each one makes sense on its own, and <b>I</b> is always a capital."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "conv.grammar",
+      "prompt": "Which word goes in the gap?",
+      "stem": "The pencils in my case ___ all sharp.",
+      "options": [
+        "are",
+        "is",
+        "was",
+        "be"
+      ],
+      "answer": 0,
+      "explain": "The sentence is about the <b>pencils</b> (more than one), so we use <b>are</b>. Don't be tricked by <i>case</i>, which sits just before the gap."
+    }
+  ]
+}

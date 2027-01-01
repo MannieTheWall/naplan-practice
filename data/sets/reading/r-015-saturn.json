@@ -1,0 +1,180 @@
+{
+  "id": "r-015",
+  "strand": "reading",
+  "title": "Saturn: The Ringed Planet",
+  "topic": "Information text (space)",
+  "level": 3,
+  "added": "2027-01-01",
+  "passage": {
+    "title": "Saturn: The Ringed Planet",
+    "type": "Information text",
+    "paragraphs": [
+      [
+        "Saturn is the sixth planet from the Sun, and it is famous for its beautiful rings.",
+        "It is the second-largest planet in our Solar System.",
+        "Only Jupiter is bigger."
+      ],
+      [
+        "Saturn is not made of rock like Earth.",
+        "It is mostly made of gas, so there is no solid ground to stand on.",
+        "Saturn is so light for its size that it would float in water, if you could find a bathtub big enough!"
+      ],
+      [
+        "From far away, Saturn's rings look solid, but they are not.",
+        "They are made of billions of pieces of ice and rock that circle around the planet.",
+        "Some pieces are as small as grains of sand, and others are as big as a house.",
+        "The rings are very wide, but in most places they are less than one kilometre thick."
+      ],
+      [
+        "Saturn also has more moons than any other planet.",
+        "Its biggest moon, Titan, is even larger than the planet Mercury.",
+        "Titan is covered in thick orange clouds, so it is hard to see its surface."
+      ],
+      [
+        "In 1610, a scientist called Galileo looked at Saturn through a telescope.",
+        "His telescope was small and blurry, so the rings looked like two big ears on the sides of the planet.",
+        "Today, space probes have flown to Saturn and taken clear, close-up photos.",
+        "One probe, called Cassini, circled Saturn for thirteen years."
+      ],
+      [
+        "A year on Saturn lasts about 29 Earth years, because it takes so long to travel around the Sun.",
+        "If you lived there, you might only have two or three birthdays in your whole life!",
+        "Saturn is very far away, but on a clear night you can sometimes see it in the sky without a telescope."
+      ]
+    ],
+    "glossary": {
+      "solid": "hard and firm, not a liquid or a gas",
+      "float": "stay on top of water without sinking",
+      "grains": "tiny pieces, like sand",
+      "telescope": "a tube with special glass that makes faraway things look bigger",
+      "blurry": "not clear or sharp",
+      "probes": "spacecraft with no people on board, sent to explore space"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you why you <b>could not stand</b> on Saturn.",
+      "answer": [
+        4
+      ],
+      "explain": "“It is mostly made of gas, so there is no solid ground to stand on.”"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "reading.literal",
+      "prompt": "What are Saturn's rings made of?",
+      "options": [
+        "Billions of pieces of ice and rock",
+        "One big, solid sheet of rock",
+        "Thick orange clouds",
+        "Gas, like the planet itself"
+      ],
+      "answer": 0,
+      "explain": "The text says the rings “are made of billions of pieces of ice and rock that circle around the planet.”"
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Which planet is the <b>largest</b> in our Solar System?",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Earth",
+        "Mercury"
+      ],
+      "answer": 0,
+      "explain": "Saturn is the second-largest, and “Only Jupiter is bigger.” So Jupiter must be the largest of all."
+    },
+    {
+      "id": "q4",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you why Galileo thought Saturn had <b>ears</b>.",
+      "answer": [
+        14
+      ],
+      "explain": "“His telescope was small and blurry, so the rings looked like two big ears on the sides of the planet.”"
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Today we know Saturn has rings, not ears. What helped people find this out?",
+      "options": [
+        "Space probes flew close and took clear photos",
+        "Galileo's telescope got bigger by itself",
+        "People moved closer to Saturn",
+        "The rings changed shape after 1610"
+      ],
+      "answer": 0,
+      "explain": "Galileo's view was blurry. Much later, probes like Cassini flew to Saturn and took clear, close-up photos."
+    },
+    {
+      "id": "q6",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you the pieces in the rings are <b>different sizes</b>.",
+      "answer": [
+        8
+      ],
+      "explain": "“Some pieces are as small as grains of sand, and others are as big as a house.”"
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why might you only have <b>two or three birthdays</b> if you lived on Saturn?",
+      "options": [
+        "Each Saturn year is as long as about 29 Earth years",
+        "It is too cold to have parties on Saturn",
+        "Saturn has too many moons",
+        "A day on Saturn is very short"
+      ],
+      "answer": 0,
+      "explain": "You have one birthday each year. A Saturn year lasts about 29 Earth years, so even a long life would only have two or three."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "reading.vocab",
+      "prompt": "Galileo's telescope was <b>blurry</b>. What does <i>blurry</i> mean?",
+      "options": [
+        "Not clear or sharp",
+        "Very shiny",
+        "Too heavy to carry",
+        "Brand new"
+      ],
+      "answer": 0,
+      "explain": "Blurry means not clear. That is why Galileo could not see the rings properly."
+    },
+    {
+      "id": "q9",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you that you do <b>not always need a telescope</b> to see Saturn.",
+      "answer": [
+        19
+      ],
+      "explain": "“…on a clear night you can sometimes see it in the sky without a telescope.”"
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "reading.purpose",
+      "prompt": "Why did the author write this text?",
+      "options": [
+        "To give facts about the planet Saturn",
+        "To tell a made-up story about astronauts",
+        "To convince you to buy a telescope",
+        "To explain how to build a space probe"
+      ],
+      "answer": 0,
+      "explain": "The text is full of facts about Saturn, its rings and its moons. It is an information text."
+    }
+  ]
+}
