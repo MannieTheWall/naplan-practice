@@ -1,0 +1,187 @@
+{
+  "id": "r-014",
+  "strand": "reading",
+  "title": "Hanuman's Great Leap",
+  "topic": "Indian story (Hanuman)",
+  "level": 3,
+  "added": "2027-01-01",
+  "passage": {
+    "title": "Hanuman's Great Leap",
+    "type": "Narrative",
+    "paragraphs": [
+      [
+        "Long ago in India, an army of monkeys stood on a beach at the very tip of the land.",
+        "They were searching for Princess Sita, who had been carried away by the demon king Ravana.",
+        "Now they knew where she was: on the island of Lanka, far across the sea.",
+        "But the waves stretched on and on, and no one could see the other side."
+      ],
+      [
+        "“Who can jump all the way to Lanka?” asked Prince Angad, the leader of the search.",
+        "One monkey said he could leap a little way, but not that far.",
+        "Another said he could reach halfway, but then he would fall into the sea.",
+        "Angad could jump across, but he was not sure he could jump back again.",
+        "One by one, the monkeys looked down at the sand and went quiet."
+      ],
+      [
+        "Hanuman sat alone on a rock, away from the others.",
+        "He was strong and brave, but he had not said a single word.",
+        "When he was a little boy, he was so cheeky that some wise men made him forget how powerful he was.",
+        "He would only remember his powers when someone reminded him."
+      ],
+      [
+        "Jambavan, the wise old bear king, walked slowly over to him.",
+        "“Hanuman, why are you sitting so quietly?” he asked.",
+        "“When you were a baby, you saw the rising sun and thought it was a ripe mango.”",
+        "“You leapt up into the sky to grab it!”",
+        "“You are the son of the wind, and no one here is stronger than you.”"
+      ],
+      [
+        "As Jambavan spoke, Hanuman began to stand up taller.",
+        "His chest grew wide, and his eyes shone like lamps.",
+        "He grew bigger and bigger until he was as tall as a hill.",
+        "The other monkeys cheered, because now they had hope."
+      ],
+      [
+        "Hanuman climbed to the top of Mount Mahendra and pressed his feet down hard.",
+        "The whole mountain shook, and the trees dropped their flowers onto the ground.",
+        "Then, with a mighty roar, he sprang into the sky and flew over the sea like an arrow.",
+        "Far below, the monkeys watched until he was only a tiny speck, heading straight for Lanka."
+      ]
+    ],
+    "glossary": {
+      "demon": "a wicked creature in old stories",
+      "leapt": "jumped high or far",
+      "powerful": "very strong and able to do big things",
+      "shone": "gave out bright light",
+      "hope": "the feeling that something good can still happen",
+      "mighty": "very big and strong",
+      "speck": "a very tiny dot"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that tells you why the monkeys <b>could not see</b> Lanka from the beach.",
+      "answer": [
+        3
+      ],
+      "explain": "“But the waves stretched on and on, and no one could see the other side.” The sea was too wide to see across."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why did the monkeys look down at the sand and <b>go quiet</b>?",
+      "options": [
+        "None of them could jump to Lanka and back, so they felt worried",
+        "They were looking for shells on the beach",
+        "They were tired of listening to Prince Angad",
+        "They were hiding from the demon king"
+      ],
+      "answer": 0,
+      "explain": "Each monkey explained why he could not make the jump. When people feel worried or let down, they often go quiet and look down."
+    },
+    {
+      "id": "q3",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Hanuman was very strong. Tap the sentence that explains why he <b>did not offer</b> to jump.",
+      "answer": [
+        11,
+        12
+      ],
+      "explain": "Hanuman had been made to forget how powerful he was. He did not know he could do it until someone reminded him."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Why did Jambavan tell the story about the <b>sun and the mango</b>?",
+      "options": [
+        "To remind Hanuman how powerful he really was",
+        "Because the monkeys were hungry",
+        "To show that the sun was too hot to touch",
+        "Because he wanted Hanuman to go to sleep"
+      ],
+      "answer": 0,
+      "explain": "A baby who could leap into the sky must be amazingly strong. Jambavan wanted Hanuman to remember his own power."
+    },
+    {
+      "id": "q5",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the <b>first</b> sentence that shows Jambavan's words were starting to work.",
+      "answer": [
+        18
+      ],
+      "explain": "“As Jambavan spoke, Hanuman began to stand up taller.” Standing taller shows he was starting to believe in himself."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "reading.vocab",
+      "prompt": "The story says Hanuman's eyes <b>shone like lamps</b>. What does this tell you?",
+      "options": [
+        "His eyes were bright, because he felt excited and ready",
+        "Someone was holding lamps near his face",
+        "His eyes were sore and tired",
+        "It was night time, so he needed a light"
+      ],
+      "answer": 0,
+      "explain": "The writer compares his eyes to lamps. It means they were bright and full of energy, because he now felt ready for the jump."
+    },
+    {
+      "id": "q7",
+      "type": "tap-sentence",
+      "skill": "reading.evidence",
+      "prompt": "Tap the sentence that shows how <b>hard</b> Hanuman pushed off before his jump.",
+      "answer": [
+        23
+      ],
+      "explain": "“The whole mountain shook, and the trees dropped their flowers onto the ground.” Only a huge push could shake a whole mountain."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "reading.inference",
+      "prompt": "Prince Angad could jump <b>across</b> the sea. Why was that <b>not good enough</b>?",
+      "options": [
+        "He might get stuck on Lanka and not bring the news back",
+        "He did not know the way to Lanka",
+        "He was afraid of the waves",
+        "He wanted to stay on the beach and rest"
+      ],
+      "answer": 0,
+      "explain": "Angad was not sure he could jump back again. The searcher had to find Sita and return to tell the others."
+    },
+    {
+      "id": "q9",
+      "type": "order",
+      "skill": "reading.sequence",
+      "prompt": "Put these events in the order they happened in the story.",
+      "items": [
+        "The monkeys said they could not jump that far.",
+        "Jambavan walked over to Hanuman.",
+        "Hanuman grew as tall as a hill.",
+        "Hanuman climbed Mount Mahendra."
+      ],
+      "explain": "First the monkeys gave up, then Jambavan spoke to Hanuman, then Hanuman grew, and last he climbed the mountain to jump."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "reading.purpose",
+      "prompt": "What is the <b>main message</b> of this story?",
+      "options": [
+        "A good friend can help you remember how strong you are",
+        "Monkeys are better jumpers than bears",
+        "It is safer to stay at home than to go on a journey",
+        "You should never sit alone on a rock"
+      ],
+      "answer": 0,
+      "explain": "Hanuman had the strength all along. Jambavan's kind words helped him believe in himself."
+    }
+  ]
+}

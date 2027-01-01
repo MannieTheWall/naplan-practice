@@ -1,0 +1,151 @@
+{
+  "id": "n-010",
+  "strand": "numeracy",
+  "title": "Tour Down Under Maths",
+  "topic": "Mixed (the Tour Down Under bike race in Adelaide)",
+  "level": 3,
+  "added": "2027-01-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "short",
+      "skill": "num.number",
+      "prompt": "The number of bikes parked at the finish line is <b>3000 + 400 + 7</b>. Write this number.",
+      "accept": [
+        "3407"
+      ],
+      "explain": "3 thousands, 4 hundreds, <b>0 tens</b> and 7 ones = <b>3407</b>. The 0 holds the tens place."
+    },
+    {
+      "id": "q2",
+      "type": "short",
+      "skill": "num.operations",
+      "prompt": "A rider trained for <b>68 km</b> on Saturday and <b>57 km</b> on Sunday. How far did she ride altogether?",
+      "suffix": "km",
+      "accept": [
+        "125"
+      ],
+      "explain": "68 + 57: 60 + 50 = 110 and 8 + 7 = 15. 110 + 15 = <b>125 km</b>."
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "skill": "num.operations",
+      "prompt": "A race stage is <b>132 km</b> long. The riders have ridden <b>75 km</b>. How far do they still have to go?",
+      "suffix": "km",
+      "accept": [
+        "57"
+      ],
+      "explain": "132 − 75. Count up: 75 + 25 = 100, then 100 + 32 = 132. 25 + 32 = <b>57 km</b>."
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "skill": "num.operations",
+      "prompt": "There are <b>8</b> teams, and each team has <b>6</b> riders. How many riders are in the race?",
+      "suffix": "riders",
+      "accept": [
+        "48"
+      ],
+      "explain": "8 × 6 = <b>48</b>."
+    },
+    {
+      "id": "q5",
+      "type": "short",
+      "skill": "num.problem",
+      "prompt": "A team helper has <b>30</b> bananas. She puts <b>4</b> bananas in each bag. How many <b>full</b> bags can she make?",
+      "suffix": "bags",
+      "accept": [
+        "7"
+      ],
+      "explain": "7 × 4 = 28, and 8 × 4 = 32 is too many. So she makes <b>7</b> full bags with 2 bananas left over."
+    },
+    {
+      "id": "q6",
+      "type": "short",
+      "skill": "num.money",
+      "prompt": "Dad buys a cap for <b>$12.50</b> and a flag for <b>$4.75</b>. He pays with a <b>$20</b> note. How much change does he get?",
+      "prefix": "$",
+      "accept": [
+        "2.75"
+      ],
+      "explain": "$12.50 + $4.75 = $17.25. $20.00 − $17.25 = <b>$2.75</b>."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "num.measure",
+      "prompt": "A stage starts at <b>11:45 am</b> and takes <b>3 hours and 30 minutes</b>. What time does it finish?",
+      "options": [
+        "3:15 pm",
+        "2:45 pm",
+        "3:45 pm",
+        "2:15 pm"
+      ],
+      "answer": 0,
+      "explain": "11:45 am + 3 hours = 2:45 pm. 2:45 + 30 minutes = <b>3:15 pm</b>."
+    },
+    {
+      "id": "q8",
+      "type": "short",
+      "skill": "num.measure",
+      "prompt": "Look at the route map. How long is the whole route from <b>Start</b> to <b>Finish</b>?",
+      "figure": "<svg width='380' height='170' viewBox='0 0 380 170' font-family='sans-serif'><polyline points='30,110 130,60 240,110 350,60' fill='none' stroke='#e8a33d' stroke-width='5'/><circle cx='30' cy='110' r='9' fill='#ffffff' stroke='#1f2a27' stroke-width='3'/><circle cx='130' cy='60' r='9' fill='#ffffff' stroke='#1f2a27' stroke-width='3'/><circle cx='240' cy='110' r='9' fill='#ffffff' stroke='#1f2a27' stroke-width='3'/><circle cx='350' cy='60' r='9' fill='#ffffff' stroke='#1f2a27' stroke-width='3'/><text x='30' y='140' font-size='15' font-weight='700' text-anchor='middle' fill='#1f2a27'>Start</text><text x='130' y='40' font-size='15' font-weight='700' text-anchor='middle' fill='#1f2a27'>Hill</text><text x='240' y='140' font-size='15' font-weight='700' text-anchor='middle' fill='#1f2a27'>Town</text><text x='350' y='40' font-size='15' font-weight='700' text-anchor='middle' fill='#1f2a27'>Finish</text><text x='68' y='74' font-size='15' text-anchor='middle' fill='#1f2a27'>24 km</text><text x='195' y='74' font-size='15' text-anchor='middle' fill='#1f2a27'>18 km</text><text x='285' y='74' font-size='15' text-anchor='middle' fill='#1f2a27'>35 km</text></svg>",
+      "suffix": "km",
+      "accept": [
+        "77"
+      ],
+      "explain": "24 + 18 = 42. 42 + 35 = <b>77 km</b>."
+    },
+    {
+      "id": "q9",
+      "type": "short",
+      "skill": "num.data",
+      "prompt": "Look at the graph. How many <b>more</b> kilometres were ridden on <b>Thursday</b> than on <b>Wednesday</b>?",
+      "figure": "<svg width='380' height='270' viewBox='0 0 380 270' font-family='sans-serif'><text x='200' y='20' font-size='16' font-weight='700' text-anchor='middle' fill='#1f2a27'>Kilometres ridden in training</text><line x1='60' y1='220' x2='360' y2='220' stroke='#c9d1cf' stroke-width='1'/><text x='52' y='225' font-size='14' text-anchor='end' fill='#1f2a27'>0</text><line x1='60' y1='190' x2='360' y2='190' stroke='#c9d1cf' stroke-width='1'/><text x='52' y='195' font-size='14' text-anchor='end' fill='#1f2a27'>10</text><line x1='60' y1='160' x2='360' y2='160' stroke='#c9d1cf' stroke-width='1'/><text x='52' y='165' font-size='14' text-anchor='end' fill='#1f2a27'>20</text><line x1='60' y1='130' x2='360' y2='130' stroke='#c9d1cf' stroke-width='1'/><text x='52' y='135' font-size='14' text-anchor='end' fill='#1f2a27'>30</text><line x1='60' y1='100' x2='360' y2='100' stroke='#c9d1cf' stroke-width='1'/><text x='52' y='105' font-size='14' text-anchor='end' fill='#1f2a27'>40</text><line x1='60' y1='70' x2='360' y2='70' stroke='#c9d1cf' stroke-width='1'/><text x='52' y='75' font-size='14' text-anchor='end' fill='#1f2a27'>50</text><line x1='60' y1='40' x2='360' y2='40' stroke='#c9d1cf' stroke-width='1'/><text x='52' y='45' font-size='14' text-anchor='end' fill='#1f2a27'>60</text><rect x='85' y='130' width='44' height='90' fill='#6c8ebf' stroke='#1f2a27' stroke-width='1.5'/><text x='107' y='242' font-size='15' text-anchor='middle' fill='#1f2a27'>Mon</text><rect x='155' y='85' width='44' height='135' fill='#6c8ebf' stroke='#1f2a27' stroke-width='1.5'/><text x='177' y='242' font-size='15' text-anchor='middle' fill='#1f2a27'>Tue</text><rect x='225' y='160' width='44' height='60' fill='#6c8ebf' stroke='#1f2a27' stroke-width='1.5'/><text x='247' y='242' font-size='15' text-anchor='middle' fill='#1f2a27'>Wed</text><rect x='295' y='70' width='44' height='150' fill='#6c8ebf' stroke='#1f2a27' stroke-width='1.5'/><text x='317' y='242' font-size='15' text-anchor='middle' fill='#1f2a27'>Thu</text><line x1='60' y1='220' x2='360' y2='220' stroke='#1f2a27' stroke-width='2'/><text x='16' y='130' font-size='13' fill='#1f2a27' transform='rotate(-90 16 130)' text-anchor='middle'>km</text></svg>",
+      "suffix": "km",
+      "accept": [
+        "30"
+      ],
+      "explain": "Thursday = 50 km and Wednesday = 20 km. 50 − 20 = <b>30 km</b>."
+    },
+    {
+      "id": "q10",
+      "type": "short",
+      "skill": "num.fractions",
+      "prompt": "<b>One quarter</b> of an 80 km stage is uphill. How many kilometres are uphill?",
+      "figure": "<svg width='360' height='90' viewBox='0 0 360 90' font-family='sans-serif'><rect x='20' y='20' width='80' height='40' fill='#e8a33d' stroke='#1f2a27' stroke-width='2'/><rect x='100' y='20' width='80' height='40' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><rect x='180' y='20' width='80' height='40' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><rect x='260' y='20' width='80' height='40' fill='#ffffff' stroke='#1f2a27' stroke-width='2'/><text x='60' y='46' font-size='14' font-weight='700' text-anchor='middle' fill='#1f2a27'>uphill</text><text x='180' y='82' font-size='14' text-anchor='middle' fill='#1f2a27'>The whole stage = 80 km</text></svg>",
+      "suffix": "km",
+      "accept": [
+        "20"
+      ],
+      "explain": "One quarter means 4 equal parts. 80 ÷ 4 = <b>20 km</b>."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "num.geometry",
+      "prompt": "Start at the star. Go <b>3 squares right</b>, then <b>2 squares up</b>. Where are you?",
+      "figure": "<svg width='380' height='300' viewBox='0 0 380 300' font-family='sans-serif'><line x1='40' y1='20' x2='40' y2='270' stroke='#c9d1cf' stroke-width='2'/><line x1='90' y1='20' x2='90' y2='270' stroke='#c9d1cf' stroke-width='2'/><line x1='140' y1='20' x2='140' y2='270' stroke='#c9d1cf' stroke-width='2'/><line x1='190' y1='20' x2='190' y2='270' stroke='#c9d1cf' stroke-width='2'/><line x1='240' y1='20' x2='240' y2='270' stroke='#c9d1cf' stroke-width='2'/><line x1='290' y1='20' x2='290' y2='270' stroke='#c9d1cf' stroke-width='2'/><line x1='340' y1='20' x2='340' y2='270' stroke='#c9d1cf' stroke-width='2'/><line x1='40' y1='20' x2='340' y2='20' stroke='#c9d1cf' stroke-width='2'/><line x1='40' y1='70' x2='340' y2='70' stroke='#c9d1cf' stroke-width='2'/><line x1='40' y1='120' x2='340' y2='120' stroke='#c9d1cf' stroke-width='2'/><line x1='40' y1='170' x2='340' y2='170' stroke='#c9d1cf' stroke-width='2'/><line x1='40' y1='220' x2='340' y2='220' stroke='#c9d1cf' stroke-width='2'/><line x1='40' y1='270' x2='340' y2='270' stroke='#c9d1cf' stroke-width='2'/><polygon points='65.0,229.0 69.1,239.3 80.2,240.1 71.7,247.2 74.4,257.9 65.0,252.0 55.6,257.9 58.3,247.2 49.8,240.1 60.9,239.3' fill='#e8a33d' stroke='#1f2a27' stroke-width='1.5'/><circle cx='215' cy='139' r='7' fill='#6c8ebf' stroke='#1f2a27' stroke-width='1.5'/><text x='215' y='161' font-size='12' font-weight='700' text-anchor='middle' fill='#1f2a27'>Café</text><circle cx='165' cy='89' r='7' fill='#6c8ebf' stroke='#1f2a27' stroke-width='1.5'/><text x='165' y='111' font-size='12' font-weight='700' text-anchor='middle' fill='#1f2a27'>Bridge</text><circle cx='215' cy='239' r='7' fill='#6c8ebf' stroke='#1f2a27' stroke-width='1.5'/><text x='215' y='261' font-size='12' font-weight='700' text-anchor='middle' fill='#1f2a27'>Hill</text><circle cx='315' cy='139' r='7' fill='#6c8ebf' stroke='#1f2a27' stroke-width='1.5'/><text x='315' y='161' font-size='12' font-weight='700' text-anchor='middle' fill='#1f2a27'>Lake</text><text x='40' y='292' font-size='13' fill='#1f2a27'>★ = Start</text></svg>",
+      "options": [
+        "Café",
+        "Bridge",
+        "Hill",
+        "Lake"
+      ],
+      "answer": 0,
+      "explain": "3 squares right takes you to the Hill. Then 2 squares up takes you to the <b>Café</b>."
+    },
+    {
+      "id": "q12",
+      "type": "short",
+      "skill": "num.patterns",
+      "prompt": "A sign shows how far is left to the finish. What number comes next in the pattern?",
+      "stem": "96 km, 88 km, 80 km, 72 km, ___ km",
+      "accept": [
+        "64"
+      ],
+      "explain": "Each number is 8 less than the one before. 72 − 8 = <b>64</b>."
+    }
+  ]
+}

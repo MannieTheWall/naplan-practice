@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-27",
+  "generated": "2027-01-01",
   "sets": [
     {
       "id": "r-001",
@@ -133,6 +133,26 @@
       "file": "sets/reading/r-013-bird-baths.json"
     },
     {
+      "id": "r-014",
+      "strand": "reading",
+      "title": "Hanuman's Great Leap",
+      "level": 3,
+      "topic": "Indian story (Hanuman)",
+      "added": "2027-01-01",
+      "count": 10,
+      "file": "sets/reading/r-014-hanumans-great-leap.json"
+    },
+    {
+      "id": "r-015",
+      "strand": "reading",
+      "title": "Saturn: The Ringed Planet",
+      "level": 3,
+      "topic": "Information text (space)",
+      "added": "2027-01-01",
+      "count": 10,
+      "file": "sets/reading/r-015-saturn.json"
+    },
+    {
       "id": "c-001",
       "strand": "conventions",
       "title": "Spelling Mix 1",
@@ -223,6 +243,16 @@
       "file": "sets/conventions/c-009-kite-festival.json"
     },
     {
+      "id": "c-010",
+      "strand": "conventions",
+      "title": "Back to School Sentences",
+      "level": 3,
+      "topic": "Spelling, punctuation and grammar (back to school)",
+      "added": "2027-01-01",
+      "count": 12,
+      "file": "sets/conventions/c-010-back-to-school.json"
+    },
+    {
       "id": "n-001",
       "strand": "numeracy",
       "title": "Number Power 1",
@@ -311,6 +341,16 @@
       "added": "2026-12-27",
       "count": 12,
       "file": "sets/numeracy/n-009-soccer-tournament.json"
+    },
+    {
+      "id": "n-010",
+      "strand": "numeracy",
+      "title": "Tour Down Under Maths",
+      "level": 3,
+      "topic": "Mixed (the Tour Down Under bike race in Adelaide)",
+      "added": "2027-01-01",
+      "count": 12,
+      "file": "sets/numeracy/n-010-tour-down-under.json"
     }
   ]
 }
